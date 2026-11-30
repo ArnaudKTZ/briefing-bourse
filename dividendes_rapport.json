@@ -1,13 +1,7 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "n": 35,
   "a_venir": [
-    {
-      "nom": "Pernod Ricard",
-      "date": "2026-11-25",
-      "montant": null,
-      "source": "confirmé (Yahoo)"
-    },
     {
       "nom": "Orange",
       "date": "2026-12-01",
@@ -31,49 +25,51 @@
       "date": "2026-12-15",
       "montant": null,
       "source": "confirmé (Yahoo)"
+    },
+    {
+      "nom": "TotalEnergies",
+      "date": "2026-12-31",
+      "montant": null,
+      "source": "confirmé (Yahoo)"
     }
   ],
   "valeurs": [
     {
       "nom": "Renault",
       "ticker": "RNO.PA",
-      "cours": 27.19,
+      "cours": 29.3,
       "div_12m": 2.2,
-      "rendement_12m": 8.09,
+      "rendement_12m": 7.51,
       "dernier_date": "2026-05-08",
       "dernier_montant": 2.2,
       "prochain": null
     },
     {
+      "nom": "Pernod Ricard",
+      "ticker": "RI.PA",
+      "cours": 69.74,
+      "div_12m": 4.7,
+      "rendement_12m": 6.74,
+      "dernier_date": "2026-11-25",
+      "dernier_montant": 2.35,
+      "prochain": null
+    },
+    {
       "nom": "Teleperformance",
       "ticker": "TEP.PA",
-      "cours": 65.66,
+      "cours": 68.74,
       "div_12m": 4.5,
-      "rendement_12m": 6.85,
+      "rendement_12m": 6.55,
       "dernier_date": "2026-05-26",
       "dernier_montant": 4.5,
       "prochain": null
     },
     {
-      "nom": "Pernod Ricard",
-      "ticker": "RI.PA",
-      "cours": 71.22,
-      "div_12m": 4.7,
-      "rendement_12m": 6.6,
-      "dernier_date": "2026-07-22",
-      "dernier_montant": 2.35,
-      "prochain": {
-        "date": "2026-11-25",
-        "montant": null,
-        "source": "confirmé (Yahoo)"
-      }
-    },
-    {
       "nom": "BNP Paribas",
       "ticker": "BNP.PA",
-      "cours": 91.48,
+      "cours": 91.92,
       "div_12m": 5.8,
-      "rendement_12m": 6.34,
+      "rendement_12m": 6.31,
       "dernier_date": "2026-09-24",
       "dernier_montant": 3.23,
       "prochain": null
@@ -81,9 +77,9 @@
     {
       "nom": "Eurazeo",
       "ticker": "RF.PA",
-      "cours": 48.66,
+      "cours": 49.66,
       "div_12m": 2.92,
-      "rendement_12m": 6.0,
+      "rendement_12m": 5.88,
       "dernier_date": "2026-05-18",
       "dernier_montant": 2.92,
       "prochain": null
@@ -91,9 +87,9 @@
     {
       "nom": "Engie",
       "ticker": "ENGI.PA",
-      "cours": 24.47,
+      "cours": 25.02,
       "div_12m": 1.35,
-      "rendement_12m": 5.52,
+      "rendement_12m": 5.4,
       "dernier_date": "2026-04-30",
       "dernier_montant": 1.35,
       "prochain": null
@@ -101,19 +97,29 @@
     {
       "nom": "Edenred",
       "ticker": "EDEN.PA",
-      "cours": 24.8,
+      "cours": 25.21,
       "div_12m": 1.33,
-      "rendement_12m": 5.36,
+      "rendement_12m": 5.28,
       "dernier_date": "2026-06-10",
       "dernier_montant": 1.33,
       "prochain": null
     },
     {
+      "nom": "Bouygues",
+      "ticker": "EN.PA",
+      "cours": 43.13,
+      "div_12m": 2.1,
+      "rendement_12m": 4.87,
+      "dernier_date": "2026-04-28",
+      "dernier_montant": 2.1,
+      "prochain": null
+    },
+    {
       "nom": "Orange",
       "ticker": "ORA.PA",
-      "cours": 14.88,
+      "cours": 15.44,
       "div_12m": 0.75,
-      "rendement_12m": 5.04,
+      "rendement_12m": 4.86,
       "dernier_date": "2026-06-11",
       "dernier_montant": 0.45,
       "prochain": {
@@ -123,81 +129,85 @@
       }
     },
     {
-      "nom": "Bouygues",
-      "ticker": "EN.PA",
-      "cours": 42.66,
-      "div_12m": 2.1,
-      "rendement_12m": 4.92,
-      "dernier_date": "2026-04-28",
-      "dernier_montant": 2.1,
-      "prochain": null
-    },
-    {
-      "nom": "Sanofi",
-      "ticker": "SAN.PA",
-      "cours": 85.26,
-      "div_12m": 4.12,
-      "rendement_12m": 4.83,
-      "dernier_date": "2026-05-05",
-      "dernier_montant": 4.12,
-      "prochain": null
-    },
-    {
-      "nom": "Vinci",
-      "ticker": "DG.PA",
-      "cours": 112.4,
-      "div_12m": 5.05,
-      "rendement_12m": 4.49,
-      "dernier_date": "2026-10-13",
-      "dernier_montant": 1.1,
-      "prochain": null
-    },
-    {
-      "nom": "TotalEnergies",
-      "ticker": "TTE.PA",
-      "cours": 77.49,
-      "div_12m": 3.45,
-      "rendement_12m": 4.45,
-      "dernier_date": "2026-09-30",
-      "dernier_montant": 0.9,
-      "prochain": null
-    },
-    {
-      "nom": "Veolia",
-      "ticker": "VIE.PA",
-      "cours": 34.09,
-      "div_12m": 1.5,
-      "rendement_12m": 4.4,
-      "dernier_date": "2026-05-11",
-      "dernier_montant": 1.5,
-      "prochain": null
-    },
-    {
       "nom": "Michelin",
       "ticker": "ML.PA",
-      "cours": 31.49,
+      "cours": 31.19,
       "div_12m": 1.38,
-      "rendement_12m": 4.38,
+      "rendement_12m": 4.42,
       "dernier_date": "2026-05-26",
       "dernier_montant": 1.38,
       "prochain": null
     },
     {
+      "nom": "TotalEnergies",
+      "ticker": "TTE.PA",
+      "cours": 78.56,
+      "div_12m": 3.45,
+      "rendement_12m": 4.39,
+      "dernier_date": "2026-09-30",
+      "dernier_montant": 0.9,
+      "prochain": {
+        "date": "2026-12-31",
+        "montant": null,
+        "source": "confirmé (Yahoo)"
+      }
+    },
+    {
+      "nom": "Vinci",
+      "ticker": "DG.PA",
+      "cours": 115.4,
+      "div_12m": 5.05,
+      "rendement_12m": 4.38,
+      "dernier_date": "2026-10-13",
+      "dernier_montant": 1.1,
+      "prochain": null
+    },
+    {
+      "nom": "Veolia",
+      "ticker": "VIE.PA",
+      "cours": 34.98,
+      "div_12m": 1.5,
+      "rendement_12m": 4.29,
+      "dernier_date": "2026-05-11",
+      "dernier_montant": 1.5,
+      "prochain": null
+    },
+    {
+      "nom": "Sanofi",
+      "ticker": "SAN.PA",
+      "cours": 97.65,
+      "div_12m": 4.12,
+      "rendement_12m": 4.22,
+      "dernier_date": "2026-05-05",
+      "dernier_montant": 4.12,
+      "prochain": null
+    },
+    {
       "nom": "Publicis",
       "ticker": "PUB.PA",
-      "cours": 99.58,
+      "cours": 102.65,
       "div_12m": 3.75,
-      "rendement_12m": 3.77,
+      "rendement_12m": 3.65,
       "dernier_date": "2026-07-01",
       "dernier_montant": 3.75,
       "prochain": null
     },
     {
+      "nom": "Danone",
+      "ticker": "BN.PA",
+      "cours": 68.78,
+      "div_12m": 2.25,
+      "rendement_12m": 3.27,
+      "dernier_date": "2026-05-04",
+      "dernier_montant": 2.25,
+      "prochain": null
+    },
+    {
       "nom": "LVMH",
       "ticker": "MC.PA",
-      "cours": 388.8,
+      "cours": 400.95,
       "div_12m": 13.0,
-      "rendement_12m": 3.34,
+      "rendement_12m": 3.24,
       "dernier_date": "2026-04-28",
       "dernier_montant": 7.5,
       "prochain": {
@@ -207,21 +217,11 @@
       }
     },
     {
-      "nom": "Danone",
-      "ticker": "BN.PA",
-      "cours": 67.86,
-      "div_12m": 2.25,
-      "rendement_12m": 3.32,
-      "dernier_date": "2026-05-04",
-      "dernier_montant": 2.25,
-      "prochain": null
-    },
-    {
       "nom": "Saint-Gobain",
       "ticker": "SGO.PA",
-      "cours": 73.2,
+      "cours": 74.54,
       "div_12m": 2.3,
-      "rendement_12m": 3.14,
+      "rendement_12m": 3.09,
       "dernier_date": "2026-06-08",
       "dernier_montant": 2.3,
       "prochain": null
@@ -229,9 +229,9 @@
     {
       "nom": "Capgemini",
       "ticker": "CAP.PA",
-      "cours": 117.2,
+      "cours": 121.75,
       "div_12m": 3.4,
-      "rendement_12m": 2.9,
+      "rendement_12m": 2.79,
       "dernier_date": "2026-06-02",
       "dernier_montant": 3.4,
       "prochain": null
@@ -239,9 +239,9 @@
     {
       "nom": "Accor",
       "ticker": "AC.PA",
-      "cours": 49.11,
+      "cours": 48.69,
       "div_12m": 1.35,
-      "rendement_12m": 2.75,
+      "rendement_12m": 2.77,
       "dernier_date": "2026-06-01",
       "dernier_montant": 1.35,
       "prochain": null
@@ -249,9 +249,9 @@
     {
       "nom": "Société Générale",
       "ticker": "GLE.PA",
-      "cours": 64.06,
+      "cours": 64.37,
       "div_12m": 1.75,
-      "rendement_12m": 2.73,
+      "rendement_12m": 2.72,
       "dernier_date": "2026-10-05",
       "dernier_montant": 0.75,
       "prochain": null
@@ -259,9 +259,9 @@
     {
       "nom": "Vivendi",
       "ticker": "VIV.PA",
-      "cours": 1.57,
+      "cours": 1.59,
       "div_12m": 0.04,
-      "rendement_12m": 2.56,
+      "rendement_12m": 2.52,
       "dernier_date": "2026-04-22",
       "dernier_montant": 0.04,
       "prochain": null
@@ -269,7 +269,7 @@
     {
       "nom": "Kering",
       "ticker": "KER.PA",
-      "cours": 178.42,
+      "cours": 178.9,
       "div_12m": 4.0,
       "rendement_12m": 2.24,
       "dernier_date": "2026-06-02",
@@ -277,57 +277,33 @@
       "prochain": null
     },
     {
-      "nom": "Air Liquide",
-      "ticker": "AI.PA",
-      "cours": 187.66,
-      "div_12m": 3.36,
-      "rendement_12m": 1.79,
-      "dernier_date": "2026-05-18",
-      "dernier_montant": 3.36,
-      "prochain": null
-    },
-    {
-      "nom": "Legrand",
-      "ticker": "LR.PA",
-      "cours": 132.75,
-      "div_12m": 2.38,
-      "rendement_12m": 1.79,
-      "dernier_date": "2026-05-29",
-      "dernier_montant": 2.38,
-      "prochain": null
-    },
-    {
       "nom": "Schneider Electric",
       "ticker": "SU.PA",
-      "cours": 235.85,
+      "cours": 220.2,
       "div_12m": 4.2,
-      "rendement_12m": 1.78,
+      "rendement_12m": 1.91,
       "dernier_date": "2026-05-11",
       "dernier_montant": 4.2,
       "prochain": null
     },
     {
-      "nom": "Thales",
-      "ticker": "HO.PA",
-      "cours": 226.8,
-      "div_12m": 3.9,
-      "rendement_12m": 1.72,
-      "dernier_date": "2026-05-18",
-      "dernier_montant": 2.95,
-      "prochain": {
-        "date": "2026-12-02",
-        "montant": null,
-        "source": "confirmé (Yahoo)"
-      }
+      "nom": "Legrand",
+      "ticker": "LR.PA",
+      "cours": 124.5,
+      "div_12m": 2.38,
+      "rendement_12m": 1.91,
+      "dernier_date": "2026-05-29",
+      "dernier_montant": 2.38,
+      "prochain": null
     },
     {
-      "nom": "L'Oréal",
-      "ticker": "OR.PA",
-      "cours": 438.25,
-      "div_12m": 7.2,
-      "rendement_12m": 1.64,
-      "dernier_date": "2026-04-29",
-      "dernier_montant": 7.2,
+      "nom": "Air Liquide",
+      "ticker": "AI.PA",
+      "cours": 191.96,
+      "div_12m": 3.36,
+      "rendement_12m": 1.75,
+      "dernier_date": "2026-05-18",
+      "dernier_montant": 3.36,
       "prochain": null
     },
     {
@@ -341,11 +317,35 @@
       "prochain": null
     },
     {
+      "nom": "Thales",
+      "ticker": "HO.PA",
+      "cours": 239.2,
+      "div_12m": 3.9,
+      "rendement_12m": 1.63,
+      "dernier_date": "2026-05-18",
+      "dernier_montant": 2.95,
+      "prochain": {
+        "date": "2026-12-02",
+        "montant": null,
+        "source": "confirmé (Yahoo)"
+      }
+    },
+    {
+      "nom": "L'Oréal",
+      "ticker": "OR.PA",
+      "cours": 443.8,
+      "div_12m": 7.2,
+      "rendement_12m": 1.62,
+      "dernier_date": "2026-04-29",
+      "dernier_montant": 7.2,
+      "prochain": null
+    },
+    {
       "nom": "Hermès",
       "ticker": "RMS.PA",
-      "cours": 1245.0,
+      "cours": 1283.5,
       "div_12m": 18.0,
-      "rendement_12m": 1.45,
+      "rendement_12m": 1.4,
       "dernier_date": "2026-04-21",
       "dernier_montant": 13.0,
       "prochain": null
@@ -353,9 +353,9 @@
     {
       "nom": "Dassault Systèmes",
       "ticker": "DSY.PA",
-      "cours": 22.14,
+      "cours": 22.65,
       "div_12m": 0.27,
-      "rendement_12m": 1.22,
+      "rendement_12m": 1.19,
       "dernier_date": "2026-05-27",
       "dernier_montant": 0.27,
       "prochain": null
@@ -363,9 +363,9 @@
     {
       "nom": "Safran",
       "ticker": "SAF.PA",
-      "cours": 302.5,
+      "cours": 305.1,
       "div_12m": 3.35,
-      "rendement_12m": 1.11,
+      "rendement_12m": 1.1,
       "dernier_date": "2026-05-26",
       "dernier_montant": 3.35,
       "prochain": null
@@ -373,29 +373,19 @@
     {
       "nom": "ArcelorMittal",
       "ticker": "MT",
-      "cours": 59.03,
+      "cours": 59.44,
       "div_12m": 0.6,
-      "rendement_12m": 1.02,
+      "rendement_12m": 1.01,
       "dernier_date": "2026-11-13",
       "dernier_montant": 0.15,
       "prochain": null
     },
     {
-      "nom": "Eurofins Scientific",
-      "ticker": "ERF.PA",
-      "cours": 85.84,
-      "div_12m": 0.72,
-      "rendement_12m": 0.84,
-      "dernier_date": "2026-04-28",
-      "dernier_montant": 0.72,
-      "prochain": null
-    },
-    {
       "nom": "STMicroelectronics",
       "ticker": "STM",
-      "cours": 43.63,
+      "cours": 41.01,
       "div_12m": 0.36,
-      "rendement_12m": 0.83,
+      "rendement_12m": 0.88,
       "dernier_date": "2026-09-22",
       "dernier_montant": 0.09,
       "prochain": {
@@ -403,6 +393,16 @@
         "montant": null,
         "source": "confirmé (Yahoo)"
       }
+    },
+    {
+      "nom": "Eurofins Scientific",
+      "ticker": "ERF.PA",
+      "cours": 85.96,
+      "div_12m": 0.72,
+      "rendement_12m": 0.84,
+      "dernier_date": "2026-04-28",
+      "dernier_montant": 0.72,
+      "prochain": null
     }
   ]
 }
