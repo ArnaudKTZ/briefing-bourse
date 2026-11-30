@@ -504,6 +504,7 @@ Remplace la roadmap V5 « plus d'agents sur la V4 ». Le virage du 25/06 change 
 <h3>B.36 Screener : un seul relevé par mois (30/11)</h3>
 <p>Le Screener est désormais lancé par cron-job.org le 2 du mois à 8h30, et le planning GitHub reste en secours plus tard dans la journée. Problème : le critère de dilution compare le nombre d'actions d'une entreprise à celui du relevé précédent. Au second passage, il se serait comparé au relevé du matin même. C'est comme se peser deux fois le même jour et en conclure qu'on n'a pas grossi dans le mois : la dilution serait ressortie à 0 % partout, sans aucune erreur visible.</p>
 <p>Deux garde-fous : (1) si un relevé complet du mois existe déjà, le second passage s'arrête sans rien toucher ; (2) si Yahoo ne donne le nombre d'actions que pour moins de 30 valeurs, le passage échoue sans écraser le mois précédent, et le secours retente. Réserve : le relevé du 02/11 se comparait à un essai de la veille, sa colonne dilution ne mesure donc qu'un jour. Le premier vrai calcul sur un mois est celui du 02/12.</p>
+<p><strong>Surveillance.</strong> Le Watchdog contrôle maintenant aussi le Screener : si aucun relevé du mois n'existe à partir du 4, il alerte par mail, chaque jour ouvré, jusqu'à ce que le relevé soit fait. Un relevé incomplet, donc non enregistré, déclenche la même alerte.</p>
 
 <h2 id="annexe-c">Annexe C — Glossaire</h2>
 

@@ -217,6 +217,7 @@ SURVEILLANCE_PERIODIQUE = [
     ("Professeur (dimanche 18h)", "professeur_rapport.json",   {"max_age_jours": 8}),
     ("Dual Momentum (1er, 8h)",   "dual_momentum_statut.json", {"jour_du_mois": 1, "tolerance": 2}),
     ("Crypto DM (1er, 8h15)",     "crypto_dm_etat.json",       {"jour_du_mois": 1, "tolerance": 2}),
+    ("Screener (le 2, 8h30)",     "screener_fondamental_cac40.json", {"jour_du_mois": 2, "tolerance": 2}),
     ("Stratège (le 4, 18h)",      "stratege_rapport.json",     {"jour_du_mois": 4, "tolerance": 2}),
 ]
 
