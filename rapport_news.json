@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "heure": "17:13",
+  "heure": "21:30",
   "marche": {
     "sentiment_global": 0.2,
     "nb_articles": 20,
@@ -23,12 +23,12 @@
       ]
     },
     "TotalEnergies": {
-      "sentiment": 0.36,
+      "sentiment": 0.21,
       "nb_news": 14,
       "titres_cles": [
-        "TotalEnergies décide la distribution d’un troisième acompte sur dividende de 0,90 €/action au titre de l’exercice 2026, en hausse de 5,9 % par rapport à 2025",
         "États-Unis : TotalEnergies renforce son partenariat avec Continental Resources pour développer sa production de gaz",
-        "Émirats arabes unis : TotalEnergies signe un accord d’approvisionnement en gaz naturel liquéfié d’une durée de cinq ans avec Adnoc Gas"
+        "Émirats arabes unis : TotalEnergies signe un accord d’approvisionnement en gaz naturel liquéfié d’une durée de cinq ans avec Adnoc Gas",
+        "Malaisie : TotalEnergies signe des accords pour acquérir une participation opérée dans deux champs gaziers offshore majeurs"
       ]
     },
     "Hermès": {
@@ -77,7 +77,7 @@
       ]
     },
     "BNP Paribas": {
-      "sentiment": 0.26,
+      "sentiment": 0.21,
       "nb_news": 19,
       "titres_cles": [
         "BNP Paribas abaisse sa note sur Micron en raison des risques sur les plans de capacité des hyperscalers",
@@ -140,8 +140,8 @@
       ]
     },
     "Stellantis": {
-      "sentiment": 0.58,
-      "nb_news": 12,
+      "sentiment": 0.54,
+      "nb_news": 13,
       "titres_cles": [
         "La Bourse de Paris en forte hausse jeudi",
         "Stellantis et Renault en hausse après l’accord UE-Chine sur les hybrides",
@@ -194,12 +194,12 @@
       ]
     },
     "Renault": {
-      "sentiment": 0.08,
+      "sentiment": 0.0,
       "nb_news": 13,
       "titres_cles": [
         "Renault Group émet avec succès des obligations pour 750 millions d'euros",
         "Renault et EDF veulent faire baisser votre facture d’électricité",
-        "Renault profite de la montée en puissance de la R5, du potentiel en Bourse ?"
+        "Renault, Stellantis, Tesla, Nvidia, Uber… En Bourse, «qui seront les gagnants des mobilités du futur, en quête de rentabilité ?»"
       ]
     },
     "Legrand": {
@@ -262,7 +262,7 @@
       "titres_cles": []
     },
     "Teleperformance": {
-      "sentiment": 0.45,
+      "sentiment": 0.4,
       "nb_news": 20,
       "titres_cles": [
         "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 23 au 27 novembre 2026",
@@ -320,8 +320,8 @@
       "nb_news": 3,
       "titres_cles": [
         "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire",
-        "Edenred s'envole en Bourse après avoir été «approché par des fonds d'investissement»",
-        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique"
+        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique",
+        "Edenred s'envole en Bourse après avoir été «approché par des fonds d'investissement»"
       ]
     },
     "Accor": {
@@ -351,12 +351,12 @@
       ]
     },
     "Forvia": {
-      "sentiment": 0.56,
-      "nb_news": 16,
+      "sentiment": 0.47,
+      "nb_news": 17,
       "titres_cles": [
         "Citi relève Forvia à l’achat, misant sur une confirmation des objectifs",
         "FORVIA : MISE EN OEUVRE DU PROGRAMME DE RACHAT D'ACTIONS APPROUVÉ PAR L'ASSEMBLÉE GÉNÉRALE DU 4 JUIN 2026",
-        "VENTES GLOBALEMENT STABLES AU T3, FINALISATION DE LA CESSION D’INTERIORS AU T4, OBJECTIFS 2026 CONFIRMÉS"
+        "FORVIA FINALISE LA CESSION D’INTERIORS À APOLLO ET RENFORCE SON POSITIONNEMENT STRATÉGIQUE ET SA STRUCTURE FINANCIÈRE -  RÉDUCTION DE LA DETTE NETTE DE 1,1 MILLIARD D’EUROS"
       ]
     }
   },
