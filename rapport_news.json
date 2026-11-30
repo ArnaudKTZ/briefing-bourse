@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "heure": "06:45",
+  "heure": "17:13",
   "marche": {
     "sentiment_global": 0.2,
     "nb_articles": 20,
@@ -59,12 +59,12 @@
       ]
     },
     "L'Oréal": {
-      "sentiment": 0.06,
+      "sentiment": 0.25,
       "nb_news": 16,
       "titres_cles": [
+        "Jefferies relève L’Oréal à l’achat et hausse son objectif de 44%",
         "Jefferies relève L’Oréal à Conserver avec un objectif de 377€",
-        "La Bourse de Paris termine dans le rouge dans un climat d'aversion pour le risque",
-        "CAC 40, Engie, L’Oréal, Thales, Capgemini, Nvidia… les actions en Bourse au programme de Momentum"
+        "La Bourse de Paris termine dans le rouge dans un climat d'aversion pour le risque"
       ]
     },
     "Sanofi": {
@@ -265,9 +265,9 @@
       "sentiment": 0.45,
       "nb_news": 20,
       "titres_cles": [
+        "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 23 au 27 novembre 2026",
         "JACQUET METALS SA : PROGRAMME DE RACHAT DE TITRES",
-        "Deutsche Bank voit le risque d’endettement d’Eutelsat augmenter",
-        "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 16 au 20 novembre 2026"
+        "Deutsche Bank voit le risque d’endettement d’Eutelsat augmenter"
       ]
     },
     "Alstom": {
@@ -346,8 +346,8 @@
       "nb_news": 18,
       "titres_cles": [
         "Défense : Thales profitera-t-il en Bourse des performances d’Exail Technologies ? Faut-il investir ?",
-        "CAC 40, Engie, L’Oréal, Thales, Capgemini, Nvidia… les actions en Bourse au programme de Momentum",
-        "Thales veut mettre la main sur Lumibird pour bâtir un champion européen du laser"
+        "Bourse : après la pépite de la défense Exail, Thales va-t-il signer un nouveau coup de maître avec Lumibird ?",
+        "CAC 40, Engie, L’Oréal, Thales, Capgemini, Nvidia… les actions en Bourse au programme de Momentum"
       ]
     },
     "Forvia": {
