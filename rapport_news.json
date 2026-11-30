@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-27",
-  "heure": "21:17",
+  "date": "2026-11-30",
+  "heure": "06:45",
   "marche": {
     "sentiment_global": 0.2,
     "nb_articles": 20,
@@ -23,8 +23,8 @@
       ]
     },
     "TotalEnergies": {
-      "sentiment": 0.22,
-      "nb_news": 18,
+      "sentiment": 0.36,
+      "nb_news": 14,
       "titres_cles": [
         "TotalEnergies décide la distribution d’un troisième acompte sur dividende de 0,90 €/action au titre de l’exercice 2026, en hausse de 5,9 % par rapport à 2025",
         "États-Unis : TotalEnergies renforce son partenariat avec Continental Resources pour développer sa production de gaz",
@@ -50,17 +50,21 @@
       ]
     },
     "Schneider Electric": {
-      "sentiment": 0,
-      "nb_news": 0,
-      "titres_cles": []
+      "sentiment": 0.56,
+      "nb_news": 16,
+      "titres_cles": [
+        "Schneider Electric finira-t-il par profiter en Bourse du rachat de PTC ? Faut-il investir sur l’action ?",
+        "Schneider Electric signe un trimestre record et relève une nouvelle fois ses objectifs pour 2026",
+        "Bourse : faut-il investir sur Schneider Electric, qui signe avec le rachat de PTC un tournant stratégique majeur ?"
+      ]
     },
     "L'Oréal": {
-      "sentiment": 0.07,
-      "nb_news": 15,
+      "sentiment": 0.06,
+      "nb_news": 16,
       "titres_cles": [
         "Jefferies relève L’Oréal à Conserver avec un objectif de 377€",
         "La Bourse de Paris termine dans le rouge dans un climat d'aversion pour le risque",
-        "NIQ nomme Danny Lange et Chris Tung membres de son conseil d’administration"
+        "CAC 40, Engie, L’Oréal, Thales, Capgemini, Nvidia… les actions en Bourse au programme de Momentum"
       ]
     },
     "Sanofi": {
@@ -82,8 +86,8 @@
       ]
     },
     "Air Liquide": {
-      "sentiment": 0.65,
-      "nb_news": 17,
+      "sentiment": 0.69,
+      "nb_news": 16,
       "titres_cles": [
         "« Mettre l’air dans l’IA » : Air Liquide en hausse après la double upgrade de BofA à Achat",
         "Air Liquide : 4 milliards d'euros de rachats d'actions pour doper le rendement",
@@ -127,8 +131,8 @@
       ]
     },
     "Société Générale": {
-      "sentiment": 0.59,
-      "nb_news": 17,
+      "sentiment": 0.62,
+      "nb_news": 16,
       "titres_cles": [
         "Société Générale dépasse les attentes : bénéfice net record au troisième trimestre",
         "Société Générale : Achèvement du programme de rachat d’actions exceptionnel à des fins d’annulation pour un montant total de 1,5 milliard d’euros",
@@ -136,8 +140,8 @@
       ]
     },
     "Stellantis": {
-      "sentiment": 0.64,
-      "nb_news": 11,
+      "sentiment": 0.58,
+      "nb_news": 12,
       "titres_cles": [
         "La Bourse de Paris en forte hausse jeudi",
         "Stellantis et Renault en hausse après l’accord UE-Chine sur les hybrides",
@@ -163,8 +167,8 @@
       ]
     },
     "Pernod Ricard": {
-      "sentiment": 0.11,
-      "nb_news": 18,
+      "sentiment": 0.12,
+      "nb_news": 17,
       "titres_cles": [
         "SUCCES DE L'OFFRE DE RACHAT SUR LES OBLIGATIONS DE PERNOD RICARD",
         "PERNOD RICARD ANNONCE LE LANCEMENT D'UNE OFFRE DE RACHAT SUR SEPT SOUCHES D'OBLIGATIONS EXISTANTES VENANT A ECHEANCE EN SEPTEMBRE 2027, OCTOBRE 2027, NOVEMBRE 2028, AVRIL 2030, NOVEMBRE 2030, MARS 2032 ET NOVEMBRE 2032, ET ANNONCE SON INTENTION ...",
@@ -181,8 +185,8 @@
       ]
     },
     "Capgemini": {
-      "sentiment": 0.17,
-      "nb_news": 18,
+      "sentiment": 0.11,
+      "nb_news": 19,
       "titres_cles": [
         "Capgemini sélectionné par la Commission européenne pour diriger un consortium dédié à la sécurité de l’IA et à l’évaluation des cyber-risques liés aux modèles d’IA avancés",
         "Succès du treizième plan d’actionnariat salarié de Capgemini",
@@ -190,8 +194,8 @@
       ]
     },
     "Renault": {
-      "sentiment": 0.07,
-      "nb_news": 14,
+      "sentiment": 0.08,
+      "nb_news": 13,
       "titres_cles": [
         "Renault Group émet avec succès des obligations pour 750 millions d'euros",
         "Renault et EDF veulent faire baisser votre facture d’électricité",
@@ -226,8 +230,8 @@
       ]
     },
     "Engie": {
-      "sentiment": 0.5,
-      "nb_news": 12,
+      "sentiment": 0.43,
+      "nb_news": 14,
       "titres_cles": [
         "Chauffage au gaz, la patronne d’Engie Catherine MacGregor vous conseille de changer de contrat avant l’hiver",
         "Engie maintient ses objectifs 2026, porté par ses activités au Royaume-Uni",
@@ -294,8 +298,8 @@
       ]
     },
     "STMicroelectronics": {
-      "sentiment": 0.13,
-      "nb_news": 15,
+      "sentiment": 0.14,
+      "nb_news": 14,
       "titres_cles": [
         "Ces 2 valeurs européennes IT pourraient profiter d’une régulation accrue de l’IA",
         "CAC 40 : la Bourse de Paris ouvre en hausse, portée par l'offre de Sanofi pour racheter l'américain Insmed",
@@ -339,11 +343,11 @@
     },
     "Thales": {
       "sentiment": 0.06,
-      "nb_news": 17,
+      "nb_news": 18,
       "titres_cles": [
         "Défense : Thales profitera-t-il en Bourse des performances d’Exail Technologies ? Faut-il investir ?",
-        "Thales veut mettre la main sur Lumibird pour bâtir un champion européen du laser",
-        "Thales entame des négociations exclusives pour acquérir 51,6% de Lumibird"
+        "CAC 40, Engie, L’Oréal, Thales, Capgemini, Nvidia… les actions en Bourse au programme de Momentum",
+        "Thales veut mettre la main sur Lumibird pour bâtir un champion européen du laser"
       ]
     },
     "Forvia": {
