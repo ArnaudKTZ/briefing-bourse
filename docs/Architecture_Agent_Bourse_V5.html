@@ -177,7 +177,7 @@ Remplace la roadmap V5 « plus d'agents sur la V4 ». Le virage du 25/06 change 
   <div class="card">
     <div class="card-title">Screener Fondamental CAC40 <span class="badge badge-gouv">INFO</span></div>
     <div class="card-freq">1×/mois — le 2, 8h30</div>
-    <div class="card-body">Créé le 01/11, automatise le quality-screen manuel du même jour (L'Oréal/Air Liquide/LVMH) sur les 39 valeurs. Version simplifiée assumée : yfinance donne un instantané 12 mois, pas 5-10 ans comme la recherche web manuelle. 5-6 critères (ROE, FCF, marges, couverture de dette, dilution), score sur l'univers complet, zéro achat automatique — une liste de candidats pour approfondir à la main. Audité par la Sentinelle Look-Ahead (usage live uniquement, jamais de simulation du passé).</div>
+    <div class="card-body">Créé le 01/11, automatise le quality-screen manuel du même jour (L'Oréal/Air Liquide/LVMH) sur les 39 valeurs. Version simplifiée assumée : yfinance donne un instantané 12 mois, pas 5-10 ans comme la recherche web manuelle. 5-6 critères (ROE, FCF, marges, couverture de dette, dilution), score sur l'univers complet, zéro achat automatique — une liste de candidats pour approfondir à la main. Audité par la Sentinelle Look-Ahead (usage live uniquement, jamais de simulation du passé). Un seul relevé par mois depuis le 30/11, voir B.36.</div>
   </div>
   <div class="card">
     <div class="card-title">Résultats US (géants du World) <span class="badge badge-gouv">INFO</span></div>
@@ -500,6 +500,10 @@ Remplace la roadmap V5 « plus d'agents sur la V4 ». Le virage du 25/06 change 
 
 <h3>B.35 Moins de mails : le bilan du dimanche (24/11)</h3>
 <p>Sur 11 types de mails, 5 portaient sur le trading actif abandonné le 23/08 (Shadow, Évaluateur, Professeur, Stratège, Screener). Beaucoup de lecture pour un labo 100 % virtuel. Désormais, Shadow, Évaluateur, Stratège et Screener continuent de tourner et de calculer, mais <strong>n'envoient plus de mail</strong>. Leur résumé arrive dans un seul mail, le <strong>bilan du dimanche à 18h</strong> (ex-réunion du Professeur), dans un encadré "Labo". Chaque ligne porte un badge "nouveau" si le rapport est plus récent que le bilan précédent, sinon "inchangé". Le conseil mensuel du Stratège y est repris en entier le dimanche qui suit sa sortie. Le mail d'échec d'API du Stratège est conservé. Pour rétablir un mail individuel : variable d'environnement <code>EMAIL_INDIVIDUEL=1</code> dans le workflow concerné.</p>
+
+<h3>B.36 Screener : un seul relevé par mois (30/11)</h3>
+<p>Le Screener est désormais lancé par cron-job.org le 2 du mois à 8h30, et le planning GitHub reste en secours plus tard dans la journée. Problème : le critère de dilution compare le nombre d'actions d'une entreprise à celui du relevé précédent. Au second passage, il se serait comparé au relevé du matin même. C'est comme se peser deux fois le même jour et en conclure qu'on n'a pas grossi dans le mois : la dilution serait ressortie à 0 % partout, sans aucune erreur visible.</p>
+<p>Deux garde-fous : (1) si un relevé complet du mois existe déjà, le second passage s'arrête sans rien toucher ; (2) si Yahoo ne donne le nombre d'actions que pour moins de 30 valeurs, le passage échoue sans écraser le mois précédent, et le secours retente. Réserve : le relevé du 02/11 se comparait à un essai de la veille, sa colonne dilution ne mesure donc qu'un jour. Le premier vrai calcul sur un mois est celui du 02/12.</p>
 
 <h2 id="annexe-c">Annexe C — Glossaire</h2>
 

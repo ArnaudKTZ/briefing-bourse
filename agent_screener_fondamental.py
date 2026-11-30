@@ -70,6 +70,25 @@ FICHIER_RAPPORT = "screener_fondamental_cac40.json"
 SECTEUR_SANS_DETTE = "Banques/Finance"
 
 
+# En dessous, le relevé est jugé incomplet (Yahoo en panne partielle)
+MIN_VALEURS_EXPLOITABLES = 30
+
+
+def releve_exploitable(valeurs):
+    return sum(1 for v in valeurs if v.get("actions_circulation")) >= MIN_VALEURS_EXPLOITABLES
+
+
+def deja_fait_ce_mois(precedent, now):
+    """Vrai si un relevé complet de ce mois existe déjà. Le job est lancé deux
+    fois (cron-job.org, puis cron GitHub en secours) : sans ce garde-fou, le
+    second passage comparerait les actions à celles du matin même (dilution
+    toujours nulle)."""
+    if not precedent:
+        return False
+    return (precedent.get("date", "")[:7] == now.strftime("%Y-%m")
+            and releve_exploitable(precedent.get("valeurs", [])))
+
+
 def analyser_valeur(nom, ticker):
     info = yf.Ticker(ticker).info
     secteur = SECTEUR_PAR_VALEUR.get(nom, "?")
@@ -210,6 +229,10 @@ if __name__ == "__main__":
         with open(FICHIER_RAPPORT, "r", encoding="utf-8") as f:
             precedent = json.load(f)
 
+    if deja_fait_ce_mois(precedent, now):
+        print(f"Relevé du mois déjà fait le {precedent['date']} : rien à refaire.")
+        raise SystemExit(0)
+
     valeurs = []
     for nom, ticker in CAC40.items():
         try:
@@ -217,6 +240,11 @@ if __name__ == "__main__":
             valeurs.append(v)
         except Exception as e:
             print(f"  {nom} : indisponible ({e})")
+
+    # Relevé incomplet : on échoue sans écraser le mois précédent, le passage
+    # de secours (cron GitHub) refera une tentative.
+    if not releve_exploitable(valeurs):
+        raise SystemExit(f"Relevé incomplet ({len(valeurs)} valeurs lues) : rien d'enregistré.")
 
     valeurs = ajouter_dilution(valeurs, precedent)
     valeurs.sort(key=lambda v: (v["score"], v.get("upside_cible_pct") or -999), reverse=True)
