@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "heure": "01:19",
+  "heure": "06:45",
   "marche": {
     "sentiment_global": 0.2,
     "nb_articles": 20,
@@ -203,13 +203,9 @@
       ]
     },
     "Legrand": {
-      "sentiment": 0.36,
-      "nb_news": 11,
-      "titres_cles": [
-        "RBC relève Legrand à « surperformance » grâce à la demande des datacentres",
-        "Legrand progresse après des upgrades de Barclays et Kepler sur l’IA",
-        "Legrand annonce l’acquisition de Girtz Industries aux États-Unis"
-      ]
+      "sentiment": 0,
+      "nb_news": 0,
+      "titres_cles": []
     },
     "Publicis": {
       "sentiment": 0.92,
@@ -320,8 +316,8 @@
       "nb_news": 3,
       "titres_cles": [
         "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire",
-        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique",
-        "Edenred s'envole en Bourse après avoir été «approché par des fonds d'investissement»"
+        "Edenred s'envole en Bourse après avoir été «approché par des fonds d'investissement»",
+        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique"
       ]
     },
     "Accor": {
