@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-01",
-  "heure": "06:45",
+  "date": "2026-12-02",
+  "heure": "00:12",
   "marche": {
-    "sentiment_global": 0.2,
+    "sentiment_global": 0.45,
     "nb_articles": 20,
     "titres_cles": [
+      "Total : «rachats d’actions, dividendes… le géant du pétrole du CAC 40 arrose ses actionnaires !» L'oeil du Loup de Zurich",
       "La Bourse de Paris en forte hausse jeudi",
       "Bourse de Paris: hausse timide avant le retour de Wall Street",
       "CAC 40 : la Bourse retrouve des couleurs après le rebond de Wall Street",
-      "La Bourse de Paris termine en baisse, entraînée par le décrochage de Wall Street",
-      "La Bourse de Paris avance, entre recul du pétrole et inflation américaine"
+      "La Bourse de Paris termine en baisse, entraînée par le décrochage de Wall Street"
     ]
   },
   "valeurs": {
     "LVMH": {
       "sentiment": 0.0,
-      "nb_news": 11,
+      "nb_news": 12,
       "titres_cles": [
         "LVMH Acompte sur dividende 2026",
         "La Bourse de Paris termine dans le rouge dans un climat d'aversion pour le risque",
-        "Bernard Arnault pourra diriger la holding familiale de LVMH jusqu'à ses 95 ans"
+        "LVMH : Déclaration des transactions sur actions propres"
       ]
     },
     "TotalEnergies": {
-      "sentiment": 0.21,
-      "nb_news": 14,
+      "sentiment": 0.53,
+      "nb_news": 17,
       "titres_cles": [
-        "États-Unis : TotalEnergies renforce son partenariat avec Continental Resources pour développer sa production de gaz",
-        "Émirats arabes unis : TotalEnergies signe un accord d’approvisionnement en gaz naturel liquéfié d’une durée de cinq ans avec Adnoc Gas",
-        "Malaisie : TotalEnergies signe des accords pour acquérir une participation opérée dans deux champs gaziers offshore majeurs"
+        "Total : «rachats d’actions, dividendes… le géant du pétrole du CAC 40 arrose ses actionnaires !» L'oeil du Loup de Zurich",
+        "Total : «rachats d’actions, dividendes… le géant du pétrole du CAC 40 arrose ses actionnaires !» L'oeil du Loup de Zurich",
+        "États-Unis : TotalEnergies renforce son partenariat avec Continental Resources pour développer sa production de gaz"
       ]
     },
     "Hermès": {
@@ -50,7 +50,7 @@
       ]
     },
     "Schneider Electric": {
-      "sentiment": 0.56,
+      "sentiment": 0.62,
       "nb_news": 16,
       "titres_cles": [
         "Schneider Electric finira-t-il par profiter en Bourse du rachat de PTC ? Faut-il investir sur l’action ?",
@@ -59,8 +59,8 @@
       ]
     },
     "L'Oréal": {
-      "sentiment": 0.25,
-      "nb_news": 16,
+      "sentiment": 0.24,
+      "nb_news": 17,
       "titres_cles": [
         "Jefferies relève L’Oréal à l’achat et hausse son objectif de 44%",
         "Jefferies relève L’Oréal à Conserver avec un objectif de 377€",
@@ -77,8 +77,8 @@
       ]
     },
     "BNP Paribas": {
-      "sentiment": 0.21,
-      "nb_news": 19,
+      "sentiment": 0.28,
+      "nb_news": 18,
       "titres_cles": [
         "BNP Paribas abaisse sa note sur Micron en raison des risques sur les plans de capacité des hyperscalers",
         "GROUPE BNP PARIBAS : Rachat d'actions - déclaration des transactions sur actions propres du 16 novembre au 20 novembre 2026",
@@ -113,21 +113,21 @@
       ]
     },
     "Vinci": {
-      "sentiment": 0.25,
+      "sentiment": 0.15,
       "nb_news": 20,
       "titres_cles": [
-        "VINCI : Mise en œuvre du programme de rachat d’actions propres",
         "VINCI - 9M 2026 - NOUVELLES HAUSSES DU CHIFFRE D’AFFAIRES ET DES PRISES DE COMMANDES",
-        "VINCI remporte un contrat pour un data center dans la péninsule Ibérique"
+        "VINCI remporte un contrat pour un data center dans la péninsule Ibérique",
+        "VINCI Energies finalise l’acquisition de la société allemande All for One"
       ]
     },
     "Kering": {
-      "sentiment": -0.21,
-      "nb_news": 14,
+      "sentiment": -0.2,
+      "nb_news": 15,
       "titres_cles": [
         "CAC 40 : la Bourse de Paris en baisse avant la décision de Moody’s sur la dette française",
         "La Bourse de Paris termine dans le rouge dans un climat d'aversion pour le risque",
-        "LVMH, Hermès, Kering, Dior… «Opportunité d’investissement en Bourse pour un placement à long terme !»"
+        "Kering : Virginia Burlina nommée Directrice de la Création d'Alexander McQueen"
       ]
     },
     "Société Générale": {
@@ -185,12 +185,12 @@
       ]
     },
     "Capgemini": {
-      "sentiment": 0.11,
+      "sentiment": 0.21,
       "nb_news": 19,
       "titres_cles": [
+        "Total : «rachats d’actions, dividendes… le géant du pétrole du CAC 40 arrose ses actionnaires !» L'oeil du Loup de Zurich",
         "Capgemini sélectionné par la Commission européenne pour diriger un consortium dédié à la sécurité de l’IA et à l’évaluation des cyber-risques liés aux modèles d’IA avancés",
-        "Succès du treizième plan d’actionnariat salarié de Capgemini",
-        "La plupart des entreprises prévoient d’adopter une stratégie d’IA multi-modèles, alors que près de six sur dix ont subi des coûts liés à l’IA significativement supérieurs aux prévisions"
+        "Succès du treizième plan d’actionnariat salarié de Capgemini"
       ]
     },
     "Renault": {
@@ -203,9 +203,13 @@
       ]
     },
     "Legrand": {
-      "sentiment": 0,
-      "nb_news": 0,
-      "titres_cles": []
+      "sentiment": 0.36,
+      "nb_news": 11,
+      "titres_cles": [
+        "RBC relève Legrand à « surperformance » grâce à la demande des datacentres",
+        "Legrand progresse après des upgrades de Barclays et Kepler sur l’IA",
+        "Legrand annonce l’acquisition de Girtz Industries aux États-Unis"
+      ]
     },
     "Publicis": {
       "sentiment": 0.92,
@@ -258,7 +262,7 @@
       "titres_cles": []
     },
     "Teleperformance": {
-      "sentiment": 0.4,
+      "sentiment": 0.35,
       "nb_news": 20,
       "titres_cles": [
         "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 23 au 27 novembre 2026",
@@ -285,12 +289,12 @@
       ]
     },
     "Veolia": {
-      "sentiment": 0.6,
-      "nb_news": 15,
+      "sentiment": 0.75,
+      "nb_news": 16,
       "titres_cles": [
         "Dessalement : Veolia conforte sa position de leader avec des contrats d'envergure au Moyen-Orient",
-        "Veolia accélère la transformation de son portefeuille, axée sur la croissance, avec 570 M€ de cessions déjà signées en 2026 sur un total de 2 Md€",
-        "Le renforcement de la croissance au troisième trimestre et les solides résultats tirés par l’international confirment la valeur du positionnement stratégique de Veolia."
+        "Veolia accélère vers son ambition de 1Md€ de CA en 2030 dans les industries de l’IA, en soutenant leur croissance durable en Asie-Pacifique et dans le monde",
+        "Schneider Electric et Veolia annoncent un partenariat pour des solutions de refroidissement liquide pour centres de données"
       ]
     },
     "STMicroelectronics": {
@@ -316,8 +320,8 @@
       "nb_news": 3,
       "titres_cles": [
         "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire",
-        "Edenred s'envole en Bourse après avoir été «approché par des fonds d'investissement»",
-        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique"
+        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique",
+        "Edenred s'envole en Bourse après avoir été «approché par des fonds d'investissement»"
       ]
     },
     "Accor": {
@@ -347,12 +351,12 @@
       ]
     },
     "Forvia": {
-      "sentiment": 0.47,
+      "sentiment": 0.29,
       "nb_news": 17,
       "titres_cles": [
-        "Citi relève Forvia à l’achat, misant sur une confirmation des objectifs",
         "FORVIA : MISE EN OEUVRE DU PROGRAMME DE RACHAT D'ACTIONS APPROUVÉ PAR L'ASSEMBLÉE GÉNÉRALE DU 4 JUIN 2026",
-        "FORVIA FINALISE LA CESSION D’INTERIORS À APOLLO ET RENFORCE SON POSITIONNEMENT STRATÉGIQUE ET SA STRUCTURE FINANCIÈRE -  RÉDUCTION DE LA DETTE NETTE DE 1,1 MILLIARD D’EUROS"
+        "FORVIA FINALISE LA CESSION D’INTERIORS À APOLLO ET RENFORCE SON POSITIONNEMENT STRATÉGIQUE ET SA STRUCTURE FINANCIÈRE -  RÉDUCTION DE LA DETTE NETTE DE 1,1 MILLIARD D’EUROS",
+        "VENTES GLOBALEMENT STABLES AU T3, FINALISATION DE LA CESSION D’INTERIORS AU T4, OBJECTIFS 2026 CONFIRMÉS"
       ]
     }
   },
