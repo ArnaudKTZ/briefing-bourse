@@ -39,8 +39,9 @@ du 2e mois faute d'historique) :
   4. Marge nette >= 5%
   5. Couverture de dette (EBITDA/dette totale >= 15%) — exempté pour le
      secteur Banques/Finance (bilan structurellement différent)
-  6. Pas de dilution excessive (actions en circulation stables ou en baisse,
-     tolérance +2%/mois) — à partir du 2e mois
+  6. Pas de dilution excessive — à partir du 2e mois : sanctionnée si +5 %
+     d'un coup, ou +2 % deux mois de suite (entre 2 et 5 % une seule fois =
+     "à confirmer", le nombre d'actions Yahoo bruite de ±2-3 %/mois)
 
 Aucun achat automatique. Sort une liste de candidats pour revue humaine,
 dans l'esprit de la recherche individuelle du 01/11 (LVMH).
@@ -135,24 +136,50 @@ def analyser_valeur(nom, ticker):
     }
 
 
+SEUIL_DILUTION = 2.0        # % sur un mois
+SEUIL_DILUTION_NETTE = 5.0  # % sur un mois : sanctionné tout de suite
+
+
+def statut_dilution(variation, variation_mois_precedent):
+    """Le nombre d'actions de Yahoo bouge de ±2-3 % d'un mois à l'autre sans
+    événement réel (Teleperformance : 58,1 -> 59,7 -> 58,6 M entre le 01/11
+    et le 02/12). Ce bruit a la taille du seuil de 2 %. Règle :
+      - > 5 % d'un coup : dilution nette, sanctionnée ;
+      - entre 2 et 5 % : sanctionnée seulement si le mois précédent était
+        déjà au-dessus de 2 % (confirmée deux mois de suite) ;
+        sinon "à confirmer", pas de point retiré ;
+      - <= 2 % : pas de dilution."""
+    if variation > SEUIL_DILUTION_NETTE:
+        return "nette"
+    if variation > SEUIL_DILUTION:
+        if variation_mois_precedent is not None and variation_mois_precedent > SEUIL_DILUTION:
+            return "confirmee"
+        return "a_confirmer"
+    return "aucune"
+
+
 def ajouter_dilution(valeurs, precedent):
     """Compare les actions en circulation à celles du mois précédent.
     Pas de donnée au premier mois : critère non calculable, ignoré du score."""
-    anciennes = {v["nom"]: v.get("actions_circulation") for v in (precedent or {}).get("valeurs", [])}
+    anciennes = {v["nom"]: v for v in (precedent or {}).get("valeurs", [])}
     for v in valeurs:
-        ancien = anciennes.get(v["nom"])
+        ancienne = anciennes.get(v["nom"], {})
+        ancien = ancienne.get("actions_circulation")
         actuel = v.get("actions_circulation")
         if ancien and actuel:
             variation = (actuel - ancien) / ancien * 100
-            pas_dilue = variation <= 2.0
+            statut = statut_dilution(variation, ancienne.get("dilution_pct_1m"))
+            pas_dilue = statut in ("aucune", "a_confirmer")
             v["criteres"]["pas_de_dilution"] = pas_dilue
             v["dilution_pct_1m"] = round(variation, 2)
+            v["dilution_statut"] = statut
             if pas_dilue:
                 v["score"] += 1
             v["sur"] += 1
         else:
             v["criteres"]["pas_de_dilution"] = None
             v["dilution_pct_1m"] = None
+            v["dilution_statut"] = None
     return valeurs
 
 
@@ -160,13 +187,21 @@ def generer_html(now, valeurs, top):
     lignes = ""
     for v in top:
         c = v["criteres"]
+        a_confirmer = v.get("dilution_statut") == "a_confirmer"
+
+        def couleur(label, ok):
+            if label.startswith("Dilution") and a_confirmer:
+                return "#fff3e0;color:#e65100"
+            return '#e8f5e9;color:#2e7d32' if ok else ('#ffebee;color:#c62828' if ok is False else '#f5f5f5;color:#999')
+
         badges = "".join(
             f"<span style='display:inline-block;margin:0 3px 3px 0;padding:2px 6px;border-radius:3px;"
-            f"font-size:10px;background:{'#e8f5e9;color:#2e7d32' if ok else ('#ffebee;color:#c62828' if ok is False else '#f5f5f5;color:#999')};'>"
+            f"font-size:10px;background:{couleur(label, ok)};'>"
             f"{label}</span>"
             for label, ok in [("ROE", c.get("roe_15")), ("FCF", c.get("fcf_positif")),
                                ("Marge brute", c.get("marge_brute_15")), ("Marge nette", c.get("marge_nette_5")),
-                               ("Dette", c.get("couverture_dette")), ("Dilution", c.get("pas_de_dilution"))]
+                               ("Dette", c.get("couverture_dette")),
+                               ("Dilution à confirmer" if a_confirmer else "Dilution", c.get("pas_de_dilution"))]
         )
         upside = f"{v['upside_cible_pct']:+.1f}%" if v.get("upside_cible_pct") is not None else "—"
         lignes += f"""<tr style='border-bottom:1px solid #eee;'>
@@ -199,7 +234,8 @@ def generer_html(now, valeurs, top):
   </table>
   <p style='margin-top:16px;font-size:11px;color:#999;'>
     ROE &gt;= 15%, FCF positif, marge brute &gt;= 15%, marge nette &gt;= 5%, couverture dette EBITDA/dette &gt;= 15%
-    (exempté pour les banques), pas de dilution &gt;2%/mois (dès le 2e mois). "Cible analystes" = consensus
+    (exempté pour les banques), pas de dilution (dès le 2e mois) : &gt;5% sur un mois, ou &gt;2% deux mois de suite
+    (entre 2 et 5% une seule fois = "à confirmer", souvent du bruit Yahoo). "Cible analystes" = consensus
     Yahoo Finance, pas une valorisation indépendante.
   </p>
 </div>

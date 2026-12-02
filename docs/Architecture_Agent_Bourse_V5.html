@@ -506,6 +506,11 @@ Remplace la roadmap V5 « plus d'agents sur la V4 ». Le virage du 25/06 change 
 <p>Deux garde-fous : (1) si un relevé complet du mois existe déjà, le second passage s'arrête sans rien toucher ; (2) si Yahoo ne donne le nombre d'actions que pour moins de 30 valeurs, le passage échoue sans écraser le mois précédent, et le secours retente. Réserve : le relevé du 02/11 se comparait à un essai de la veille, sa colonne dilution ne mesure donc qu'un jour. Le premier vrai calcul sur un mois est celui du 02/12.</p>
 <p><strong>Surveillance.</strong> Le Watchdog contrôle maintenant aussi le Screener : si aucun relevé du mois n'existe à partir du 4, il alerte par mail, chaque jour ouvré, jusqu'à ce que le relevé soit fait. Un relevé incomplet, donc non enregistré, déclenche la même alerte.</p>
 
+<h3>B.37 Screener : une dilution doit être nette ou confirmée (02/12)</h3>
+<p>Le premier vrai calcul de dilution (02/12) a montré un défaut : le nombre d'actions donné par Yahoo bouge de 2 à 3 % d'un mois à l'autre sans aucun événement réel. Teleperformance est passée de 58,1 à 59,7 puis à 58,6 millions d'actions en un mois. Ce bruit a la même taille que le seuil de 2 % du critère, qui pouvait donc retirer ou rendre un point au hasard.</p>
+<p><strong>Le principe, par analogie : un capteur qui grésille.</strong> On ne déclenche pas l'alarme sur un seul pic modéré, on attend qu'il se répète, sauf si le pic est franc. La règle devient : plus de 5 % d'un coup = dilution nette, point retiré ; entre 2 et 5 % = point retiré seulement si le mois précédent dépassait déjà 2 % ; une seule fois entre 2 et 5 % = "à confirmer" (badge orange dans le mail), aucun point retiré.</p>
+<p><strong>Limites.</strong> Une vraie augmentation de capital modérée (entre 2 et 5 %, en une fois) passe sans sanction. C'est un choix assumé pour un filtre de premier passage. Une correction de données de plus de 5 % est sanctionnée à tort : Forvia (+6,3 % le 02/12, probablement Yahoo qui rattrape un chiffre faux) reste pénalisée. Sur le relevé du 02/12, la nouvelle règle ne change aucun score. Code : <code>statut_dilution()</code> dans <code>agent_screener_fondamental.py</code>, champ <code>dilution_statut</code> dans le JSON.</p>
+
 <h2 id="annexe-c">Annexe C — Glossaire</h2>
 
 <h3>C.1 Termes de bourse et de mesure</h3>
