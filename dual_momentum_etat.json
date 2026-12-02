@@ -1,6 +1,6 @@
 {
   "poche_rotative": "USA",
-  "date": "2026-11-01",
+  "date": "2026-12-02",
   "historique": [
     {
       "date": "2026-06-25",
@@ -48,6 +48,14 @@
       "momentums": {
         "World": 15.7,
         "USA": 15.6
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "poche": "USA",
+      "momentums": {
+        "World": 15.1,
+        "USA": 15.1
       }
     }
   ]
