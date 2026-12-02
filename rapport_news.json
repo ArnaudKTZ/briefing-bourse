@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "heure": "06:45",
+  "heure": "10:23",
   "marche": {
     "sentiment_global": 0.45,
     "nb_articles": 20,
@@ -23,12 +23,12 @@
       ]
     },
     "TotalEnergies": {
-      "sentiment": 0.53,
-      "nb_news": 17,
+      "sentiment": 0.56,
+      "nb_news": 18,
       "titres_cles": [
         "Total : «rachats d’actions, dividendes… le géant du pétrole du CAC 40 arrose ses actionnaires !» L'oeil du Loup de Zurich",
         "Total : «rachats d’actions, dividendes… le géant du pétrole du CAC 40 arrose ses actionnaires !» L'oeil du Loup de Zurich",
-        "États-Unis : TotalEnergies renforce son partenariat avec Continental Resources pour développer sa production de gaz"
+        "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc"
       ]
     },
     "Hermès": {
@@ -68,8 +68,8 @@
       ]
     },
     "Sanofi": {
-      "sentiment": 0.61,
-      "nb_news": 18,
+      "sentiment": 0.58,
+      "nb_news": 19,
       "titres_cles": [
         "Sanofi profitera en Bourse d’une acquisition historique qui change la donne ! Faut-il investir sur l’action ?",
         "Les actions d’Insmed bondissent de plus de 18% sur des rumeurs de rachat par Sanofi",
@@ -122,8 +122,8 @@
       ]
     },
     "Kering": {
-      "sentiment": -0.2,
-      "nb_news": 15,
+      "sentiment": -0.19,
+      "nb_news": 16,
       "titres_cles": [
         "CAC 40 : la Bourse de Paris en baisse avant la décision de Moody’s sur la dette française",
         "La Bourse de Paris termine dans le rouge dans un climat d'aversion pour le risque",
@@ -185,7 +185,7 @@
       ]
     },
     "Capgemini": {
-      "sentiment": 0.21,
+      "sentiment": 0.26,
       "nb_news": 19,
       "titres_cles": [
         "Total : «rachats d’actions, dividendes… le géant du pétrole du CAC 40 arrose ses actionnaires !» L'oeil du Loup de Zurich",
