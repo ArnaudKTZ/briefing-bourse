@@ -1,5 +1,5 @@
 {
-  "capital": 5815.360000000001,
+  "capital": 3378.6099999999997,
   "positions": {
     "Publicis": {
       "nb_actions": 10,
@@ -36,6 +36,30 @@
       "stop_pct": 0.0294,
       "tp_pct": 0.0588,
       "score_entree": 83
+    },
+    "TotalEnergies": {
+      "nb_actions": 17,
+      "prix_entree": 81.73,
+      "date_entree": "2026-12-02",
+      "heure_entree": "11:01",
+      "secteur": "Énergie",
+      "cout_total": 1389.41,
+      "frais_achat": 6.95,
+      "stop_pct": 0.0314,
+      "tp_pct": 0.0628,
+      "score_entree": 81
+    },
+    "BNP Paribas": {
+      "nb_actions": 11,
+      "prix_entree": 94.11,
+      "date_entree": "2026-12-02",
+      "heure_entree": "11:01",
+      "secteur": "Banques/Finance",
+      "cout_total": 1035.21,
+      "frais_achat": 5.18,
+      "stop_pct": 0.0416,
+      "tp_pct": 0.0832,
+      "score_entree": 81
     }
   },
   "historique_valeur": {
@@ -135,7 +159,7 @@
     "2026-11-27": 9171.11,
     "2026-11-30": 9152.67,
     "2026-12-01": 9154.49,
-    "2026-12-02": 9145.03
+    "2026-12-02": 9186.67
   },
   "trades": [
     {
