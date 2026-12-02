@@ -6818,5 +6818,35 @@
     "signal": "ACHETER",
     "raison": "Momentum intraday fort +2.07%",
     "envoyee": false
+  },
+  {
+    "date": "2026-12-02",
+    "heure": "16:01",
+    "nom": "TotalEnergies",
+    "cours": 82.44,
+    "score": 81,
+    "signal": "ACHETER",
+    "raison": "Momentum intraday fort +2.18%",
+    "envoyee": false
+  },
+  {
+    "date": "2026-12-02",
+    "heure": "16:01",
+    "nom": "BNP Paribas",
+    "cours": 95.17,
+    "score": 81,
+    "signal": "ACHETER",
+    "raison": "Momentum intraday fort +2.33%",
+    "envoyee": false
+  },
+  {
+    "date": "2026-12-02",
+    "heure": "16:01",
+    "nom": "Orange",
+    "cours": 15.38,
+    "score": 72,
+    "signal": "ACHETER",
+    "raison": "Momentum intraday fort +2.06%",
+    "envoyee": false
   }
 ]
