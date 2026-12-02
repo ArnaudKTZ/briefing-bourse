@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "heure": "01:07",
+  "heure": "07:30",
   "statuts": {
     "Agent News": {
       "ok": true,
@@ -8,7 +8,7 @@
     },
     "Briefing 7h": {
       "ok": true,
-      "msg": "OK — briefing du jour envoyé à 00:30"
+      "msg": "OK — briefing du jour envoyé à 07:03"
     },
     "Scoring intraday": {
       "ok": true,
@@ -44,11 +44,11 @@
     },
     "Dual Momentum (1er, 8h)": {
       "ok": null,
-      "msg": "pas encore exigible ce mois-ci (dernier : 2026-11-01)"
+      "msg": "pas encore exigible ce mois-ci (dernier : 2026-12-02)"
     },
     "Crypto DM (1er, 8h15)": {
       "ok": null,
-      "msg": "pas encore exigible ce mois-ci (dernier : 2026-12-01)"
+      "msg": "pas encore exigible ce mois-ci (dernier : 2026-12-02)"
     },
     "Screener (le 2, 8h30)": {
       "ok": null,
