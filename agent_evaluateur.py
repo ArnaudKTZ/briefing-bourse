@@ -144,6 +144,27 @@ def rendements_forward(historique, closes):
                 "golden_cross": d.get("golden_cross"),
                 "death_cross":  d.get("death_cross"),
             })
+    ajouter_exces(obs)
+    return obs
+
+
+def ajouter_exces(obs):
+    """Rendement EXCÉDENTAIRE : rendement de la valeur moins la moyenne de
+    tout l'univers CE JOUR-LÀ (o["exces"][h]). Avant le 02/12, les edges
+    comparaient la moyenne d'un groupe à la moyenne de toute la période :
+    un indicateur qui s'allume surtout les jours de hausse générale (ex.
+    Bollinger au-dessus de la bande haute) héritait de la hausse du marché.
+    Mesuré le 02/12 sur J+5 : +1,08 pt affiché contre +0,21 corrigé.
+    Calculé sur l'univers complet, avant tout découpage (régime, fenêtre)."""
+    par_jour = {}
+    for o in obs:
+        for h, r in o["rends"].items():
+            if r is not None:
+                par_jour.setdefault((o["date"], h), []).append(r)
+    moy_jour = {k: sum(v) / len(v) for k, v in par_jour.items()}
+    for o in obs:
+        o["exces"] = {h: (round(r - moy_jour[(o["date"], h)], 4) if r is not None else None)
+                      for h, r in o["rends"].items()}
     return obs
 
 
@@ -180,23 +201,26 @@ def stats_par_indicateur(obs, h=5):
     if m_uni is None:
         return None
 
-    def _bucket(vals):
-        vals = [v for v in vals if v is not None]
-        m = moyenne(vals)
-        return {"n": len(vals), "moy": m, "edge": round(m - m_uni, 2) if m is not None else None}
+    def _bucket(sel):
+        # "moy" = rendement brut moyen (lisible) ; "edge" = moyenne des
+        # rendements excédentaires (vs l'univers LE MÊME JOUR), voir ajouter_exces
+        sel = [o for o in sel if o["rends"].get(h) is not None]
+        m = moyenne([o["rends"][h] for o in sel])
+        e = moyenne([o["exces"][h] for o in sel])
+        return {"n": len(sel), "moy": m, "edge": round(e, 2) if e is not None else None}
 
-    rsi_res = {label: _bucket([o["rends"].get(h) for o in obs if rsi_bucket(o.get("rsi")) == label])
+    rsi_res = {label: _bucket([o for o in obs if rsi_bucket(o.get("rsi")) == label])
                for label in ["survente (<30)", "bas (30-45)", "neutre (45-55)", "haut (55-70)", "surachat (>=70)"]}
 
-    macd_res = {label: _bucket([o["rends"].get(h) for o in obs if o.get("macd") == label])
+    macd_res = {label: _bucket([o for o in obs if o.get("macd") == label])
                 for label in ["haussier", "baissier"]}
 
-    boll_res = {label: _bucket([o["rends"].get(h) for o in obs if boll_bucket(o.get("boll_zone")) == label])
+    boll_res = {label: _bucket([o for o in obs if boll_bucket(o.get("boll_zone")) == label])
                 for label in ["sous bande basse (survendu)", "dans les bandes", "au-dessus bande haute (suracheté)"]}
 
     cross_res = {
-        "golden cross actif": _bucket([o["rends"].get(h) for o in obs if o.get("golden_cross") is True]),
-        "death cross actif":  _bucket([o["rends"].get(h) for o in obs if o.get("death_cross") is True]),
+        "golden cross actif": _bucket([o for o in obs if o.get("golden_cross") is True]),
+        "death cross actif":  _bucket([o for o in obs if o.get("death_cross") is True]),
     }
 
     return {"univers_moy": m_uni, "rsi": rsi_res, "macd": macd_res,
@@ -310,24 +334,28 @@ def stats_groupes(obs, ics_par_jour, groupe_par_date, cle, groupes, h=5):
 
 
 def stats_horizon(obs, h):
-    """Edge des ACHETER et ÉVITER vs l'univers complet, à l'horizon h."""
-    univers = [o["rends"][h] for o in obs]
-    acheter = [o["rends"][h] for o in obs if o["signal"] == "ACHETER"]
-    eviter  = [o["rends"][h] for o in obs if o["signal"] == "ÉVITER"]
+    """Edge des ACHETER et ÉVITER vs l'univers complet LE MÊME JOUR, à
+    l'horizon h (moyenne des rendements excédentaires, voir ajouter_exces).
+    "moy" et "univers_moy" restent les rendements bruts, pour lecture."""
+    def _sel(signal):
+        return [o for o in obs if o["signal"] == signal and o["rends"].get(h) is not None]
+    acheter, eviter = _sel("ACHETER"), _sel("ÉVITER")
 
-    m_uni, m_ach, m_evi = moyenne(univers), moyenne(acheter), moyenne(eviter)
-    n_ach = len([v for v in acheter if v is not None])
-    n_evi = len([v for v in eviter if v is not None])
+    m_uni = moyenne([o["rends"][h] for o in obs])
+    m_ach = moyenne([o["rends"][h] for o in acheter])
+    m_evi = moyenne([o["rends"][h] for o in eviter])
+    e_ach = moyenne([o["exces"][h] for o in acheter])
+    e_evi = moyenne([o["exces"][h] for o in eviter])
     if m_uni is None:
         return None
     return {
         "univers_moy":  m_uni,
-        "acheter":      {"n": n_ach, "moy": m_ach,
-                         "edge": round(m_ach - m_uni, 2) if m_ach is not None else None,
-                         "edge_net": round(m_ach - m_uni - FRAIS_ALLER_RETOUR, 2) if m_ach is not None else None},
+        "acheter":      {"n": len(acheter), "moy": m_ach,
+                         "edge": round(e_ach, 2) if e_ach is not None else None,
+                         "edge_net": round(e_ach - FRAIS_ALLER_RETOUR, 2) if e_ach is not None else None},
         # Pour ÉVITER, un edge POSITIF = les valeurs évitées font pire que l'univers = signal utile
-        "eviter":       {"n": n_evi, "moy": m_evi,
-                         "edge": round(m_uni - m_evi, 2) if m_evi is not None else None},
+        "eviter":       {"n": len(eviter), "moy": m_evi,
+                         "edge": round(-e_evi, 2) if e_evi is not None else None},
     }
 
 
