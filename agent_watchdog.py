@@ -219,6 +219,11 @@ SURVEILLANCE_PERIODIQUE = [
     ("Crypto DM (1er, 8h15)",     "crypto_dm_etat.json",       {"jour_du_mois": 1, "tolerance": 2}),
     ("Screener (le 2, 8h30)",     "screener_fondamental_cac40.json", {"jour_du_mois": 2, "tolerance": 2}),
     ("Stratège (le 4, 18h)",      "stratege_rapport.json",     {"jour_du_mois": 4, "tolerance": 2}),
+    # Ajout du 02/12 : du 19/11 au 02/12, l'agent a été sauté chaque matin
+    # (secret SEC_USER_AGENT sans "@"), sans rien dans les mails. "maj" est
+    # réécrit à chaque passage réussi, même sans nouvelle publication, donc un
+    # "maj" ancien = agent sauté ou SEC injoignable. 3 jours couvrent un week-end.
+    ("Résultats US (briefing 7h)", "resultats_us.json",        {"max_age_jours": 3, "champ_date": "maj"}),
 ]
 
 
@@ -228,7 +233,7 @@ def verifier_periodique(fichier, cadence):
     data = charger_json(fichier)
     if not data:
         return False, f"{fichier} introuvable"
-    date_str = data.get("date", "")
+    date_str = data.get(cadence.get("champ_date", "date"), "")
     try:
         d = datetime.date.fromisoformat(date_str)
     except (ValueError, TypeError):
@@ -239,7 +244,8 @@ def verifier_periodique(fichier, cadence):
     if "max_age_jours" in cadence:
         if age <= cadence["max_age_jours"]:
             return True, f"OK — dernier rapport le {date_str} (il y a {age} j)"
-        return False, f"dernier rapport le {date_str} (il y a {age} j, cadence hebdo dépassée)"
+        return False, (f"dernier rapport le {date_str} (il y a {age} j, "
+                       f"plus de {cadence['max_age_jours']} j sans passage)")
 
     jour_attendu = cadence["jour_du_mois"]
     if today.day < jour_attendu + cadence.get("tolerance", 2):
