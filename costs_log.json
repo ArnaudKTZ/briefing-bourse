@@ -1,15 +1,6 @@
 [
   {
     "date": "2026-09-22",
-    "heure": "05:03",
-    "agent": "briefing",
-    "model": "claude-sonnet-4-6",
-    "input": 7718,
-    "output": 6711,
-    "usd": 0.123819
-  },
-  {
-    "date": "2026-09-22",
     "heure": "09:01",
     "agent": "scoring_intraday",
     "model": "claude-haiku-4-5-20251001",
@@ -4498,5 +4489,14 @@
     "input": 7816,
     "output": 5784,
     "usd": 0.110208
+  },
+  {
+    "date": "2026-12-02",
+    "heure": "08:10",
+    "agent": "scoring_intraday",
+    "model": "claude-haiku-4-5-20251001",
+    "input": 362,
+    "output": 57,
+    "usd": 0.000647
   }
 ]
