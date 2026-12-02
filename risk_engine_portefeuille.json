@@ -1,5 +1,5 @@
 {
-  "capital": 3378.6099999999997,
+  "capital": 2575.8999999999996,
   "positions": {
     "Publicis": {
       "nb_actions": 10,
@@ -60,6 +60,18 @@
       "stop_pct": 0.0416,
       "tp_pct": 0.0832,
       "score_entree": 81
+    },
+    "Airbus": {
+      "nb_actions": 4,
+      "prix_entree": 199.68,
+      "date_entree": "2026-12-02",
+      "heure_entree": "13:16",
+      "secteur": "Industrie/Défense",
+      "cout_total": 798.72,
+      "frais_achat": 3.99,
+      "stop_pct": 0.056,
+      "tp_pct": 0.112,
+      "score_entree": 83
     }
   },
   "historique_valeur": {
@@ -159,7 +171,7 @@
     "2026-11-27": 9171.11,
     "2026-11-30": 9152.67,
     "2026-12-01": 9154.49,
-    "2026-12-02": 9196.1
+    "2026-12-02": 9221.07
   },
   "trades": [
     {
