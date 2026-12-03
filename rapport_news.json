@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-02",
-  "heure": "10:23",
+  "date": "2026-12-03",
+  "heure": "05:20",
   "marche": {
-    "sentiment_global": 0.45,
-    "nb_articles": 20,
+    "sentiment_global": 0.06,
+    "nb_articles": 17,
     "titres_cles": [
-      "Total : «rachats d’actions, dividendes… le géant du pétrole du CAC 40 arrose ses actionnaires !» L'oeil du Loup de Zurich",
       "La Bourse de Paris en forte hausse jeudi",
       "Bourse de Paris: hausse timide avant le retour de Wall Street",
-      "CAC 40 : la Bourse retrouve des couleurs après le rebond de Wall Street",
-      "La Bourse de Paris termine en baisse, entraînée par le décrochage de Wall Street"
+      "La Bourse de Paris termine en baisse, entraînée par le décrochage de Wall Street",
+      "La Bourse de Paris avance, entre recul du pétrole et inflation américaine",
+      "La Bourse de Paris en hausse, soutenue par Sanofi"
     ]
   },
   "valeurs": {
     "LVMH": {
       "sentiment": 0.0,
-      "nb_news": 12,
+      "nb_news": 7,
       "titres_cles": [
         "LVMH Acompte sur dividende 2026",
         "La Bourse de Paris termine dans le rouge dans un climat d'aversion pour le risque",
@@ -23,44 +23,44 @@
       ]
     },
     "TotalEnergies": {
-      "sentiment": 0.56,
-      "nb_news": 18,
+      "sentiment": 0.29,
+      "nb_news": 14,
       "titres_cles": [
-        "Total : «rachats d’actions, dividendes… le géant du pétrole du CAC 40 arrose ses actionnaires !» L'oeil du Loup de Zurich",
-        "Total : «rachats d’actions, dividendes… le géant du pétrole du CAC 40 arrose ses actionnaires !» L'oeil du Loup de Zurich",
-        "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc"
+        "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc",
+        "États-Unis : TotalEnergies renforce son partenariat avec Continental Resources pour développer sa production de gaz",
+        "Émirats arabes unis : TotalEnergies signe un accord d’approvisionnement en gaz naturel liquéfié d’une durée de cinq ans avec Adnoc Gas"
       ]
     },
     "Hermès": {
-      "sentiment": -0.31,
-      "nb_news": 13,
+      "sentiment": -0.33,
+      "nb_news": 6,
       "titres_cles": [
-        "Hermès : l’action chute en Bourse après des ventes trimestrielles sous les attentes",
         "Citi abaisse son objectif de cours sur Hermès en raison de la faiblesse persistante en Chine",
-        "La Bourse de Paris termine dans le rouge dans un climat d'aversion pour le risque"
+        "La Bourse de Paris termine dans le rouge dans un climat d'aversion pour le risque",
+        "Hermès International : Actions et droits de vote au 31 octobre 2026"
       ]
     },
     "Airbus": {
       "sentiment": 0.27,
-      "nb_news": 15,
+      "nb_news": 11,
       "titres_cles": [
         "Cerberus Capital s’accorde pour racheter l’unité spatiale d’Airbus en Floride",
-        "Airbus accélère ses livraisons en octobre et vise un nouveau record en 2026",
-        "Airbus livre 74 appareils en octobre et vise un record de livraisons en 2026"
+        "Airbus livre 74 appareils en octobre et vise un record de livraisons en 2026",
+        "[Communiqué de presse] La croissance du Groupe iliad s'accélère au 3ème trimestre 2026"
       ]
     },
     "Schneider Electric": {
-      "sentiment": 0.62,
-      "nb_news": 16,
+      "sentiment": 0.14,
+      "nb_news": 7,
       "titres_cles": [
-        "Schneider Electric finira-t-il par profiter en Bourse du rachat de PTC ? Faut-il investir sur l’action ?",
-        "Schneider Electric signe un trimestre record et relève une nouvelle fois ses objectifs pour 2026",
-        "Bourse : faut-il investir sur Schneider Electric, qui signe avec le rachat de PTC un tournant stratégique majeur ?"
+        "Schneider Electric et Veolia annoncent un partenariat pour des solutions de refroidissement liquide pour centres de données",
+        "Schneider Electric lève 6 milliards € via un placement accéléré, l’action recule",
+        "L’avenir énergétique du Canada au cœur des débats : Schneider Electric lance les Journées de l’innovation Canada"
       ]
     },
     "L'Oréal": {
-      "sentiment": 0.24,
-      "nb_news": 17,
+      "sentiment": 0.27,
+      "nb_news": 15,
       "titres_cles": [
         "Jefferies relève L’Oréal à l’achat et hausse son objectif de 44%",
         "Jefferies relève L’Oréal à Conserver avec un objectif de 377€",
@@ -68,17 +68,17 @@
       ]
     },
     "Sanofi": {
-      "sentiment": 0.58,
-      "nb_news": 19,
+      "sentiment": 0.5,
+      "nb_news": 14,
       "titres_cles": [
-        "Sanofi profitera en Bourse d’une acquisition historique qui change la donne ! Faut-il investir sur l’action ?",
         "Les actions d’Insmed bondissent de plus de 18% sur des rumeurs de rachat par Sanofi",
-        "Communiqué de presse : T3 2026 : croissance à deux chiffres du chiffre d’affaires et du BNPA ; révision à la hausse des perspectives 2026"
+        "Communiqué de presse : T3 2026 : croissance à deux chiffres du chiffre d’affaires et du BNPA ; révision à la hausse des perspectives 2026",
+        "La Bourse de Paris en hausse, soutenue par Sanofi"
       ]
     },
     "BNP Paribas": {
-      "sentiment": 0.28,
-      "nb_news": 18,
+      "sentiment": 0.35,
+      "nb_news": 17,
       "titres_cles": [
         "BNP Paribas abaisse sa note sur Micron en raison des risques sur les plans de capacité des hyperscalers",
         "GROUPE BNP PARIBAS : Rachat d'actions - déclaration des transactions sur actions propres du 16 novembre au 20 novembre 2026",
@@ -86,31 +86,27 @@
       ]
     },
     "Air Liquide": {
-      "sentiment": 0.69,
-      "nb_news": 16,
+      "sentiment": 0.55,
+      "nb_news": 11,
       "titres_cles": [
         "« Mettre l’air dans l’IA » : Air Liquide en hausse après la double upgrade de BofA à Achat",
-        "Air Liquide : 4 milliards d'euros de rachats d'actions pour doper le rendement",
-        "Air Liquide : des investissements record qui préparent la croissance future"
+        "Air Liquide : des investissements record qui préparent la croissance future",
+        "Bourse : Air liquide prépare la croissance future, «se renforce sur les tendances industrielles de long terme»"
       ]
     },
     "Safran": {
-      "sentiment": 0.18,
-      "nb_news": 11,
+      "sentiment": 0.29,
+      "nb_news": 7,
       "titres_cles": [
-        "Safran porté par une forte demande en moteurs civils et pièces de rechange, rentabilité record",
-        "CAC 40 : la Bourse de Paris en baisse avant la décision de Moody’s sur la dette française",
-        "Safran «profite des retards de livraison d’Airbus et Boeing !» En Bourse, les actions ont-elles du potentiel ?"
+        "Safran «profite des retards de livraison d’Airbus et Boeing !» En Bourse, les actions ont-elles du potentiel ?",
+        "Dassault Aviation signe un accord de coopération avec l’AED Cluster Portugal",
+        "Safran prolonge jusqu'en 2030 le mandat de son directeur général Olivier Andriès"
       ]
     },
     "Danone": {
-      "sentiment": 0.46,
-      "nb_news": 13,
-      "titres_cles": [
-        "Danone finalise l’acquisition de MADE Group, renforçant ainsi sa présence dans les segments en forte croissance de la nutrition saine en Asie-Pacifique",
-        "Les actions Danone progressent après la révision à la hausse de Deutsche Bank",
-        "Danone finalise l’acquisition de Huel et étend son portefeuille dans la Nutrition fonctionnelle"
-      ]
+      "sentiment": 0,
+      "nb_news": 0,
+      "titres_cles": []
     },
     "Vinci": {
       "sentiment": 0.15,
@@ -122,30 +118,30 @@
       ]
     },
     "Kering": {
-      "sentiment": -0.19,
-      "nb_news": 16,
+      "sentiment": -0.08,
+      "nb_news": 12,
       "titres_cles": [
-        "CAC 40 : la Bourse de Paris en baisse avant la décision de Moody’s sur la dette française",
         "La Bourse de Paris termine dans le rouge dans un climat d'aversion pour le risque",
-        "Kering : Virginia Burlina nommée Directrice de la Création d'Alexander McQueen"
+        "Kering : Virginia Burlina nommée Directrice de la Création d'Alexander McQueen",
+        "Kering : Publication mensuelle du nombre d’actions composant le capital et du nombre total de droits de vote (Novembre 2026)"
       ]
     },
     "Société Générale": {
-      "sentiment": 0.62,
-      "nb_news": 16,
+      "sentiment": 0.25,
+      "nb_news": 12,
       "titres_cles": [
-        "Société Générale dépasse les attentes : bénéfice net record au troisième trimestre",
         "Société Générale : Achèvement du programme de rachat d’actions exceptionnel à des fins d’annulation pour un montant total de 1,5 milliard d’euros",
-        "Bourse : BNP Paribas, SG, Crédit agricole… Les banques du CAC 40 portées par une hausse continue des profits"
+        "Société Générale : Information sur les opérations effectuées dans le cadre d’un programme de rachat d’actions",
+        "Société Générale : Mise à disposition du troisième amendement au document d’enregistrement universel 2026"
       ]
     },
     "Stellantis": {
-      "sentiment": 0.54,
-      "nb_news": 13,
+      "sentiment": 0.73,
+      "nb_news": 11,
       "titres_cles": [
         "La Bourse de Paris en forte hausse jeudi",
         "Stellantis et Renault en hausse après l’accord UE-Chine sur les hybrides",
-        "Stellantis (Peugeot, Fiat, Chrysler) accroît ses ventes et réduit de 90% sa perte nette"
+        "Renault profite de la montée en puissance de la R5, du potentiel en Bourse ?"
       ]
     },
     "Saint-Gobain": {
@@ -167,39 +163,35 @@
       ]
     },
     "Pernod Ricard": {
-      "sentiment": 0.12,
-      "nb_news": 17,
-      "titres_cles": [
-        "SUCCES DE L'OFFRE DE RACHAT SUR LES OBLIGATIONS DE PERNOD RICARD",
-        "PERNOD RICARD ANNONCE LE LANCEMENT D'UNE OFFRE DE RACHAT SUR SEPT SOUCHES D'OBLIGATIONS EXISTANTES VENANT A ECHEANCE EN SEPTEMBRE 2027, OCTOBRE 2027, NOVEMBRE 2028, AVRIL 2030, NOVEMBRE 2030, MARS 2032 ET NOVEMBRE 2032, ET ANNONCE SON INTENTION ...",
-        "Pernod Ricard : le chiffre d’affaires chute de 6% au premier trimestre, pénalisé par la Chine et les Etats-Unis"
-      ]
+      "sentiment": 0,
+      "nb_news": 0,
+      "titres_cles": []
     },
     "Michelin": {
-      "sentiment": 0.22,
-      "nb_news": 18,
+      "sentiment": 0.31,
+      "nb_news": 16,
       "titres_cles": [
         "Sodexo crée un Conseil d’Innovation Culinaire afin de mobiliser l’expertise et la créativité de chefs renommés au bénéfice de ses clients et consommateurs",
         "Morgan Stanley optimiste sur Continental grâce à la hausse des marges pneus",
-        "CAC 40 : vague de résultats trimestriels, Carrefour chute et EssilorLuxottica s'envole"
+        "Michelin : Le chiffre d'affaires du Groupe progresse de 1,0 % hors effet de change et 0,1 % à iso-périmètre et change, tiré par la marque MICHELIN, un mix favorable et des acquisitions ciblées en PCS. Guidance annuelle confirmée."
       ]
     },
     "Capgemini": {
-      "sentiment": 0.26,
-      "nb_news": 19,
+      "sentiment": 0.12,
+      "nb_news": 16,
       "titres_cles": [
-        "Total : «rachats d’actions, dividendes… le géant du pétrole du CAC 40 arrose ses actionnaires !» L'oeil du Loup de Zurich",
         "Capgemini sélectionné par la Commission européenne pour diriger un consortium dédié à la sécurité de l’IA et à l’évaluation des cyber-risques liés aux modèles d’IA avancés",
-        "Succès du treizième plan d’actionnariat salarié de Capgemini"
+        "Succès du treizième plan d’actionnariat salarié de Capgemini",
+        "La plupart des entreprises prévoient d’adopter une stratégie d’IA multi-modèles, alors que près de six sur dix ont subi des coûts liés à l’IA significativement supérieurs aux prévisions"
       ]
     },
     "Renault": {
-      "sentiment": 0.0,
-      "nb_news": 13,
+      "sentiment": 0.14,
+      "nb_news": 7,
       "titres_cles": [
         "Renault Group émet avec succès des obligations pour 750 millions d'euros",
-        "Renault et EDF veulent faire baisser votre facture d’électricité",
-        "Renault, Stellantis, Tesla, Nvidia, Uber… En Bourse, «qui seront les gagnants des mobilités du futur, en quête de rentabilité ?»"
+        "Information sur la date de la prochaine  Assemblée générale des actionnaires de Renault S.A.",
+        "Renault Group démontre la résilience de son chiffre d’affaires au 3ème trimestre et confirme ses perspectives financières 2026"
       ]
     },
     "Legrand": {
@@ -221,8 +213,8 @@
       ]
     },
     "Bouygues": {
-      "sentiment": 0.36,
-      "nb_news": 14,
+      "sentiment": 0.45,
+      "nb_news": 11,
       "titres_cles": [
         "Bouygues : bénéfice net en forte hausse, «malgré l'impact» de la contribution exceptionnelle sur les bénéfices",
         "Bouygues : Résultats du Groupe des neuf premiers mois très solides, ROCA annuel du Groupe désormais attendu en légère hausse",
@@ -230,17 +222,17 @@
       ]
     },
     "Engie": {
-      "sentiment": 0.43,
-      "nb_news": 14,
+      "sentiment": 0.67,
+      "nb_news": 3,
       "titres_cles": [
-        "Chauffage au gaz, la patronne d’Engie Catherine MacGregor vous conseille de changer de contrat avant l’hiver",
-        "Engie maintient ses objectifs 2026, porté par ses activités au Royaume-Uni",
-        "Un faux conseiller Engie qui connaît votre numéro de contrat ? Des données de clients ont été volées"
+        "Sitetracker choisi par BNZ pour soutenir la croissance évolutive des énergies renouvelables multitechnologiques en Europe du Sud",
+        "Prix du gaz : comment limiter la hausse de sa facture en 2027",
+        "Macron chez Airbus lundi à Toulouse"
       ]
     },
     "Orange": {
-      "sentiment": 0.82,
-      "nb_news": 17,
+      "sentiment": 0.94,
+      "nb_news": 16,
       "titres_cles": [
         "Orange : Orange annonce avoir procédé à l'acquisition d'actions propres dans le cadre de son programme de rachat d'actions",
         "Orange : Orange maintient une solide croissance de son chiffre d’affaires au troisième trimestre et relève son objectif de croissance d’EBITDAaL sur l’année",
@@ -248,13 +240,9 @@
       ]
     },
     "Vivendi": {
-      "sentiment": 0.0,
-      "nb_news": 8,
-      "titres_cles": [
-        "Vivendi : Information relative au nombre total de droits de vote et d’actions composant le capital social",
-        "VIVENDI : CHIFFRE D’AFFAIRES DU TROISIÈME TRIMESTRE ET DES NEUF PREMIERS MOIS DE 2026",
-        "Vivendi: Information relative au nombre total de droits de vote et d’actions composant le capital social"
-      ]
+      "sentiment": 0,
+      "nb_news": 0,
+      "titres_cles": []
     },
     "Eurofins Scientific": {
       "sentiment": 0,
@@ -262,8 +250,8 @@
       "titres_cles": []
     },
     "Teleperformance": {
-      "sentiment": 0.35,
-      "nb_news": 20,
+      "sentiment": 0.41,
+      "nb_news": 17,
       "titres_cles": [
         "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 23 au 27 novembre 2026",
         "JACQUET METALS SA : PROGRAMME DE RACHAT DE TITRES",
@@ -271,12 +259,12 @@
       ]
     },
     "Alstom": {
-      "sentiment": 0.0,
-      "nb_news": 19,
+      "sentiment": -0.33,
+      "nb_news": 9,
       "titres_cles": [
         "Les actions Alstom chutent de 6% après des avertissements de J.P. Morgan et Citi",
-        "Alstom revoit fortement ses objectifs de rentabilité pour 2026-2027 et plonge de 30% en Bourse",
-        "Alstom décroche un contrat de 1,2 milliard d’euros dont le client reste secret"
+        "ALSTOM S.A : Résultats préliminaires d’Alstom pour le premier semestre de l’exercice fiscal 2026/27 Perspectives 2026/27 ajustées en raison de certaines difficultés d’exécution en Europe. Plans opérationnels et mesures de désendettement",
+        "ALSTOM S.A : Alstom signe une prolongation de contrat de services de 15 ans, d’une valeur de près de 1 milliard d’euros, avec Greater Anglia, au Royaume-Uni"
       ]
     },
     "Worldline": {
@@ -298,17 +286,17 @@
       ]
     },
     "STMicroelectronics": {
-      "sentiment": 0.14,
-      "nb_news": 14,
+      "sentiment": 0.12,
+      "nb_news": 8,
       "titres_cles": [
         "Ces 2 valeurs européennes IT pourraient profiter d’une régulation accrue de l’IA",
-        "CAC 40 : la Bourse de Paris ouvre en hausse, portée par l'offre de Sanofi pour racheter l'américain Insmed",
-        "La Bourse de Paris en hausse, soutenue par Sanofi"
+        "La Bourse de Paris en hausse, soutenue par Sanofi",
+        "Les actions mondiales des semi-conducteurs s’envolent après l’introduction en bourse record d’Anthropic"
       ]
     },
     "Dassault Systèmes": {
-      "sentiment": 0.47,
-      "nb_news": 17,
+      "sentiment": 0.5,
+      "nb_news": 16,
       "titres_cles": [
         "Journée investisseurs 2026 de Dassault Systèmes : une nouvelle ère industrielle, un nouveau cycle de croissance ; objectif de hausse à deux chiffres du chiffre d’affaires et du BNPA en 2029",
         "Dassault Systèmes vise une croissance à deux chiffres d’ici 2029",
@@ -316,21 +304,17 @@
       ]
     },
     "Edenred": {
-      "sentiment": 0.0,
-      "nb_news": 3,
-      "titres_cles": [
-        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire",
-        "Edenred s'envole en Bourse après avoir été «approché par des fonds d'investissement»",
-        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique"
-      ]
+      "sentiment": 0,
+      "nb_news": 0,
+      "titres_cles": []
     },
     "Accor": {
-      "sentiment": 0.23,
+      "sentiment": 0.31,
       "nb_news": 13,
       "titres_cles": [
+        "Eleven signe un accord quinquennal en tant que partenaire mondial d'Accor pour le produit de portail Wi-Fi « Wi-Fi for ALL »",
         "Morgan Stanley dégrade Accor en raison de craintes liées à la dette",
-        "Accor Group et Hard Rock International signent un partenariat stratégique mondial",
-        "Morgan Stanley relève Accor à \"surpondérer\" grâce aux perspectives 2027"
+        "Accor Group et Hard Rock International signent un partenariat stratégique mondial"
       ]
     },
     "Eurazeo": {
@@ -342,17 +326,13 @@
       ]
     },
     "Thales": {
-      "sentiment": 0.06,
-      "nb_news": 18,
-      "titres_cles": [
-        "Défense : Thales profitera-t-il en Bourse des performances d’Exail Technologies ? Faut-il investir ?",
-        "Bourse : après la pépite de la défense Exail, Thales va-t-il signer un nouveau coup de maître avec Lumibird ?",
-        "CAC 40, Engie, L’Oréal, Thales, Capgemini, Nvidia… les actions en Bourse au programme de Momentum"
-      ]
+      "sentiment": 0,
+      "nb_news": 0,
+      "titres_cles": []
     },
     "Forvia": {
-      "sentiment": 0.29,
-      "nb_news": 17,
+      "sentiment": 0.31,
+      "nb_news": 16,
       "titres_cles": [
         "FORVIA : MISE EN OEUVRE DU PROGRAMME DE RACHAT D'ACTIONS APPROUVÉ PAR L'ASSEMBLÉE GÉNÉRALE DU 4 JUIN 2026",
         "FORVIA FINALISE LA CESSION D’INTERIORS À APOLLO ET RENFORCE SON POSITIONNEMENT STRATÉGIQUE ET SA STRUCTURE FINANCIÈRE -  RÉDUCTION DE LA DETTE NETTE DE 1,1 MILLIARD D’EUROS",
