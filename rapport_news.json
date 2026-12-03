@@ -1,8 +1,8 @@
 {
   "date": "2026-12-03",
-  "heure": "06:45",
+  "heure": "10:25",
   "marche": {
-    "sentiment_global": 0.06,
+    "sentiment_global": 0.0,
     "nb_articles": 17,
     "titres_cles": [
       "La Bourse de Paris en forte hausse jeudi",
@@ -23,7 +23,7 @@
       ]
     },
     "TotalEnergies": {
-      "sentiment": 0.29,
+      "sentiment": 0.21,
       "nb_news": 14,
       "titres_cles": [
         "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc",
@@ -271,12 +271,12 @@
       ]
     },
     "Alstom": {
-      "sentiment": -0.33,
-      "nb_news": 9,
+      "sentiment": -0.2,
+      "nb_news": 10,
       "titres_cles": [
         "Les actions Alstom chutent de 6% après des avertissements de J.P. Morgan et Citi",
-        "ALSTOM S.A : Résultats préliminaires d’Alstom pour le premier semestre de l’exercice fiscal 2026/27 Perspectives 2026/27 ajustées en raison de certaines difficultés d’exécution en Europe. Plans opérationnels et mesures de désendettement",
-        "ALSTOM S.A : Alstom signe une prolongation de contrat de services de 15 ans, d’une valeur de près de 1 milliard d’euros, avec Greater Anglia, au Royaume-Uni"
+        "ALSTOM S.A : Alstom remporte des contrats d’une valeur de 1,7 milliard de livres sterling (1,9 milliard d’euros) pour la modernisation du parc de métros de Southeastern au Royaume-Uni",
+        "ALSTOM S.A : Résultats préliminaires d’Alstom pour le premier semestre de l’exercice fiscal 2026/27 Perspectives 2026/27 ajustées en raison de certaines difficultés d’exécution en Europe. Plans opérationnels et mesures de désendettement"
       ]
     },
     "Worldline": {
@@ -289,8 +289,8 @@
       ]
     },
     "Veolia": {
-      "sentiment": 0.75,
-      "nb_news": 16,
+      "sentiment": 0.71,
+      "nb_news": 17,
       "titres_cles": [
         "Dessalement : Veolia conforte sa position de leader avec des contrats d'envergure au Moyen-Orient",
         "Veolia accélère vers son ambition de 1Md€ de CA en 2030 dans les industries de l’IA, en soutenant leur croissance durable en Asie-Pacifique et dans le monde",
