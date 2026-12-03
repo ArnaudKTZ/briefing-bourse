@@ -1,5 +1,5 @@
 {
-  "capital": 1220.2099999999998,
+  "capital": 483.94999999999993,
   "positions": {
     "Publicis": {
       "nb_actions": 10,
@@ -84,6 +84,18 @@
       "stop_pct": 0.0296,
       "tp_pct": 0.0592,
       "score_entree": 80
+    },
+    "Capgemini": {
+      "nb_actions": 6,
+      "prix_entree": 122.1,
+      "date_entree": "2026-12-03",
+      "heure_entree": "14:01",
+      "secteur": "Tech",
+      "cout_total": 732.6,
+      "frais_achat": 3.66,
+      "stop_pct": 0.054,
+      "tp_pct": 0.108,
+      "score_entree": 84
     }
   },
   "historique_valeur": {
@@ -184,7 +196,7 @@
     "2026-11-30": 9152.67,
     "2026-12-01": 9154.49,
     "2026-12-02": 9248.1,
-    "2026-12-03": 9236.8
+    "2026-12-03": 9223.38
   },
   "trades": [
     {
