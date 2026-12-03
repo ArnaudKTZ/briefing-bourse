@@ -6848,5 +6848,15 @@
     "signal": "ACHETER",
     "raison": "Momentum intraday fort +2.06%",
     "envoyee": false
+  },
+  {
+    "date": "2026-12-03",
+    "heure": "09:50",
+    "nom": "Airbus",
+    "cours": 201.6,
+    "score": 89,
+    "signal": "ACHETER",
+    "raison": "Score exceptionnel 89/100",
+    "envoyee": false
   }
 ]
