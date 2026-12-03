@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-02",
-  "heure": "07:30",
+  "date": "2026-12-03",
+  "heure": "06:23",
   "statuts": {
     "Agent News": {
       "ok": true,
-      "msg": "OK — 20 articles, sentiment +0.45"
+      "msg": "OK — 17 articles, sentiment +0.06"
     },
     "Briefing 7h": {
       "ok": true,
-      "msg": "OK — briefing du jour envoyé à 07:03"
+      "msg": "OK — briefing du jour envoyé à 05:38"
     },
     "Scoring intraday": {
       "ok": true,
-      "msg": "OK hier — 6 snapshot(s) enregistré(s)"
+      "msg": "OK hier — 8 snapshot(s) enregistré(s)"
     },
     "Circuit-breaker satellite": {
       "ok": true,
@@ -24,40 +24,46 @@
     },
     "Dividendes (lundi 8h05)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-11-30 (il y a 2 j)"
+      "msg": "OK — dernier rapport le 2026-11-30 (il y a 3 j)"
     },
     "Shadow (vendredi 18h35)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-11-28 (il y a 4 j)"
+      "msg": "OK — dernier rapport le 2026-11-28 (il y a 5 j)"
     },
     "Évaluateur (samedi 7h35)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-11-28 (il y a 4 j)"
+      "msg": "OK — dernier rapport le 2026-11-28 (il y a 5 j)"
     },
     "Veille (samedi 9h)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-11-28 (il y a 4 j)"
+      "msg": "OK — dernier rapport le 2026-11-28 (il y a 5 j)"
     },
     "Professeur (dimanche 18h)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-11-29 (il y a 3 j)"
+      "msg": "OK — dernier rapport le 2026-11-29 (il y a 4 j)"
     },
     "Dual Momentum (1er, 8h)": {
-      "ok": null,
-      "msg": "pas encore exigible ce mois-ci (dernier : 2026-12-02)"
+      "ok": true,
+      "msg": "OK — run mensuel du 2026-12-02"
     },
     "Crypto DM (1er, 8h15)": {
-      "ok": null,
-      "msg": "pas encore exigible ce mois-ci (dernier : 2026-12-02)"
+      "ok": true,
+      "msg": "OK — run mensuel du 2026-12-02"
     },
     "Screener (le 2, 8h30)": {
       "ok": null,
-      "msg": "pas encore exigible ce mois-ci (dernier : 2026-11-02)"
+      "msg": "pas encore exigible ce mois-ci (dernier : 2026-12-02)"
     },
     "Stratège (le 4, 18h)": {
       "ok": null,
       "msg": "pas encore exigible ce mois-ci (dernier : 2026-11-04)"
+    },
+    "Résultats US (briefing 7h)": {
+      "ok": false,
+      "msg": "dernier rapport le 2026-11-19 (il y a 14 j, plus de 3 j sans passage)"
     }
   },
-  "problemes": []
+  "problemes": [
+    "Résultats US (briefing 7h)"
+  ]
 }
