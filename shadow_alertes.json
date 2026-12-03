@@ -6858,5 +6858,25 @@
     "signal": "ACHETER",
     "raison": "Score exceptionnel 89/100",
     "envoyee": false
+  },
+  {
+    "date": "2026-12-03",
+    "heure": "17:19",
+    "nom": "Safran",
+    "cours": 315.5,
+    "score": 70,
+    "signal": "ACHETER",
+    "raison": "Momentum intraday fort +2.27%",
+    "envoyee": false
+  },
+  {
+    "date": "2026-12-03",
+    "heure": "17:19",
+    "nom": "STMicroelectronics",
+    "cours": 44.42,
+    "score": 76,
+    "signal": "ACHETER",
+    "raison": "Momentum intraday fort +3.16%",
+    "envoyee": false
   }
 ]
