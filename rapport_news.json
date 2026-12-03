@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "heure": "10:25",
+  "heure": "14:49",
   "marche": {
     "sentiment_global": 0.0,
     "nb_articles": 17,
@@ -41,13 +41,9 @@
       ]
     },
     "Airbus": {
-      "sentiment": 0.27,
-      "nb_news": 11,
-      "titres_cles": [
-        "Cerberus Capital s’accorde pour racheter l’unité spatiale d’Airbus en Floride",
-        "Airbus livre 74 appareils en octobre et vise un record de livraisons en 2026",
-        "[Communiqué de presse] La croissance du Groupe iliad s'accélère au 3ème trimestre 2026"
-      ]
+      "sentiment": 0,
+      "nb_news": 0,
+      "titres_cles": []
     },
     "Schneider Electric": {
       "sentiment": 0.14,
@@ -95,12 +91,12 @@
       ]
     },
     "Safran": {
-      "sentiment": 0.29,
-      "nb_news": 7,
+      "sentiment": 0.38,
+      "nb_news": 8,
       "titres_cles": [
+        "Défense: Safran signe un protocole d'accord pour acquérir 70,1 % du grec Theon",
         "Safran «profite des retards de livraison d’Airbus et Boeing !» En Bourse, les actions ont-elles du potentiel ?",
-        "Dassault Aviation signe un accord de coopération avec l’AED Cluster Portugal",
-        "Safran prolonge jusqu'en 2030 le mandat de son directeur général Olivier Andriès"
+        "Dassault Aviation signe un accord de coopération avec l’AED Cluster Portugal"
       ]
     },
     "Danone": {
