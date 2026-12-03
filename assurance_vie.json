@@ -47,11 +47,12 @@
     "2026-11-27": 295.95,
     "2026-11-30": 297.39,
     "2026-12-01": 297.65,
-    "2026-12-02": 297.65
+    "2026-12-02": 297.65,
+    "2026-12-03": 300.22
   },
-  "cours_actuel": 5.037,
-  "var_jour": 1.11,
-  "valeur_actuelle": 297.65,
+  "cours_actuel": 5.099,
+  "var_jour": 1.23,
+  "valeur_actuelle": 300.22,
   "total_verse": 300.0,
   "cible": {
     "ETF": 70,
@@ -59,7 +60,7 @@
   },
   "minimum_ligne": 25,
   "allocation": {
-    "part_etf": 69.7,
+    "part_etf": 70.0,
     "cible_etf": 70,
     "prochain_versement": "2027-01-10",
     "conseil": null
