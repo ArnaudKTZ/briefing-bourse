@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "heure": "05:20",
+  "heure": "06:45",
   "marche": {
     "sentiment_global": 0.06,
     "nb_articles": 17,
@@ -104,9 +104,13 @@
       ]
     },
     "Danone": {
-      "sentiment": 0,
-      "nb_news": 0,
-      "titres_cles": []
+      "sentiment": 0.46,
+      "nb_news": 13,
+      "titres_cles": [
+        "Danone finalise l’acquisition de MADE Group, renforçant ainsi sa présence dans les segments en forte croissance de la nutrition saine en Asie-Pacifique",
+        "Les actions Danone progressent après la révision à la hausse de Deutsche Bank",
+        "Danone finalise l’acquisition de Huel et étend son portefeuille dans la Nutrition fonctionnelle"
+      ]
     },
     "Vinci": {
       "sentiment": 0.15,
@@ -163,9 +167,13 @@
       ]
     },
     "Pernod Ricard": {
-      "sentiment": 0,
-      "nb_news": 0,
-      "titres_cles": []
+      "sentiment": 0.19,
+      "nb_news": 16,
+      "titres_cles": [
+        "SUCCES DE L'OFFRE DE RACHAT SUR LES OBLIGATIONS DE PERNOD RICARD",
+        "PERNOD RICARD ANNONCE LE LANCEMENT D'UNE OFFRE DE RACHAT SUR SEPT SOUCHES D'OBLIGATIONS EXISTANTES VENANT A ECHEANCE EN SEPTEMBRE 2027, OCTOBRE 2027, NOVEMBRE 2028, AVRIL 2030, NOVEMBRE 2030, MARS 2032 ET NOVEMBRE 2032, ET ANNONCE SON INTENTION ...",
+        "Les actions européennes chutent, tirées par le CAC 40 et l’énergie"
+      ]
     },
     "Michelin": {
       "sentiment": 0.31,
@@ -240,9 +248,13 @@
       ]
     },
     "Vivendi": {
-      "sentiment": 0,
-      "nb_news": 0,
-      "titres_cles": []
+      "sentiment": 0.0,
+      "nb_news": 8,
+      "titres_cles": [
+        "Vivendi : Information relative au nombre total de droits de vote et d’actions composant le capital social",
+        "VIVENDI : CHIFFRE D’AFFAIRES DU TROISIÈME TRIMESTRE ET DES NEUF PREMIERS MOIS DE 2026",
+        "Vivendi: Information relative au nombre total de droits de vote et d’actions composant le capital social"
+      ]
     },
     "Eurofins Scientific": {
       "sentiment": 0,
@@ -304,9 +316,13 @@
       ]
     },
     "Edenred": {
-      "sentiment": 0,
-      "nb_news": 0,
-      "titres_cles": []
+      "sentiment": 0.0,
+      "nb_news": 3,
+      "titres_cles": [
+        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire",
+        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique",
+        "Edenred s'envole en Bourse après avoir été «approché par des fonds d'investissement»"
+      ]
     },
     "Accor": {
       "sentiment": 0.31,
@@ -326,9 +342,13 @@
       ]
     },
     "Thales": {
-      "sentiment": 0,
-      "nb_news": 0,
-      "titres_cles": []
+      "sentiment": 0.0,
+      "nb_news": 6,
+      "titres_cles": [
+        "Lumibird bondit de 17% après l’offre de Thales avec une prime de 25%",
+        "Thales sélectionné pour fournir à l'US Navy une capacité de lutte contre les mines de nouvelle génération",
+        "Latecoere : Extension de la maturité des PGE (Prêts Garantis par l’Etat)"
+      ]
     },
     "Forvia": {
       "sentiment": 0.31,
