@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-03",
-  "heure": "14:49",
+  "date": "2026-12-04",
+  "heure": "06:35",
   "marche": {
     "sentiment_global": 0.0,
-    "nb_articles": 17,
+    "nb_articles": 15,
     "titres_cles": [
       "La Bourse de Paris en forte hausse jeudi",
       "Bourse de Paris: hausse timide avant le retour de Wall Street",
@@ -41,9 +41,13 @@
       ]
     },
     "Airbus": {
-      "sentiment": 0,
-      "nb_news": 0,
-      "titres_cles": []
+      "sentiment": 0.27,
+      "nb_news": 11,
+      "titres_cles": [
+        "Cerberus Capital s’accorde pour racheter l’unité spatiale d’Airbus en Floride",
+        "Airbus livre 74 appareils en octobre et vise un record de livraisons en 2026",
+        "[Communiqué de presse] La croissance du Groupe iliad s'accélère au 3ème trimestre 2026"
+      ]
     },
     "Schneider Electric": {
       "sentiment": 0.14,
@@ -55,8 +59,8 @@
       ]
     },
     "L'Oréal": {
-      "sentiment": 0.27,
-      "nb_news": 15,
+      "sentiment": 0.31,
+      "nb_news": 13,
       "titres_cles": [
         "Jefferies relève L’Oréal à l’achat et hausse son objectif de 44%",
         "Jefferies relève L’Oréal à Conserver avec un objectif de 377€",
@@ -82,26 +86,26 @@
       ]
     },
     "Air Liquide": {
-      "sentiment": 0.55,
-      "nb_news": 11,
+      "sentiment": 1.0,
+      "nb_news": 3,
       "titres_cles": [
         "« Mettre l’air dans l’IA » : Air Liquide en hausse après la double upgrade de BofA à Achat",
-        "Air Liquide : des investissements record qui préparent la croissance future",
-        "Bourse : Air liquide prépare la croissance future, «se renforce sur les tendances industrielles de long terme»"
+        "La plus grosse usine française d'hydrogène vert inaugurée dans l'Aude",
+        "Air Liquide bondit après l’entrée d’Elliott à son capital"
       ]
     },
     "Safran": {
-      "sentiment": 0.38,
-      "nb_news": 8,
+      "sentiment": 0.5,
+      "nb_news": 4,
       "titres_cles": [
         "Défense: Safran signe un protocole d'accord pour acquérir 70,1 % du grec Theon",
-        "Safran «profite des retards de livraison d’Airbus et Boeing !» En Bourse, les actions ont-elles du potentiel ?",
-        "Dassault Aviation signe un accord de coopération avec l’AED Cluster Portugal"
+        "Dassault Aviation signe un accord de coopération avec l’AED Cluster Portugal",
+        "Safran prolonge jusqu'en 2030 le mandat de son directeur général Olivier Andriès"
       ]
     },
     "Danone": {
-      "sentiment": 0.46,
-      "nb_news": 13,
+      "sentiment": 0.58,
+      "nb_news": 12,
       "titres_cles": [
         "Danone finalise l’acquisition de MADE Group, renforçant ainsi sa présence dans les segments en forte croissance de la nutrition saine en Asie-Pacifique",
         "Les actions Danone progressent après la révision à la hausse de Deutsche Bank",
@@ -118,8 +122,8 @@
       ]
     },
     "Kering": {
-      "sentiment": -0.08,
-      "nb_news": 12,
+      "sentiment": -0.09,
+      "nb_news": 11,
       "titres_cles": [
         "La Bourse de Paris termine dans le rouge dans un climat d'aversion pour le risque",
         "Kering : Virginia Burlina nommée Directrice de la Création d'Alexander McQueen",
@@ -127,8 +131,8 @@
       ]
     },
     "Société Générale": {
-      "sentiment": 0.25,
-      "nb_news": 12,
+      "sentiment": 0.3,
+      "nb_news": 10,
       "titres_cles": [
         "Société Générale : Achèvement du programme de rachat d’actions exceptionnel à des fins d’annulation pour un montant total de 1,5 milliard d’euros",
         "Société Générale : Information sur les opérations effectuées dans le cadre d’un programme de rachat d’actions",
@@ -136,21 +140,21 @@
       ]
     },
     "Stellantis": {
-      "sentiment": 0.73,
-      "nb_news": 11,
+      "sentiment": 0.7,
+      "nb_news": 10,
       "titres_cles": [
         "La Bourse de Paris en forte hausse jeudi",
         "Stellantis et Renault en hausse après l’accord UE-Chine sur les hybrides",
-        "Renault profite de la montée en puissance de la R5, du potentiel en Bourse ?"
+        "Les législateurs de l’UE s’accordent pour assouplir les objectifs d’émissions automobiles de 2035"
       ]
     },
     "Saint-Gobain": {
-      "sentiment": 0.71,
-      "nb_news": 7,
+      "sentiment": 1.0,
+      "nb_news": 3,
       "titres_cles": [
-        "Saint-Gobain profite de «hausses de prix réussies» ! En Bourse, les actions sont-elles à acheter ?",
         "RBC relève Saint-Gobain à « surperformance » grâce au pouvoir de fixation des prix et à la capacité de F&A",
-        "UBS dégrade Saint-Gobain et relève Rockwool face au ralentissement du marché américain de la toiture"
+        "UBS dégrade Saint-Gobain et relève Rockwool face au ralentissement du marché américain de la toiture",
+        "La 19e édition de la Europe-China Business and Technology Cooperation Fair dynamise la coopération commerciale"
       ]
     },
     "ArcelorMittal": {
@@ -163,8 +167,8 @@
       ]
     },
     "Pernod Ricard": {
-      "sentiment": 0.19,
-      "nb_news": 16,
+      "sentiment": 0.23,
+      "nb_news": 13,
       "titres_cles": [
         "SUCCES DE L'OFFRE DE RACHAT SUR LES OBLIGATIONS DE PERNOD RICARD",
         "PERNOD RICARD ANNONCE LE LANCEMENT D'UNE OFFRE DE RACHAT SUR SEPT SOUCHES D'OBLIGATIONS EXISTANTES VENANT A ECHEANCE EN SEPTEMBRE 2027, OCTOBRE 2027, NOVEMBRE 2028, AVRIL 2030, NOVEMBRE 2030, MARS 2032 ET NOVEMBRE 2032, ET ANNONCE SON INTENTION ...",
@@ -217,20 +221,19 @@
       ]
     },
     "Bouygues": {
-      "sentiment": 0.45,
-      "nb_news": 11,
+      "sentiment": 0.29,
+      "nb_news": 7,
       "titres_cles": [
-        "Bouygues : bénéfice net en forte hausse, «malgré l'impact» de la contribution exceptionnelle sur les bénéfices",
         "Bouygues : Résultats du Groupe des neuf premiers mois très solides, ROCA annuel du Groupe désormais attendu en légère hausse",
-        "Equans annonce l’acquisition d’une participation majoritaire dans l’entreprise australienne CV Services Pty Ltd"
+        "Equans annonce l’acquisition d’une participation majoritaire dans l’entreprise australienne CV Services Pty Ltd",
+        "Bouygues : Publication mensuelle du nombre d’actions composant le capital et du nombre de droits de vote"
       ]
     },
     "Engie": {
-      "sentiment": 0.67,
-      "nb_news": 3,
+      "sentiment": 0.5,
+      "nb_news": 2,
       "titres_cles": [
         "Sitetracker choisi par BNZ pour soutenir la croissance évolutive des énergies renouvelables multitechnologiques en Europe du Sud",
-        "Prix du gaz : comment limiter la hausse de sa facture en 2027",
         "Macron chez Airbus lundi à Toulouse"
       ]
     },
@@ -258,7 +261,7 @@
       "titres_cles": []
     },
     "Teleperformance": {
-      "sentiment": 0.41,
+      "sentiment": 0.35,
       "nb_news": 17,
       "titres_cles": [
         "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 23 au 27 novembre 2026",
@@ -285,8 +288,8 @@
       ]
     },
     "Veolia": {
-      "sentiment": 0.71,
-      "nb_news": 17,
+      "sentiment": 0.69,
+      "nb_news": 16,
       "titres_cles": [
         "Dessalement : Veolia conforte sa position de leader avec des contrats d'envergure au Moyen-Orient",
         "Veolia accélère vers son ambition de 1Md€ de CA en 2030 dans les industries de l’IA, en soutenant leur croissance durable en Asie-Pacifique et dans le monde",
@@ -303,8 +306,8 @@
       ]
     },
     "Dassault Systèmes": {
-      "sentiment": 0.5,
-      "nb_news": 16,
+      "sentiment": 0.47,
+      "nb_news": 15,
       "titres_cles": [
         "Journée investisseurs 2026 de Dassault Systèmes : une nouvelle ère industrielle, un nouveau cycle de croissance ; objectif de hausse à deux chiffres du chiffre d’affaires et du BNPA en 2029",
         "Dassault Systèmes vise une croissance à deux chiffres d’ici 2029",
@@ -313,16 +316,15 @@
     },
     "Edenred": {
       "sentiment": 0.0,
-      "nb_news": 3,
+      "nb_news": 2,
       "titres_cles": [
         "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire",
-        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique",
-        "Edenred s'envole en Bourse après avoir été «approché par des fonds d'investissement»"
+        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique"
       ]
     },
     "Accor": {
-      "sentiment": 0.31,
-      "nb_news": 13,
+      "sentiment": 0.27,
+      "nb_news": 11,
       "titres_cles": [
         "Eleven signe un accord quinquennal en tant que partenaire mondial d'Accor pour le produit de portail Wi-Fi « Wi-Fi for ALL »",
         "Morgan Stanley dégrade Accor en raison de craintes liées à la dette",
@@ -356,5 +358,20 @@
       ]
     }
   },
-  "signaux_forts": []
+  "signaux_forts": [
+    [
+      "Air Liquide",
+      1.0,
+      [
+        "« Mettre l’air dans l’IA » : Air Liquide en hausse après la double upgrade de BofA à Achat"
+      ]
+    ],
+    [
+      "Saint-Gobain",
+      1.0,
+      [
+        "RBC relève Saint-Gobain à « surperformance » grâce au pouvoir de fixation des prix et à la capacité de F&A"
+      ]
+    ]
+  ]
 }
