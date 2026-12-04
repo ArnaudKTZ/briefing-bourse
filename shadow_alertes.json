@@ -6878,5 +6878,45 @@
     "signal": "ACHETER",
     "raison": "Momentum intraday fort +3.16%",
     "envoyee": false
+  },
+  {
+    "date": "2026-12-04",
+    "heure": "09:01",
+    "nom": "Airbus",
+    "cours": 202.6,
+    "score": 86,
+    "signal": "ACHETER",
+    "raison": "Score exceptionnel 86/100 | Momentum intraday fort +4.96%",
+    "envoyee": false
+  },
+  {
+    "date": "2026-12-04",
+    "heure": "09:01",
+    "nom": "Société Générale",
+    "cours": 68.07,
+    "score": 75,
+    "signal": "ACHETER",
+    "raison": "Momentum intraday fort +2.82%",
+    "envoyee": false
+  },
+  {
+    "date": "2026-12-04",
+    "heure": "09:01",
+    "nom": "Publicis",
+    "cours": 104.3,
+    "score": 76,
+    "signal": "ACHETER",
+    "raison": "Momentum intraday fort +2.66%",
+    "envoyee": false
+  },
+  {
+    "date": "2026-12-04",
+    "heure": "09:01",
+    "nom": "STMicroelectronics",
+    "cours": 44.82,
+    "score": 76,
+    "signal": "ACHETER",
+    "raison": "Momentum intraday fort +4.09%",
+    "envoyee": false
   }
 ]
