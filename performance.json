@@ -49517,45 +49517,45 @@
     }
   },
   "stats": {
-    "total": 4986,
-    "corrects": 2184,
-    "precision": 43.8,
-    "acheter_total": 3446,
-    "acheter_corrects": 1476,
-    "eviter_total": 1540,
-    "eviter_corrects": 708,
+    "total": 5005,
+    "corrects": 2199,
+    "precision": 43.9,
+    "acheter_total": 3463,
+    "acheter_corrects": 1490,
+    "eviter_total": 1542,
+    "eviter_corrects": 709,
     "par_secteur": {
       "Luxe": {
-        "total": 648,
-        "corrects": 281
+        "total": 650,
+        "corrects": 282
       },
       "Santé": {
-        "total": 402,
-        "corrects": 172
+        "total": 404,
+        "corrects": 174
       },
       "Conso/Autre": {
-        "total": 876,
-        "corrects": 385
+        "total": 879,
+        "corrects": 386
       },
       "Industrie/Défense": {
-        "total": 1259,
-        "corrects": 530
+        "total": 1261,
+        "corrects": 531
       },
       "Télécom/Média": {
-        "total": 534,
-        "corrects": 246
+        "total": 537,
+        "corrects": 249
       },
       "Énergie": {
-        "total": 289,
-        "corrects": 140
+        "total": 290,
+        "corrects": 141
       },
       "Tech": {
-        "total": 520,
-        "corrects": 230
+        "total": 523,
+        "corrects": 233
       },
       "Banques/Finance": {
-        "total": 458,
-        "corrects": 200
+        "total": 461,
+        "corrects": 203
       }
     }
   },
