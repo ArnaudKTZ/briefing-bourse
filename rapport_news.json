@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "heure": "06:45",
+  "heure": "17:24",
   "marche": {
     "sentiment_global": 0.0,
     "nb_articles": 15,
@@ -59,21 +59,21 @@
       ]
     },
     "L'Oréal": {
-      "sentiment": 0.31,
+      "sentiment": 0.15,
       "nb_news": 13,
       "titres_cles": [
         "Jefferies relève L’Oréal à l’achat et hausse son objectif de 44%",
-        "Jefferies relève L’Oréal à Conserver avec un objectif de 377€",
-        "La Bourse de Paris termine dans le rouge dans un climat d'aversion pour le risque"
+        "La Bourse de Paris termine dans le rouge dans un climat d'aversion pour le risque",
+        "Radancy réinvente l'expérience carrières globale à l'ère de l'IA"
       ]
     },
     "Sanofi": {
-      "sentiment": 0.5,
-      "nb_news": 14,
+      "sentiment": 0.4,
+      "nb_news": 15,
       "titres_cles": [
         "Les actions d’Insmed bondissent de plus de 18% sur des rumeurs de rachat par Sanofi",
         "Communiqué de presse : T3 2026 : croissance à deux chiffres du chiffre d’affaires et du BNPA ; révision à la hausse des perspectives 2026",
-        "La Bourse de Paris en hausse, soutenue par Sanofi"
+        "Berenberg dégrade Sanofi à « conserver » en raison des risques liés à l’intégration d’Insmed"
       ]
     },
     "BNP Paribas": {
@@ -212,8 +212,8 @@
       ]
     },
     "Publicis": {
-      "sentiment": 0.92,
-      "nb_news": 12,
+      "sentiment": 1.0,
+      "nb_news": 11,
       "titres_cles": [
         "L’acquisition de LiveRamp pourrait transformer les perspectives de croissance de Publicis, selon J.P. Morgan",
         "PUBLICIS GROUPE CONCLUT UN ACCORD AVEC LA FTC DANS LE CADRE DE L’ACQUISITION DE LIVERAMP",
@@ -230,11 +230,12 @@
       ]
     },
     "Engie": {
-      "sentiment": 0.5,
-      "nb_news": 2,
+      "sentiment": 0.33,
+      "nb_news": 3,
       "titres_cles": [
         "Sitetracker choisi par BNZ pour soutenir la croissance évolutive des énergies renouvelables multitechnologiques en Europe du Sud",
-        "Macron chez Airbus lundi à Toulouse"
+        "Macron chez Airbus lundi à Toulouse",
+        "Citi désigne ses valeurs préférées dans les utilities européennes pour 2025"
       ]
     },
     "Orange": {
@@ -371,6 +372,13 @@
       1.0,
       [
         "RBC relève Saint-Gobain à « surperformance » grâce au pouvoir de fixation des prix et à la capacité de F&A"
+      ]
+    ],
+    [
+      "Publicis",
+      1.0,
+      [
+        "L’acquisition de LiveRamp pourrait transformer les perspectives de croissance de Publicis, selon J.P. Morgan"
       ]
     ]
   ]
