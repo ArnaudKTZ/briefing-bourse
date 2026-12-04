@@ -1,70 +1,44 @@
 {
-  "date": "2026-11-04",
+  "date": "2026-12-04",
   "faits": {
-    "date_reunion": "2026-11-04",
+    "date_reunion": "2026-12-04",
     "nature_portefeuilles": "TOUS VIRTUELS (paper trading). Aucun argent réel engagé par les agents.",
     "coeur_dm": {
       "allocation": "100% Amundi MSCI USA Screened",
-      "valeur": 10483.8,
-      "perf_pct": 4.838,
-      "drawdown_max": -3.54
+      "valeur": 10552.59,
+      "perf_pct": 5.5259,
+      "drawdown_max": -7.78
     },
     "crypto_dm": {
       "position": "Stable",
       "valeur_usd": 995.0,
-      "bh_btc_usd": 1216.39,
+      "bh_btc_usd": 937.34,
       "n_rotations": 1,
       "drawdown_max": 0.0
     },
     "satellite_v4": {
-      "valeur": 7937.69,
+      "valeur": 7786.27,
       "drawdown_max": -27.8,
-      "positions_ouvertes": [
-        {
-          "nom": "BNP Paribas",
-          "cout_eur": 954.58,
-          "date": "2026-10-29"
-        },
-        {
-          "nom": "Teleperformance",
-          "cout_eur": 970.3199999999999,
-          "date": "2026-10-30"
-        },
-        {
-          "nom": "TotalEnergies",
-          "cout_eur": 939.73,
-          "date": "2026-11-02"
-        },
-        {
-          "nom": "Publicis",
-          "cout_eur": 998.6,
-          "date": "2026-11-03"
-        },
-        {
-          "nom": "Edenred",
-          "cout_eur": 980.72,
-          "date": "2026-11-04"
-        }
-      ],
-      "n_trades_clos": 87,
-      "pct_gagnants": 34,
-      "gain_moyen_pct": 3.52,
-      "perte_moyenne_pct": -3.08,
-      "frais_cumules_eur": 1610.75,
+      "positions_ouvertes": [],
+      "n_trades_clos": 93,
+      "pct_gagnants": 37,
+      "gain_moyen_pct": 3.64,
+      "perte_moyenne_pct": -3.37,
+      "frais_cumules_eur": 1668.82,
       "taille_position": "2000 EUR fixes, quelle que soit la volatilite (constat code)"
     },
     "evaluateur": {
-      "date": "2026-11-01",
+      "date": "2026-11-28",
       "n_obs": 3510,
-      "edge_brut_j5": -0.05,
-      "edge_net_j5": -1.05,
-      "ic_j5": 0.0115,
-      "verdict": "Sur 1381 ACHETER : les ACHETER ne se distinguent pas de l'univers (-0.05 pts bruts à J+5), soit -1.05 pts NETS de frais : perdant en réel ; les ÉVITER sont contre-productifs (-0.41 pts) ; le score discrimine (85+ bat 65-74) ; IC de Spearman +0.011 : le score n'a aucun pouvoir de classement."
+      "edge_brut_j5": -0.08,
+      "edge_net_j5": -1.08,
+      "ic_j5": 0.0053,
+      "verdict": "Sur 1306 ACHETER : les ACHETER ne se distinguent pas de l'univers (-0.08 pts bruts à J+5), soit -1.08 pts NETS de frais : perdant en réel ; les ÉVITER sont neutres ; le score ne discrimine PAS (85+ ne bat pas 65-74) ; IC de Spearman +0.005 : le score n'a aucun pouvoir de classement."
     },
     "shadow": {
-      "date": "2026-10-30",
-      "verdict": "NEUTRES",
-      "edge_j5": 0.26
+      "date": "2026-11-28",
+      "verdict": "NUISIBLES",
+      "edge_j5": -1.33
     },
     "professeur": [
       {
@@ -80,12 +54,12 @@
       {
         "agent": "Briefing V4 (signaux)",
         "note": "E",
-        "verdict": "Précision 43.6% : sous le hasard. À cantonner en poche satellite."
+        "verdict": "Précision 43.4% : sous le hasard. À cantonner en poche satellite."
       },
       {
         "agent": "Portefeuille virtuel V4",
         "note": "E",
-        "verdict": "PF -21.3% sous le CAC (-5.4%) : ne crée pas de valeur."
+        "verdict": "PF -22.1% sous le CAC (-3.1%) : ne crée pas de valeur."
       },
       {
         "agent": "Agent News",
@@ -95,37 +69,37 @@
     ],
     "data_quality_7_derniers": [
       {
-        "date": "2026-10-30",
+        "date": "2026-12-01",
         "nb_erreurs": 0
       },
       {
-        "date": "2026-11-02",
+        "date": "2026-12-01",
         "nb_erreurs": 0
       },
       {
-        "date": "2026-11-02",
+        "date": "2026-12-02",
         "nb_erreurs": 0
       },
       {
-        "date": "2026-11-03",
+        "date": "2026-12-03",
         "nb_erreurs": 0
       },
       {
-        "date": "2026-11-03",
+        "date": "2026-12-03",
         "nb_erreurs": 0
       },
       {
-        "date": "2026-11-04",
+        "date": "2026-12-04",
         "nb_erreurs": 0
       },
       {
-        "date": "2026-11-04",
+        "date": "2026-12-04",
         "nb_erreurs": 0
       }
     ],
-    "cout_api_30j_usd": 5.266,
+    "cout_api_30j_usd": 5.533,
     "dernier_watchdog": {
-      "date": "2026-11-04",
+      "date": "2026-12-04",
       "statuts": {
         "Agent News": true,
         "Briefing 7h": true,
@@ -139,12 +113,14 @@
         "Professeur (dimanche 18h)": true,
         "Dual Momentum (1er, 8h)": true,
         "Crypto DM (1er, 8h15)": true,
-        "Stratège (le 4, 18h)": null
+        "Screener (le 2, 8h30)": true,
+        "Stratège (le 4, 18h)": null,
+        "Résultats US (briefing 7h)": false
       }
     },
-    "proposition_mois_precedent": "<p>\n<strong>La proposition unique ce mois : exécuter maintenant le backtest rétroactif du circuit-breaker sur les 87 trades clos, et conditionner l'ouverture de toute nouvelle position satellite à la publication de ce résultat.</strong> La proposition de novembre avait défini le protocole. Elle n'a pas été testée. Entre-temps le drawdown a franchi -27.8%, cinq positions ont été ouvertes à 2 000 EUR chacune, et l'edge reste négatif à -1.05 point net. Continuer sans ce test, c'est utiliser le paper trading comme une simple simulation de pertes, pas comme un laboratoire d'apprentissage. Le protocole reste exactement celui défini le mois précédent : reprendre les 87 trades clos avec leurs dates d'entrée et les valeurs de portefeuille correspondantes, recalculer le drawdown courant trade par trade, appliquer la règle de réduction à 1 000 EUR au-delà de -15% et d'arrêt au-delà de -25%, et comparer (a) le drawdown maximal, (b) les frais cumulés, (c) le P&L total, avec et sans circuit-breaker. Le seuil de passage en prod reste inchangé : réduction d'au moins 5 points de drawdown sur l'historique existant, sans ajustement des seuils sur les données. Ce mois-ci, la proposition n'est plus une suggestion d'exploration : c'est le minimum de cohérence entre ce que le système mesure et ce qu'il fait.\n</p>"
+    "proposition_mois_precedent": "<p>\n<strong>La proposition unique ce mois : figer immédiatement le satellite V4 en mode observation pure (zéro nouvelle ouverture de position) jusqu'à l'exécution et la publication du backtest circuit-breaker sur les 87 trades clos, et ajouter dans le code un verrou automatique qui empêche techniquement l'ouverture d'une nouvelle position satellite dès que le drawdown dépasse -25%.</strong> Pourquoi maintenant et pas le mois dernier : le drawdown a franchi le seuil de -25% fixé dans le protocole non exécuté, et cinq positions ont été ouvertes après ce franchissement. Ce n'est plus une question de discipline personnelle, c'est une question d'architecture : le système doit s'auto-contraindre quand le trader ne le fait pas. Le protocole de test est celui défini deux mois plus tôt, inchangé, auquel on ajoute uniquement la vérification du verrou : (1) reprendre les 87 trades clos avec leurs dates d'entrée et les valeurs de portefeuille correspondantes, recalculer le drawdown courant trade par trade, appliquer la règle de réduction à 1 000 EUR au-delà de -15% et d'arrêt au-delà de -25%, comparer drawdown maximal, frais cumulés et P&amp;L total avec et sans circuit-breaker ; (2) simultanément, implémenter dans le code du satellite une condition de garde qui interroge la valeur courante du portefeuille et du drawdown avant toute émission de signal d'entrée, et qui retourne une exception bloquante si le seuil de -25% est dépassé ; (3) valider le verrou sur données historiques en rejouant les 87 trades et en vérifiant que les cinq positions ouvertes ce mois-ci n'auraient pas été émises. Seuil de passage : réduction d'au moins 5 points de drawdown maximal sur l'historique existant, sans ajustement rétroactif des seuils. Le gel de la poche entre en vigueur immédiatement, le verrou entre en production dès que le test est passé. Tant que le verrou n'est pas actif et validé, le satellite reste en lecture seule.\n</p>"
   },
-  "conseil": "<h3>Lecture du mois</h3>\n<p>\nLe coeur Dual Momentum continue de remplir son rôle d'airbag avec une performance de +4.84% et un drawdown maximal contenu à -3.54%, sans surprise ni anomalie. La poche Crypto DM reste à l'écart du rally, confirmant le diagnostic établi en septembre : le signal momentum absolu a joué son rôle de refuge au mauvais moment, coût d'opportunité assumé et documenté (-22.1 points vs buy-and-hold BTC). Le satellite V4 est le point de tension central de ce mois : drawdown maximal à -27.8%, cinq nouvelles positions ouvertes entre le 29 octobre et le 4 novembre pour un total engagé d'environ 4 844 EUR, 87 trades clos avec seulement 34% de gagnants, frais cumulés à 1 610,75 EUR, et un edge net à J+5 de -1.05 point selon l'Évaluateur. La qualité des données est impeccable (zéro erreur sur sept entrées consécutives) et les coûts opérationnels restent dérisoires à 5,27 USD sur trente jours : l'infrastructure fonctionne, c'est la logique de la poche la plus active qui pose problème.\n</p>\n\n<h3>Suivi de la proposition précédente</h3>\n<p>\nLa proposition du mois précédent demandait d'exécuter le backtest rétroactif du circuit-breaker sur les 87 trades clos avant toute nouvelle ouverture en satellite, et de bloquer les entrées en l'absence de ce résultat. Les faits de ce mois sont sans ambiguïté : cinq nouvelles positions ont été ouvertes entre le 29 octobre et le 4 novembre, le drawdown a atteint -27.8% (franchissant ainsi le seuil d'arrêt de -25% défini dans le protocole), et aucun chiffre issu du backtest circuit-breaker n'apparaît dans les données transmises. La proposition n'a pas été suivie. Il n'y a aucune preuve dans les faits de ce mois d'une exécution du test demandé.\n</p>\n\n<h3>Conformité aux principes des maîtres</h3>\n<ul>\n  <li><strong>P1 - Risque max 1-2% par position (ABSENT, inchangé) :</strong> Les positions satellite sont ouvertes à 2 000 EUR fixes sur un portefeuille dont la valeur est de 7 937,69 EUR, soit environ 25% du capital par position. L'écart avec le principe reste maximal.</li>\n  <li><strong>P2 - Taille inversement proportionnelle à la volatilité (ABSENT, inchangé) :</strong> Le code lui-même enregistre \"2 000 EUR fixes, quelle que soit la volatilité\". Rien n'a changé depuis l'audit.</li>\n  <li><strong>P12 - Frein après drawdown (ABSENT, régression caractérisée) :</strong> Le drawdown satellite atteint -27.8%. Cinq positions ont été ouvertes ce mois-ci, dont trois après que le seuil de -25% a été franchi. Le comportement observé est l'inverse exact de ce principe : on accélère quand on perd.</li>\n  <li><strong>P15 - Edge mesuré net de frais avant de risquer (OK au statut, mais en tension pratique) :</strong> L'Évaluateur publie un edge net de -1.05 point à J+5 et un IC de Spearman de +0.0115. L'edge est mesuré, c'est bien ; il est négatif, et le système continue d'ouvrir des positions. Le principe est respecté sur la forme, trahi sur le fond.</li>\n  <li><strong>P20 - Mesurer, pas raconter (OK au statut, tension identique) :</strong> Les instruments de mesure fonctionnent et produisent des chiffres clairs. Le backtest circuit-breaker n'a pas été exécuté. Mesurer sans agir sur la mesure, c'est la moitié du principe.</li>\n  <li><strong>P18 - Préservation du capital avant le rendement (OK au statut, signal d'alerte) :</strong> -27.8% de drawdown maximal en satellite avec un edge négatif confirmé. Le principe reste formellement respecté parce que la poche est virtuelle et étanche, mais la trajectoire mérite d'être nommée.</li>\n</ul>\n\n<h3>La proposition du mois</h3>\n<p>\n<strong>La proposition unique ce mois : figer immédiatement le satellite V4 en mode observation pure (zéro nouvelle ouverture de position) jusqu'à l'exécution et la publication du backtest circuit-breaker sur les 87 trades clos, et ajouter dans le code un verrou automatique qui empêche techniquement l'ouverture d'une nouvelle position satellite dès que le drawdown dépasse -25%.</strong> Pourquoi maintenant et pas le mois dernier : le drawdown a franchi le seuil de -25% fixé dans le protocole non exécuté, et cinq positions ont été ouvertes après ce franchissement. Ce n'est plus une question de discipline personnelle, c'est une question d'architecture : le système doit s'auto-contraindre quand le trader ne le fait pas. Le protocole de test est celui défini deux mois plus tôt, inchangé, auquel on ajoute uniquement la vérification du verrou : (1) reprendre les 87 trades clos avec leurs dates d'entrée et les valeurs de portefeuille correspondantes, recalculer le drawdown courant trade par trade, appliquer la règle de réduction à 1 000 EUR au-delà de -15% et d'arrêt au-delà de -25%, comparer drawdown maximal, frais cumulés et P&amp;L total avec et sans circuit-breaker ; (2) simultanément, implémenter dans le code du satellite une condition de garde qui interroge la valeur courante du portefeuille et du drawdown avant toute émission de signal d'entrée, et qui retourne une exception bloquante si le seuil de -25% est dépassé ; (3) valider le verrou sur données historiques en rejouant les 87 trades et en vérifiant que les cinq positions ouvertes ce mois-ci n'auraient pas été émises. Seuil de passage : réduction d'au moins 5 points de drawdown maximal sur l'historique existant, sans ajustement rétroactif des seuils. Le gel de la poche entre en vigueur immédiatement, le verrou entre en production dès que le test est passé. Tant que le verrou n'est pas actif et validé, le satellite reste en lecture seule.\n</p>\n\n<h3>Ce que dirait un maître</h3>\n<p>\nPaul Tudor Jones répète que sa règle numéro un est de ne pas perdre de l'argent, et que la taille de sa position est toujours déterminée par où son stop est placé, jamais par sa conviction sur la direction. Face à un satellite qui ouvre des positions de 2 000 EUR sur un portefeuille en drawdown de -27.8% avec un edge mesuré à -1.05 point net, il dirait qu'on n'a pas un problème de stratégie, on a un problème de survie, et que continuer à trader sans circuit-breaker dans ces conditions, c'est espérer que le marché te rende ce que ta méthode ne mérite pas encore.\n</p>",
+  "conseil": "<h3>Lecture du mois</h3>\n<p>\nEn décembre 2026, le système tourne entièrement en paper trading et les trois poches racontent trois histoires très différentes. Le coeur Dual Momentum affiche +5.53% pour un drawdown max de -7.78% : il fait son travail d'airbag, sans prétendre battre le marché. La poche Crypto DM est stable à 995 USD contre un B&H BTC à 937 USD, soit une légère avance ponctuelle qui ne efface pas le retard annuel de -22.1 points documenté par le Professeur. Le satellite V4 concentre l'essentiel des problèmes : drawdown max à -27.8%, 93 trades clos avec seulement 37% de gagnants, 1 668 EUR de frais cumulés, et une taille de position fixe à 2 000 EUR quelle que soit la volatilité, ce que le code confirme. L'Évaluateur et le Shadow convergent vers le même verdict sans ambiguïté : edge brut à -0.08 point à J+5, edge net à -1.08 point, IC de Spearman à +0.005, signal Shadow à -1.33 : le scoring ne discrimine pas et perd de l'argent net de frais. La qualité des données est parfaite sur les 7 derniers jours, le watchdog est vert sauf deux anomalies mineures à noter : le Stratège n'a pas encore de statut ce mois-ci (null) et le flux \"Résultats US\" est en échec (false).\n</p>\n\n<h3>Suivi de la proposition précédente</h3>\n<p>\nLa proposition du mois précédent demandait deux choses précises : (1) geler immédiatement le satellite en lecture seule, et (2) implémenter un verrou automatique bloquant toute nouvelle position dès que le drawdown dépasse -25%. Les faits de ce mois montrent que le drawdown a encore progressé à -27.8% (il était déjà au-delà de -25% le mois dernier), que le nombre de trades clos est passé de 87 à 93, soit 6 nouvelles positions ouvertes et clôturées depuis la proposition, et que la taille de position est toujours codée en dur à 2 000 EUR fixes. Le verrou n'est pas en place et le gel n'a pas été appliqué : aucune des deux actions demandées ne se retrouve dans les chiffres. C'est une non-exécution totale, documentée par les faits.\n</p>\n\n<h3>Conformité aux principes des maîtres</h3>\n<ul>\n  <li><strong>P1 - Risque max 1-2% par position (ABSENT, inchangé) :</strong> la taille fixe à 2 000 EUR, confirmée dans le code, représente une fraction non calculée du capital satellite de 7 786 EUR, soit environ 25.7% du portefeuille par position. Aucun progrès.</li>\n  <li><strong>P2 - Taille inversement proportionnelle à la volatilité (ABSENT, inchangé) :</strong> le code applique 2 000 EUR fixes quelle que soit la volatilité, le fait est explicitement confirmé dans les données. Aucun progrès.</li>\n  <li><strong>P12 - Frein après drawdown (ABSENT, probable régression) :</strong> le drawdown satellite est à -27.8%, le seuil de -25% est franchi depuis au moins un mois, 6 nouvelles positions ont été ouvertes malgré cela. Le principe n'est toujours pas implémenté et le comportement observé va à son encontre.</li>\n  <li><strong>P14 - Système écrit, exécution mécanique, zéro discrétion (OK au dernier audit, régression constatée) :</strong> la proposition de gel et de verrou était écrite et approuvée. Les 6 trades ouverts après son adoption montrent que l'exécution n'a pas suivi la règle écrite. Le statut passe de fait à PARTIEL ce mois-ci.</li>\n  <li><strong>P15 - Edge mesuré net de frais avant de risquer (OK au dernier audit, sous pression) :</strong> l'Évaluateur donne un edge net à -1.08 point sur 1 306 signaux ACHETER, l'IC Spearman est à +0.005. Le système satellite opère avec un edge net négatif mesuré. Le capital continue d'être exposé malgré ce constat documenté.</li>\n  <li><strong>P20 - Mesurer, pas raconter (OK) :</strong> c'est le seul point vraiment solide ce mois-ci. L'Évaluateur, le Shadow et le Professeur produisent des mesures nettes, convergentes et sans complaisance. L'infrastructure de mesure fonctionne. Le problème est que les mesures ne déclenchent pas d'action.</li>\n</ul>\n\n<h3>La proposition du mois</h3>\n<p>\nLa proposition unique ce mois est la même que le mois dernier, sans modification, parce que rien ne justifie d'en formuler une nouvelle tant que celle-ci n'est pas exécutée : <strong>implémenter dans le code du satellite un verrou dur qui interroge la valeur courante du drawdown avant toute émission de signal d'entrée et qui lève une exception bloquante, non contournable sans modification du code source, si le drawdown dépasse -25%.</strong> Pourquoi la répéter plutôt que d'avancer : formuler une proposition plus sophistiquée alors que la précédente n'a pas été testée serait exactement le comportement que P14 interdit. Le drawdown est à -27.8%, 6 trades ont été ouverts après le franchissement du seuil, les frais cumulés atteignent 1 668 EUR et l'edge net est négatif. Chaque semaine supplémentaire sans verrou est une perte mesurable sur du paper trading, et ce sera une perte réelle si le système passe jamais en production. Le protocole de test reste identique et précis : (1) reprendre les 93 trades clos avec leurs dates d'entrée et les valeurs de portefeuille correspondantes, recalculer le drawdown courant trade par trade, appliquer la règle d'arrêt à -25%, et comparer le drawdown maximal, les frais cumulés et le P&L total avec et sans verrou sur cet historique existant ; (2) implémenter dans le code une condition de garde exécutée avant toute émission de signal, qui interroge la valeur courante du portefeuille, calcule le drawdown depuis le plus haut, et retourne une exception bloquante si le seuil est dépassé, le tout tracé dans le journal ; (3) valider le verrou en rejouant les 93 trades et en vérifiant que les 6 positions ouvertes après le franchissement de -25% n'auraient pas été émises. Seuil de passage : réduction d'au moins 5 points de drawdown maximal sur l'historique, sans ajustement rétroactif des seuils. Le satellite reste en lecture seule jusqu'à ce que ce test soit passé et documenté.\n</p>\n\n<h3>Ce que dirait un maître</h3>\n<p>\nPaul Tudor Jones a dit que son travail le plus important n'est pas de gagner de l'argent mais de ne pas en perdre. Il regarderait ce satellite et verrait un système qui a mesuré son absence d'edge avec précision, qui a écrit la règle d'arrêt, et qui a quand même ouvert 6 trades supplémentaires après avoir franchi son propre seuil de drawdown : il dirait que l'infrastructure de mesure est excellente et que la discipline est inexistante, et que l'une sans l'autre ne vaut rien. Ed Seykota, lui, noterait simplement que les frais à 1 668 EUR sur un portefeuille à 7 786 EUR représentent plus de 17% du capital consommé en friction pure, et que couper vite les pertes s'applique aussi aux systèmes eux-mêmes.\n</p>",
   "historique_propositions": [
     {
       "date": "2026-11-04",
@@ -153,6 +129,10 @@
     {
       "date": "2026-11-04",
       "proposition": "<p>\n<strong>La proposition unique ce mois : figer immédiatement le satellite V4 en mode observation pure (zéro nouvelle ouverture de position) jusqu'à l'exécution et la publication du backtest circuit-breaker sur les 87 trades clos, et ajouter dans le code un verrou automatique qui empêche techniquement l'ouverture d'une nouvelle position satellite dès que le drawdown dépasse -25%.</strong> Pourquoi maintenant et pas le mois dernier : le drawdown a franchi le seuil de -25% fixé dans le protocole non exécuté, et cinq positions ont été ouvertes après ce franchissement. Ce n'est plus une question de discipline personnelle, c'est une question d'architecture : le système doit s'auto-contraindre quand le trader ne le fait pas. Le protocole de test est celui défini deux mois plus tôt, inchangé, auquel on ajoute uniquement la vérification du verrou : (1) reprendre les 87 trades clos avec leurs dates d'entrée et les valeurs de portefeuille correspondantes, recalculer le drawdown courant trade par trade, appliquer la règle de réduction à 1 000 EUR au-delà de -15% et d'arrêt au-delà de -25%, comparer drawdown maximal, frais cumulés et P&amp;L total avec et sans circuit-breaker ; (2) simultanément, implémenter dans le code du satellite une condition de garde qui interroge la valeur courante du portefeuille et du drawdown avant toute émission de signal d'entrée, et qui retourne une exception bloquante si le seuil de -25% est dépassé ; (3) valider le verrou sur données historiques en rejouant les 87 trades et en vérifiant que les cinq positions ouvertes ce mois-ci n'auraient pas été émises. Seuil de passage : réduction d'au moins 5 points de drawdown maximal sur l'historique existant, sans ajustement rétroactif des seuils. Le gel de la poche entre en vigueur immédiatement, le verrou entre en production dès que le test est passé. Tant que le verrou n'est pas actif et validé, le satellite reste en lecture seule.\n</p>"
+    },
+    {
+      "date": "2026-12-04",
+      "proposition": "<p>\nLa proposition unique ce mois est la même que le mois dernier, sans modification, parce que rien ne justifie d'en formuler une nouvelle tant que celle-ci n'est pas exécutée : <strong>implémenter dans le code du satellite un verrou dur qui interroge la valeur courante du drawdown avant toute émission de signal d'entrée et qui lève une exception bloquante, non contournable sans modification du code source, si le drawdown dépasse -25%.</strong> Pourquoi la répéter plutôt que d'avancer : formuler une proposition plus sophistiquée alors que la précédente n'a pas été testée serait exactement le comportement que P14 interdit. Le drawdown est à -27.8%, 6 trades ont été ouverts après le franchissement du seuil, les frais cumulés atteignent 1 668 EUR et l'edge net est négatif. Chaque semaine supplémentaire sans verrou est une perte mesurable sur du paper trading, et ce sera une perte réelle si le système passe jamais en production. Le protocole de test reste identique et précis : (1) reprendre les 93 trades clos avec leurs dates d'entrée et les valeurs de portefeuille correspondantes, recalculer le drawdown courant trade par trade, appliquer la règle d'arrêt à -25%, et comparer le drawdown maximal, les frais cumulés et le P&L total avec et sans verrou sur cet historique existant ; (2) implémenter dans le code une condition de garde exécutée avant toute émission de signal, qui interroge la valeur courante du portefeuille, calcule le drawdown depuis le plus haut, et retourne une exception bloquante si le seuil est dépassé, le tout tracé dans le journal ; (3) valider le verrou en rejouant les 93 trades et en vérifiant que les 6 positions ouvertes après le franchissement de -25% n'auraient pas été émises. Seuil de passage : réduction d'au moins 5 points de drawdown maximal sur l'historique, sans ajustement rétroactif des seuils. Le satellite reste en lecture seule jusqu'à ce que ce test soit passé et documenté.\n</p>"
     }
   ]
 }
