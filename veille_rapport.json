@@ -1,103 +1,46 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "nb_articles": 40,
-  "top": [],
-  "ecartes_hors_portee": {
-    "options": 4,
-    "deep learning": 1,
-    "couverture par dérivés": 2,
-    "informatique quantique": 1,
-    "tenue de marché": 1,
-    "réseaux de neurones": 1
-  },
-  "depots_13f": [
+  "top": [
     {
-      "gerant": "Berkshire Hathaway (Buffett)",
-      "date_position": "2026-09-30",
-      "date_depot": "2026-11-16",
-      "retard_jours": 59,
-      "nouvelles": [
-        "BENDING SPOONS SPA"
+      "titre": "The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets",
+      "lien": "https://arxiv.org/abs/2612.05866v1",
+      "date": "2026-12-03",
+      "score": 21,
+      "hits": [
+        "regime",
+        "out-of-sample",
+        "backtest",
+        "robust",
+        "llm",
+        "language model",
+        "machine learning",
+        "drawdown",
+        "tail risk"
       ],
-      "sorties": [],
-      "variations": [
-        [
-          "LENNAR CORP",
-          79.0
-        ],
-        [
-          "LENNAR CORP",
-          67.3
-        ],
-        [
-          "CAPITAL ONE FINL CORP",
-          -63.1
-        ],
-        [
-          "VERISIGN INC",
-          -26.2
-        ],
-        [
-          "CHEVRON CORPORATION",
-          23.2
-        ],
-        [
-          "DAVITA INC",
-          -21.9
-        ],
-        [
-          "ALLY FINL INC",
-          -18.1
-        ],
-        [
-          "LOUISIANA PAC CORP",
-          -17.9
-        ]
-      ],
-      "premier_releve": false
+      "deja_tranche": [],
+      "extrait": "Institutional traders increasingly deploy foundation large language models (LLMs) to parse real-time news and execute low-latency algorithmic strategies, yet shared model architectures risk synchronizing order flows across the market. Exploiting the public launch of GPT4 as an exogenous shock in a 24/7 digital asset market free of trading halts, we employ a triple-difference (DDD) design across 20 major digital…"
     },
     {
-      "gerant": "Himalaya Capital (Li Lu)",
-      "date_position": "2026-09-30",
-      "date_depot": "2026-11-16",
-      "retard_jours": 59,
-      "nouvelles": [],
-      "sorties": [],
-      "variations": [
-        [
-          "TENCENT MUSIC ENTERTAINM",
-          113.6
-        ],
-        [
-          "APPLE INC",
-          15.1
-        ],
-        [
-          "PDD HOLDINGS INC",
-          11.7
-        ],
-        [
-          "EAST WEST BANCORP INC",
-          -4.0
-        ],
-        [
-          "ALPHABET INC",
-          -3.7
-        ],
-        [
-          "ALPHABET INC",
-          -3.6
-        ],
-        [
-          "CROCS INC",
-          -2.8
-        ],
-        [
-          "BERKSHIRE HATHAWAY INC DEL",
-          -0.5
-        ]
+      "titre": "Anchored Identification of Market Regimes for Dynamic Asset Allocation",
+      "lien": "https://arxiv.org/abs/2611.41189v1",
+      "date": "2026-11-30",
+      "score": 14,
+      "hits": [
+        "regime",
+        "asset allocation",
+        "drawdown"
       ],
-      "premier_releve": false
+      "deja_tranche": [],
+      "extrait": "A portfolio manager who allocates assets depending on market regimes needs the regimes to retain their economic meaning when the underlying model is re-estimated. We develop a semi-supervised procedure that uses economic templates and fourteen historical months selected as clear examples of crisis, inflation, expansion, or fragile market conditions to guide the identification of these regimes."
     }
-  ]
+  ],
+  "ecartes_hors_portee": {
+    "contrats à terme": 2,
+    "options": 3,
+    "couverture par dérivés": 1,
+    "réseaux de neurones": 1,
+    "haute fréquence": 2
+  },
+  "depots_13f": []
 }
