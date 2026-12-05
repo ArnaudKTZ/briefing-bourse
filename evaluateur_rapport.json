@@ -1,122 +1,122 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "n_jours": 90,
   "n_obs": 3510,
   "horizons": {
     "J+1": {
-      "univers_moy": -0.29,
+      "univers_moy": -0.35,
       "acheter": {
-        "n": 1372,
-        "moy": -0.39,
-        "edge": -0.1,
-        "edge_net": -1.1
-      },
-      "eviter": {
-        "n": 591,
-        "moy": -0.19,
-        "edge": -0.1
-      }
-    },
-    "J+3": {
-      "univers_moy": -0.42,
-      "acheter": {
-        "n": 1332,
-        "moy": -0.46,
+        "n": 1368,
+        "moy": -0.42,
         "edge": -0.04,
         "edge_net": -1.04
       },
       "eviter": {
-        "n": 588,
-        "moy": -0.3,
-        "edge": -0.12
+        "n": 561,
+        "moy": -0.32,
+        "edge": -0.02
+      }
+    },
+    "J+3": {
+      "univers_moy": -0.53,
+      "acheter": {
+        "n": 1340,
+        "moy": -0.55,
+        "edge": -0.02,
+        "edge_net": -1.02
+      },
+      "eviter": {
+        "n": 550,
+        "moy": -0.62,
+        "edge": -0.03
       }
     },
     "J+5": {
-      "univers_moy": -0.59,
+      "univers_moy": -0.72,
       "acheter": {
-        "n": 1306,
-        "moy": -0.67,
-        "edge": -0.08,
-        "edge_net": -1.08
+        "n": 1300,
+        "moy": -0.78,
+        "edge": 0.07,
+        "edge_net": -0.93
       },
       "eviter": {
-        "n": 584,
-        "moy": -0.47,
-        "edge": -0.12
+        "n": 545,
+        "moy": -0.85,
+        "edge": 0.07
       }
     },
     "J+10": {
-      "univers_moy": -1.06,
+      "univers_moy": -1.34,
       "acheter": {
-        "n": 1255,
-        "moy": -1.06,
-        "edge": 0.0,
-        "edge_net": -1.0
+        "n": 1231,
+        "moy": -1.4,
+        "edge": -0.02,
+        "edge_net": -1.02
       },
       "eviter": {
-        "n": 552,
-        "moy": -0.99,
-        "edge": -0.07
+        "n": 529,
+        "moy": -1.39,
+        "edge": -0.09
       }
     }
   },
   "buckets_j5": {
     "85+": {
-      "n": 481,
-      "moy": -0.58
+      "n": 472,
+      "moy": -0.78
     },
     "75-84": {
-      "n": 362,
-      "moy": -0.66
+      "n": 370,
+      "moy": -0.67
     },
     "65-74": {
-      "n": 463,
-      "moy": -0.76
+      "n": 458,
+      "moy": -0.87
     }
   },
   "ic_j5": {
-    "ic_moyen": 0.0053,
-    "n_jours": 85,
-    "pct_positifs": 54
+    "ic_moyen": -0.0022,
+    "n_jours": 84,
+    "pct_positifs": 49
   },
   "regimes": {
     "haussier": {
-      "n_obs": 1599,
+      "n_obs": 1521,
       "stats": {
-        "univers_moy": -1.29,
+        "univers_moy": -1.98,
         "acheter": {
-          "n": 673,
-          "moy": -1.2,
-          "edge": 0.09,
-          "edge_net": -0.91
+          "n": 601,
+          "moy": -1.74,
+          "edge": 0.24,
+          "edge_net": -0.76
         },
         "eviter": {
-          "n": 280,
-          "moy": -1.0,
-          "edge": -0.29
+          "n": 234,
+          "moy": -2.02,
+          "edge": 0.22
         }
       },
-      "ic_moyen": 0.0451,
-      "n_jours_ic": 41
+      "ic_moyen": 0.055,
+      "n_jours_ic": 36
     },
     "baissier": {
-      "n_obs": 1911,
+      "n_obs": 1989,
       "stats": {
-        "univers_moy": 0.07,
+        "univers_moy": 0.22,
         "acheter": {
-          "n": 633,
-          "moy": -0.09,
-          "edge": -0.16,
-          "edge_net": -1.16
+          "n": 699,
+          "moy": 0.04,
+          "edge": -0.07,
+          "edge_net": -1.07
         },
         "eviter": {
-          "n": 304,
-          "moy": 0.01,
-          "edge": 0.06
+          "n": 311,
+          "moy": 0.03,
+          "edge": -0.04
         }
       },
-      "ic_moyen": -0.0318,
-      "n_jours_ic": 44
+      "ic_moyen": -0.0451,
+      "n_jours_ic": 48
     }
   },
   "chocs": {
@@ -129,121 +129,121 @@
     "calme": {
       "n_obs": 3510,
       "stats": {
-        "univers_moy": -0.59,
+        "univers_moy": -0.72,
         "acheter": {
-          "n": 1306,
-          "moy": -0.67,
-          "edge": -0.08,
-          "edge_net": -1.08
+          "n": 1300,
+          "moy": -0.78,
+          "edge": 0.07,
+          "edge_net": -0.93
         },
         "eviter": {
-          "n": 584,
-          "moy": -0.47,
-          "edge": -0.12
+          "n": 545,
+          "moy": -0.85,
+          "edge": 0.07
         }
       },
-      "ic_moyen": 0.0053,
-      "n_jours_ic": 85
+      "ic_moyen": -0.0022,
+      "n_jours_ic": 84
     }
   },
-  "verdict": "Sur 1306 ACHETER : les ACHETER ne se distinguent pas de l'univers (-0.08 pts bruts à J+5), soit -1.08 pts NETS de frais : perdant en réel ; les ÉVITER sont neutres ; le score ne discrimine PAS (85+ ne bat pas 65-74) ; IC de Spearman +0.005 : le score n'a aucun pouvoir de classement.",
+  "verdict": "Sur 1300 ACHETER : les ACHETER ne se distinguent pas de l'univers (+0.07 pts bruts à J+5), soit -0.93 pts NETS de frais : perdant en réel ; les ÉVITER sont neutres ; le score ne discrimine PAS (85+ ne bat pas 65-74) ; IC de Spearman -0.002 : le score n'a aucun pouvoir de classement.",
   "fenetre_propre": {
     "depuis": "2026-07-02",
     "n_obs": 3510,
     "n_jours": 90,
     "j5": {
-      "univers_moy": -0.59,
+      "univers_moy": -0.72,
       "acheter": {
-        "n": 1306,
-        "moy": -0.67,
-        "edge": -0.08,
-        "edge_net": -1.08
+        "n": 1300,
+        "moy": -0.78,
+        "edge": 0.07,
+        "edge_net": -0.93
       },
       "eviter": {
-        "n": 584,
-        "moy": -0.47,
-        "edge": -0.12
+        "n": 545,
+        "moy": -0.85,
+        "edge": 0.07
       }
     },
     "ic_j5": {
-      "ic_moyen": 0.0053,
-      "n_jours": 85,
-      "pct_positifs": 54
+      "ic_moyen": -0.0022,
+      "n_jours": 84,
+      "pct_positifs": 49
     },
-    "edge_net_j5": -1.08,
+    "edge_net_j5": -0.93,
     "cas_grille": 1,
     "verdict": "CAS 1 de la grille figée (IC <= 0 OU edge net <= 0) : satellite maintenu 100% virtuel, aucun passage en réel, effort sur la Phase 1 V5."
   },
   "contribution_par_indicateur_j5": {
-    "univers_moy": -0.59,
+    "univers_moy": -0.72,
     "rsi": {
       "survente (<30)": {
-        "n": 168,
-        "moy": 0.54,
-        "edge": 1.13
+        "n": 172,
+        "moy": 0.59,
+        "edge": 0.77
       },
       "bas (30-45)": {
-        "n": 1150,
-        "moy": -0.65,
-        "edge": -0.06
+        "n": 1170,
+        "moy": -0.68,
+        "edge": -0.09
       },
       "neutre (45-55)": {
-        "n": 908,
-        "moy": -0.81,
-        "edge": -0.22
+        "n": 912,
+        "moy": -0.96,
+        "edge": -0.21
       },
       "haut (55-70)": {
-        "n": 909,
-        "moy": -0.47,
-        "edge": 0.12
+        "n": 850,
+        "moy": -0.8,
+        "edge": 0.11
       },
       "surachat (>=70)": {
-        "n": 178,
-        "moy": -0.66,
-        "edge": -0.07
+        "n": 174,
+        "moy": -0.71,
+        "edge": 0.34
       }
     },
     "macd": {
       "haussier": {
-        "n": 1762,
-        "moy": -0.54,
-        "edge": 0.05
+        "n": 1660,
+        "moy": -0.91,
+        "edge": -0.13
       },
       "baissier": {
-        "n": 1551,
-        "moy": -0.63,
-        "edge": -0.04
+        "n": 1618,
+        "moy": -0.54,
+        "edge": 0.14
       }
     },
     "bollinger": {
       "sous bande basse (survendu)": {
-        "n": 171,
-        "moy": 0.17,
-        "edge": 0.76
+        "n": 170,
+        "moy": 0.27,
+        "edge": 0.49
       },
       "dans les bandes": {
-        "n": 2919,
-        "moy": -0.71,
-        "edge": -0.12
+        "n": 2926,
+        "moy": -0.83,
+        "edge": -0.05
       },
       "au-dessus bande haute (suracheté)": {
-        "n": 223,
-        "moy": 0.49,
-        "edge": 1.08
+        "n": 182,
+        "moy": 0.05,
+        "edge": 0.29
       }
     },
     "cross": {
       "golden cross actif": {
-        "n": 41,
-        "moy": -0.94,
-        "edge": -0.35
+        "n": 38,
+        "moy": -1.78,
+        "edge": -0.71
       },
       "death cross actif": {
-        "n": 37,
-        "moy": 0.81,
-        "edge": 1.4
+        "n": 33,
+        "moy": -0.0,
+        "edge": 0.89
       }
     }
   },
-  "verdict_par_indicateur": "Indicateurs avec edge mesurable pris seuls : rsi=survente (<30) : edge positif +1.13 pts (n=168) ; bollinger=sous bande basse (survendu) : edge positif +0.76 pts (n=171) ; bollinger=au-dessus bande haute (suracheté) : edge positif +1.08 pts (n=223) ; cross=golden cross actif : edge NÉGATIF -0.35 pts (n=41) ; cross=death cross actif : edge positif +1.40 pts (n=37). Sans edge mesurable : rsi=bas (30-45) (n=1150), rsi=neutre (45-55) (n=908), rsi=haut (55-70) (n=909), rsi=surachat (>=70) (n=178), macd=haussier (n=1762), macd=baissier (n=1551), bollinger=dans les bandes (n=2919)."
+  "verdict_par_indicateur": "Indicateurs avec edge mesurable pris seuls : rsi=survente (<30) : edge positif +0.77 pts (n=172) ; rsi=surachat (>=70) : edge positif +0.34 pts (n=174) ; bollinger=sous bande basse (survendu) : edge positif +0.49 pts (n=170) ; cross=golden cross actif : edge NÉGATIF -0.71 pts (n=38) ; cross=death cross actif : edge positif +0.89 pts (n=33). Sans edge mesurable : rsi=bas (30-45) (n=1170), rsi=neutre (45-55) (n=912), rsi=haut (55-70) (n=850), macd=haussier (n=1660), macd=baissier (n=1618), bollinger=dans les bandes (n=2926), bollinger=au-dessus bande haute (suracheté) (n=182)."
 }
