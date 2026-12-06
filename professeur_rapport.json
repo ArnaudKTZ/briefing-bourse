@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "evaluations": [
     {
       "agent": "Dual Momentum (cœur)",
@@ -10,19 +10,19 @@
     },
     {
       "agent": "Crypto DM (BTC/ETH)",
-      "metrique": "-0.5% vs B&H BTC +21.6%",
-      "note": "D",
-      "confiance": "faible",
-      "verdict": "Stratégie -0.5% vs B&H BTC +21.6% (-22.1 pts). Explication établie le 08/09 : l'airbag momentum absolu s'est mis en refuge juste avant un rally, coût d'opportunité attendu de ce type de signal (pas un bug : formule identique au cœur DM, vérifiée le 01/11).",
-      "valeur_suivie": -22.1
+      "metrique": "-0.5% vs B&H BTC -6.3%",
+      "note": "B",
+      "confiance": "moyenne",
+      "verdict": "Stratégie -0.5% vs B&H BTC -6.3% (+5.8 pts) : l'airbag fait son travail.",
+      "valeur_suivie": 5.8
     },
     {
       "agent": "Briefing V4 (signaux)",
-      "metrique": "43.4% précision (4818 signaux)",
+      "metrique": "43.9% précision (5005 signaux)",
       "note": "E",
       "confiance": "forte",
-      "verdict": "Précision 43.4% : sous le hasard. À cantonner en poche satellite.",
-      "valeur_suivie": 43.4,
+      "verdict": "Précision 43.9% : sous le hasard. À cantonner en poche satellite.",
+      "valeur_suivie": 43.9,
       "meta_borne": true
     },
     {
@@ -30,64 +30,28 @@
       "metrique": "-22.1% (93 trades)",
       "note": "E",
       "confiance": "forte",
-      "verdict": "PF -22.1% sous le CAC (-3.1%) : ne crée pas de valeur.",
+      "verdict": "PF -22.1% sous le CAC (-0.9%) : ne crée pas de valeur.",
       "valeur_suivie": -22.1
     },
     {
       "agent": "Agent News",
-      "metrique": "actif (rapport du 2026-11-27)",
+      "metrique": "actif (rapport du 2026-12-04)",
       "note": "C",
       "confiance": "faible",
       "verdict": "Collecte le sentiment presse. Impact réel sur la précision pas encore mesuré (à connecter au harnais)."
     }
   ],
   "evolution": {
-    "Crypto DM (BTC/ETH)": 0.0,
-    "Briefing V4 (signaux)": 0.0,
+    "Crypto DM (BTC/ETH)": 27.9,
+    "Briefing V4 (signaux)": 0.5,
     "Portefeuille virtuel V4": 0.0
   },
   "doutes_meta": [],
   "stagnations": [
-    "Portefeuille virtuel V4 : noté D ou E lors des 4 dernières évaluations sans amélioration (depuis le 2026-11-08). Aucune évolution testée sur cette période à ma connaissance — mérite une décision explicite (couper, retester, ou accepter tel quel).",
-    "Crypto DM (BTC/ETH) : noté D ou E lors des 4 dernières évaluations sans amélioration (depuis le 2026-11-08). Aucune évolution testée sur cette période à ma connaissance — mérite une décision explicite (couper, retester, ou accepter tel quel).",
-    "Briefing V4 (signaux) : noté D ou E lors des 4 dernières évaluations sans amélioration (depuis le 2026-11-08). Aucune évolution testée sur cette période à ma connaissance — mérite une décision explicite (couper, retester, ou accepter tel quel)."
+    "Briefing V4 (signaux) : noté D ou E lors des 4 dernières évaluations sans amélioration (depuis le 2026-11-15). Aucune évolution testée sur cette période à ma connaissance — mérite une décision explicite (couper, retester, ou accepter tel quel).",
+    "Portefeuille virtuel V4 : noté D ou E lors des 4 dernières évaluations sans amélioration (depuis le 2026-11-15). Aucune évolution testée sur cette période à ma connaissance — mérite une décision explicite (couper, retester, ou accepter tel quel)."
   ],
   "historique": [
-    {
-      "date": "2026-09-13",
-      "evals": [
-        {
-          "agent": "Dual Momentum (cœur)",
-          "note": "B",
-          "valeur": null,
-          "meta_borne": false
-        },
-        {
-          "agent": "Crypto DM (BTC/ETH)",
-          "note": "D",
-          "valeur": -22.6,
-          "meta_borne": false
-        },
-        {
-          "agent": "Briefing V4 (signaux)",
-          "note": "E",
-          "valeur": 43.5,
-          "meta_borne": true
-        },
-        {
-          "agent": "Portefeuille virtuel V4",
-          "note": "E",
-          "valeur": -9.4,
-          "meta_borne": false
-        },
-        {
-          "agent": "Agent News",
-          "note": "C",
-          "valeur": null,
-          "meta_borne": false
-        }
-      ]
-    },
     {
       "date": "2026-09-20",
       "evals": [
@@ -457,6 +421,41 @@
           "agent": "Briefing V4 (signaux)",
           "note": "E",
           "valeur": 43.4,
+          "meta_borne": true
+        },
+        {
+          "agent": "Portefeuille virtuel V4",
+          "note": "E",
+          "valeur": -22.1,
+          "meta_borne": false
+        },
+        {
+          "agent": "Agent News",
+          "note": "C",
+          "valeur": null,
+          "meta_borne": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "evals": [
+        {
+          "agent": "Dual Momentum (cœur)",
+          "note": "B",
+          "valeur": null,
+          "meta_borne": false
+        },
+        {
+          "agent": "Crypto DM (BTC/ETH)",
+          "note": "B",
+          "valeur": 5.8,
+          "meta_borne": false
+        },
+        {
+          "agent": "Briefing V4 (signaux)",
+          "note": "E",
+          "valeur": 43.9,
           "meta_borne": true
         },
         {
