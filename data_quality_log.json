@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-02",
-    "heure": "07:01",
-    "total": 39,
-    "nb_erreurs": 0,
-    "tickers_erreur": []
-  },
-  {
-    "date": "2026-10-02",
     "heure": "12:53",
     "total": 39,
     "nb_erreurs": 0,
@@ -624,6 +617,13 @@
   },
   {
     "date": "2026-12-04",
+    "heure": "07:01",
+    "total": 39,
+    "nb_erreurs": 0,
+    "tickers_erreur": []
+  },
+  {
+    "date": "2026-12-07",
     "heure": "07:01",
     "total": 39,
     "nb_erreurs": 0,
