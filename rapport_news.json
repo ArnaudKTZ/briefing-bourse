@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "heure": "20:53",
+  "date": "2026-12-07",
+  "heure": "06:45",
   "marche": {
     "sentiment_global": -0.13,
     "nb_articles": 15,
@@ -14,12 +14,12 @@
   },
   "valeurs": {
     "LVMH": {
-      "sentiment": 0.0,
-      "nb_news": 7,
+      "sentiment": 0.17,
+      "nb_news": 6,
       "titres_cles": [
         "LVMH Acompte sur dividende 2026",
-        "La Bourse de Paris termine dans le rouge dans un climat d'aversion pour le risque",
-        "LVMH : Déclaration des transactions sur actions propres"
+        "LVMH : Déclaration des transactions sur actions propres",
+        "LVMH remanie la direction de Louis Vuitton, dans un marché du luxe qui ralentit"
       ]
     },
     "TotalEnergies": {
@@ -32,12 +32,12 @@
       ]
     },
     "Hermès": {
-      "sentiment": -0.33,
-      "nb_news": 6,
+      "sentiment": -0.2,
+      "nb_news": 5,
       "titres_cles": [
         "Citi abaisse son objectif de cours sur Hermès en raison de la faiblesse persistante en Chine",
-        "La Bourse de Paris termine dans le rouge dans un climat d'aversion pour le risque",
-        "Hermès International : Actions et droits de vote au 31 octobre 2026"
+        "Hermès International : Actions et droits de vote au 31 octobre 2026",
+        "Hermès International : Chiffre d'affaires du 3ème trimestre 2026"
       ]
     },
     "Airbus": {
@@ -59,12 +59,12 @@
       ]
     },
     "L'Oréal": {
-      "sentiment": 0.15,
-      "nb_news": 13,
+      "sentiment": 0.25,
+      "nb_news": 12,
       "titres_cles": [
         "Jefferies relève L’Oréal à l’achat et hausse son objectif de 44%",
-        "La Bourse de Paris termine dans le rouge dans un climat d'aversion pour le risque",
-        "Radancy réinvente l'expérience carrières globale à l'ère de l'IA"
+        "Radancy réinvente l'expérience carrières globale à l'ère de l'IA",
+        "NIQ nomme Danny Lange et Chris Tung membres de son conseil d’administration"
       ]
     },
     "Sanofi": {
@@ -122,12 +122,12 @@
       ]
     },
     "Kering": {
-      "sentiment": -0.09,
-      "nb_news": 11,
+      "sentiment": 0.0,
+      "nb_news": 10,
       "titres_cles": [
-        "La Bourse de Paris termine dans le rouge dans un climat d'aversion pour le risque",
         "Kering : Virginia Burlina nommée Directrice de la Création d'Alexander McQueen",
-        "Kering : Publication mensuelle du nombre d’actions composant le capital et du nombre total de droits de vote (Novembre 2026)"
+        "Kering : Publication mensuelle du nombre d’actions composant le capital et du nombre total de droits de vote (Novembre 2026)",
+        "Kering : Balenciaga annonce le départ du Directeur de la Création Pierpaolo Piccioli"
       ]
     },
     "Société Générale": {
@@ -167,8 +167,8 @@
       ]
     },
     "Pernod Ricard": {
-      "sentiment": 0.23,
-      "nb_news": 13,
+      "sentiment": 0.25,
+      "nb_news": 12,
       "titres_cles": [
         "SUCCES DE L'OFFRE DE RACHAT SUR LES OBLIGATIONS DE PERNOD RICARD",
         "PERNOD RICARD ANNONCE LE LANCEMENT D'UNE OFFRE DE RACHAT SUR SEPT SOUCHES D'OBLIGATIONS EXISTANTES VENANT A ECHEANCE EN SEPTEMBRE 2027, OCTOBRE 2027, NOVEMBRE 2028, AVRIL 2030, NOVEMBRE 2030, MARS 2032 ET NOVEMBRE 2032, ET ANNONCE SON INTENTION ...",
@@ -271,8 +271,8 @@
       ]
     },
     "Alstom": {
-      "sentiment": -0.2,
-      "nb_news": 10,
+      "sentiment": -0.22,
+      "nb_news": 9,
       "titres_cles": [
         "Les actions Alstom chutent de 6% après des avertissements de J.P. Morgan et Citi",
         "ALSTOM S.A : Alstom remporte des contrats d’une valeur de 1,7 milliard de livres sterling (1,9 milliard d’euros) pour la modernisation du parc de métros de Southeastern au Royaume-Uni",
@@ -307,8 +307,8 @@
       ]
     },
     "Dassault Systèmes": {
-      "sentiment": 0.47,
-      "nb_news": 15,
+      "sentiment": 0.5,
+      "nb_news": 14,
       "titres_cles": [
         "Journée investisseurs 2026 de Dassault Systèmes : une nouvelle ère industrielle, un nouveau cycle de croissance ; objectif de hausse à deux chiffres du chiffre d’affaires et du BNPA en 2029",
         "Dassault Systèmes vise une croissance à deux chiffres d’ici 2029",
