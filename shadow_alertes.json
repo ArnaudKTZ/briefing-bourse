@@ -6938,5 +6938,15 @@
     "signal": "ACHETER",
     "raison": "Momentum intraday fort +2.53%",
     "envoyee": false
+  },
+  {
+    "date": "2026-12-07",
+    "heure": "16:01",
+    "nom": "LVMH",
+    "cours": 401.25,
+    "score": 72,
+    "signal": "ACHETER",
+    "raison": "Momentum intraday fort +2.27%",
+    "envoyee": false
   }
 ]
