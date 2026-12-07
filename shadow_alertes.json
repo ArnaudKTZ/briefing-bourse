@@ -6928,5 +6928,15 @@
     "signal": "ACHETER",
     "raison": "Momentum intraday fort +2.57%",
     "envoyee": false
+  },
+  {
+    "date": "2026-12-07",
+    "heure": "09:01",
+    "nom": "Capgemini",
+    "cours": 127.85,
+    "score": 84,
+    "signal": "ACHETER",
+    "raison": "Momentum intraday fort +2.53%",
+    "envoyee": false
   }
 ]
