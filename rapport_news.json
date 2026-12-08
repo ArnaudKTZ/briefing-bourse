@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "heure": "06:45",
+  "heure": "16:57",
   "marche": {
     "sentiment_global": -0.12,
     "nb_articles": 16,
@@ -23,8 +23,8 @@
       ]
     },
     "TotalEnergies": {
-      "sentiment": 0.2,
-      "nb_news": 15,
+      "sentiment": 0.21,
+      "nb_news": 14,
       "titres_cles": [
         "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc",
         "États-Unis : TotalEnergies renforce son partenariat avec Continental Resources pour développer sa production de gaz",
@@ -68,8 +68,8 @@
       ]
     },
     "Sanofi": {
-      "sentiment": 0.36,
-      "nb_news": 14,
+      "sentiment": 0.38,
+      "nb_news": 13,
       "titres_cles": [
         "Les actions d’Insmed bondissent de plus de 18% sur des rumeurs de rachat par Sanofi",
         "Communiqué de presse : T3 2026 : croissance à deux chiffres du chiffre d’affaires et du BNPA ; révision à la hausse des perspectives 2026",
@@ -167,8 +167,8 @@
       ]
     },
     "Pernod Ricard": {
-      "sentiment": 0.25,
-      "nb_news": 12,
+      "sentiment": 0.23,
+      "nb_news": 13,
       "titres_cles": [
         "SUCCES DE L'OFFRE DE RACHAT SUR LES OBLIGATIONS DE PERNOD RICARD",
         "PERNOD RICARD ANNONCE LE LANCEMENT D'UNE OFFRE DE RACHAT SUR SEPT SOUCHES D'OBLIGATIONS EXISTANTES VENANT A ECHEANCE EN SEPTEMBRE 2027, OCTOBRE 2027, NOVEMBRE 2028, AVRIL 2030, NOVEMBRE 2030, MARS 2032 ET NOVEMBRE 2032, ET ANNONCE SON INTENTION ...",
@@ -185,12 +185,12 @@
       ]
     },
     "Capgemini": {
-      "sentiment": 0.12,
-      "nb_news": 16,
+      "sentiment": 0.27,
+      "nb_news": 15,
       "titres_cles": [
-        "Capgemini sélectionné par la Commission européenne pour diriger un consortium dédié à la sécurité de l’IA et à l’évaluation des cyber-risques liés aux modèles d’IA avancés",
         "Succès du treizième plan d’actionnariat salarié de Capgemini",
-        "La plupart des entreprises prévoient d’adopter une stratégie d’IA multi-modèles, alors que près de six sur dix ont subi des coûts liés à l’IA significativement supérieurs aux prévisions"
+        "La plupart des entreprises prévoient d’adopter une stratégie d’IA multi-modèles, alors que près de six sur dix ont subi des coûts liés à l’IA significativement supérieurs aux prévisions",
+        "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc"
       ]
     },
     "Renault": {
@@ -298,12 +298,12 @@
       ]
     },
     "STMicroelectronics": {
-      "sentiment": 0.12,
+      "sentiment": 0.0,
       "nb_news": 8,
       "titres_cles": [
-        "Ces 2 valeurs européennes IT pourraient profiter d’une régulation accrue de l’IA",
         "La Bourse de Paris en hausse, soutenue par Sanofi",
-        "Les actions mondiales des semi-conducteurs s’envolent après l’introduction en bourse record d’Anthropic"
+        "Les actions mondiales des semi-conducteurs s’envolent après l’introduction en bourse record d’Anthropic",
+        "Les actions européennes reculent sous la pression des nouvelles restrictions américaines sur les puces"
       ]
     },
     "Dassault Systèmes": {
