@@ -1,15 +1,15 @@
 {
   "date": "2026-12-08",
-  "heure": "16:57",
+  "heure": "20:46",
   "marche": {
     "sentiment_global": -0.12,
     "nb_articles": 16,
     "titres_cles": [
       "La Bourse de Paris en forte hausse jeudi",
+      "La Bourse de Paris termine en légère baisse avant la Fed",
       "La Bourse de Paris termine en légère baisse",
       "Bourse de Paris: hausse timide avant le retour de Wall Street",
-      "La Bourse de Paris termine en baisse, entraînée par le décrochage de Wall Street",
-      "La Bourse de Paris avance, entre recul du pétrole et inflation américaine"
+      "La Bourse de Paris termine en baisse, entraînée par le décrochage de Wall Street"
     ]
   },
   "valeurs": {
@@ -324,8 +324,8 @@
       ]
     },
     "Accor": {
-      "sentiment": 0.27,
-      "nb_news": 11,
+      "sentiment": 0.25,
+      "nb_news": 12,
       "titres_cles": [
         "Eleven signe un accord quinquennal en tant que partenaire mondial d'Accor pour le produit de portail Wi-Fi « Wi-Fi for ALL »",
         "Morgan Stanley dégrade Accor en raison de craintes liées à la dette",
