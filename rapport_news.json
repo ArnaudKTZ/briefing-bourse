@@ -1,15 +1,15 @@
 {
   "date": "2026-12-09",
-  "heure": "06:45",
+  "heure": "19:27",
   "marche": {
-    "sentiment_global": -0.12,
-    "nb_articles": 16,
+    "sentiment_global": 0.06,
+    "nb_articles": 17,
     "titres_cles": [
       "La Bourse de Paris en forte hausse jeudi",
+      "La Bourse de Paris termine en hausse avant la Fed",
+      "La Bourse de Paris en hausse avant la Fed",
       "La Bourse de Paris termine en légère baisse avant la Fed",
-      "La Bourse de Paris termine en légère baisse",
-      "Bourse de Paris: hausse timide avant le retour de Wall Street",
-      "La Bourse de Paris termine en baisse, entraînée par le décrochage de Wall Street"
+      "La Bourse de Paris termine en légère baisse"
     ]
   },
   "valeurs": {
@@ -68,12 +68,12 @@
       ]
     },
     "Sanofi": {
-      "sentiment": 0.38,
-      "nb_news": 13,
+      "sentiment": 0.43,
+      "nb_news": 14,
       "titres_cles": [
         "Les actions d’Insmed bondissent de plus de 18% sur des rumeurs de rachat par Sanofi",
         "Communiqué de presse : T3 2026 : croissance à deux chiffres du chiffre d’affaires et du BNPA ; révision à la hausse des perspectives 2026",
-        "Berenberg dégrade Sanofi à « conserver » en raison des risques liés à l’intégration d’Insmed"
+        "Communiqué de presse : Sanofi annonce une stratégie ciblée pour une croissance rentable, à long terme"
       ]
     },
     "BNP Paribas": {
@@ -116,9 +116,9 @@
       "sentiment": 0.2,
       "nb_news": 20,
       "titres_cles": [
+        "VINCI signe avec l'État le contrat de concession de la future liaison autoroutière A154 - A120",
         "VINCI Energies a finalisé l’acquisition de la société américaine Infratech",
-        "VINCI - 9M 2026 - NOUVELLES HAUSSES DU CHIFFRE D’AFFAIRES ET DES PRISES DE COMMANDES",
-        "VINCI remporte un contrat pour un data center dans la péninsule Ibérique"
+        "VINCI - 9M 2026 - NOUVELLES HAUSSES DU CHIFFRE D’AFFAIRES ET DES PRISES DE COMMANDES"
       ]
     },
     "Kering": {
@@ -212,8 +212,8 @@
       ]
     },
     "Publicis": {
-      "sentiment": 1.0,
-      "nb_news": 11,
+      "sentiment": 0.92,
+      "nb_news": 12,
       "titres_cles": [
         "L’acquisition de LiveRamp pourrait transformer les perspectives de croissance de Publicis, selon J.P. Morgan",
         "PUBLICIS GROUPE CONCLUT UN ACCORD AVEC LA FTC DANS LE CADRE DE L’ACQUISITION DE LIVERAMP",
@@ -262,12 +262,12 @@
       "titres_cles": []
     },
     "Teleperformance": {
-      "sentiment": 0.25,
+      "sentiment": 0.56,
       "nb_news": 16,
       "titres_cles": [
+        "FLEURY MICHON : DECLARATION MENSUELLE RACHAT/VENTE ACTIONS 11 2026",
         "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 30 novembre au 04 décembre 2026",
-        "JACQUET METALS SA : PROGRAMME DE RACHAT DE TITRES",
-        "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 23 au 27 novembre 2026"
+        "JACQUET METALS SA : PROGRAMME DE RACHAT DE TITRES"
       ]
     },
     "Alstom": {
@@ -289,8 +289,8 @@
       ]
     },
     "Veolia": {
-      "sentiment": 0.69,
-      "nb_news": 16,
+      "sentiment": 0.67,
+      "nb_news": 15,
       "titres_cles": [
         "Dessalement : Veolia conforte sa position de leader avec des contrats d'envergure au Moyen-Orient",
         "Veolia accélère vers son ambition de 1Md€ de CA en 2030 dans les industries de l’IA, en soutenant leur croissance durable en Asie-Pacifique et dans le monde",
@@ -324,12 +324,12 @@
       ]
     },
     "Accor": {
-      "sentiment": 0.25,
+      "sentiment": 0.5,
       "nb_news": 12,
       "titres_cles": [
+        "Lancement d'une tranche de 250 millions d'euros du programme de rachat d'actions",
         "Eleven signe un accord quinquennal en tant que partenaire mondial d'Accor pour le produit de portail Wi-Fi « Wi-Fi for ALL »",
-        "Morgan Stanley dégrade Accor en raison de craintes liées à la dette",
-        "Accor Group et Hard Rock International signent un partenariat stratégique mondial"
+        "Morgan Stanley dégrade Accor en raison de craintes liées à la dette"
       ]
     },
     "Eurazeo": {
@@ -372,13 +372,6 @@
       1.0,
       [
         "RBC relève Saint-Gobain à « surperformance » grâce au pouvoir de fixation des prix et à la capacité de F&A"
-      ]
-    ],
-    [
-      "Publicis",
-      1.0,
-      [
-        "L’acquisition de LiveRamp pourrait transformer les perspectives de croissance de Publicis, selon J.P. Morgan"
       ]
     ]
   ]
