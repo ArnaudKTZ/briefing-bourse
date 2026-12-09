@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "heure": "19:27",
+  "heure": "23:45",
   "marche": {
     "sentiment_global": 0.06,
     "nb_articles": 17,
@@ -221,12 +221,12 @@
       ]
     },
     "Bouygues": {
-      "sentiment": 0.29,
-      "nb_news": 7,
+      "sentiment": 0.38,
+      "nb_news": 8,
       "titres_cles": [
+        "Le groupe Bouygues, le groupe TF1 et RTL Group signent un protocole d'accord d'entrée en négociation exclusives pour créer un acteur français de référence dans l'audiovisuel et le streaming gratuit",
         "Bouygues : Résultats du Groupe des neuf premiers mois très solides, ROCA annuel du Groupe désormais attendu en légère hausse",
-        "Equans annonce l’acquisition d’une participation majoritaire dans l’entreprise australienne CV Services Pty Ltd",
-        "Bouygues : Publication mensuelle du nombre d’actions composant le capital et du nombre de droits de vote"
+        "Equans annonce l’acquisition d’une participation majoritaire dans l’entreprise australienne CV Services Pty Ltd"
       ]
     },
     "Engie": {
