@@ -1,15 +1,15 @@
 {
   "date": "2026-12-10",
-  "heure": "06:45",
+  "heure": "21:16",
   "marche": {
-    "sentiment_global": 0.06,
-    "nb_articles": 17,
+    "sentiment_global": 0.0,
+    "nb_articles": 18,
     "titres_cles": [
       "La Bourse de Paris en forte hausse jeudi",
+      "La Bourse de Paris en baisse avant l'inflation américaine",
       "La Bourse de Paris termine en hausse avant la Fed",
       "La Bourse de Paris en hausse avant la Fed",
-      "La Bourse de Paris termine en légère baisse avant la Fed",
-      "La Bourse de Paris termine en légère baisse"
+      "La Bourse de Paris termine en légère baisse avant la Fed"
     ]
   },
   "valeurs": {
@@ -36,8 +36,8 @@
       "nb_news": 5,
       "titres_cles": [
         "Citi abaisse son objectif de cours sur Hermès en raison de la faiblesse persistante en Chine",
-        "Hermès International : Actions et droits de vote au 31 octobre 2026",
-        "Hermès International : Chiffre d'affaires du 3ème trimestre 2026"
+        "Hermès International : Actions et droits de vote au 30 novembre 2026",
+        "Hermès International : Actions et droits de vote au 31 octobre 2026"
       ]
     },
     "Airbus": {
@@ -113,21 +113,21 @@
       ]
     },
     "Vinci": {
-      "sentiment": 0.2,
+      "sentiment": 0.25,
       "nb_news": 20,
       "titres_cles": [
+        "VINCI renforce sa position de leader des infrastructures en République tchèque avec l’acquisition d’OHLA ŽS",
         "VINCI signe avec l'État le contrat de concession de la future liaison autoroutière A154 - A120",
-        "VINCI Energies a finalisé l’acquisition de la société américaine Infratech",
-        "VINCI - 9M 2026 - NOUVELLES HAUSSES DU CHIFFRE D’AFFAIRES ET DES PRISES DE COMMANDES"
+        "VINCI Energies a finalisé l’acquisition de la société américaine Infratech"
       ]
     },
     "Kering": {
-      "sentiment": 0.0,
-      "nb_news": 10,
+      "sentiment": -0.09,
+      "nb_news": 11,
       "titres_cles": [
+        "Coty dégradé à Vendre par Goldman Sachs, le ratio risque/rendement devient négatif",
         "Kering : Virginia Burlina nommée Directrice de la Création d'Alexander McQueen",
-        "Kering : Publication mensuelle du nombre d’actions composant le capital et du nombre total de droits de vote (Novembre 2026)",
-        "Kering : Balenciaga annonce le départ du Directeur de la Création Pierpaolo Piccioli"
+        "Kering : Publication mensuelle du nombre d’actions composant le capital et du nombre total de droits de vote (Novembre 2026)"
       ]
     },
     "Société Générale": {
@@ -140,8 +140,8 @@
       ]
     },
     "Stellantis": {
-      "sentiment": 0.7,
-      "nb_news": 10,
+      "sentiment": 0.58,
+      "nb_news": 12,
       "titres_cles": [
         "La Bourse de Paris en forte hausse jeudi",
         "Stellantis et Renault en hausse après l’accord UE-Chine sur les hybrides",
@@ -176,12 +176,12 @@
       ]
     },
     "Michelin": {
-      "sentiment": 0.31,
-      "nb_news": 16,
+      "sentiment": 0.2,
+      "nb_news": 15,
       "titres_cles": [
         "Sodexo crée un Conseil d’Innovation Culinaire afin de mobiliser l’expertise et la créativité de chefs renommés au bénéfice de ses clients et consommateurs",
-        "Morgan Stanley optimiste sur Continental grâce à la hausse des marges pneus",
-        "Michelin : Le chiffre d'affaires du Groupe progresse de 1,0 % hors effet de change et 0,1 % à iso-périmètre et change, tiré par la marque MICHELIN, un mix favorable et des acquisitions ciblées en PCS. Guidance annuelle confirmée."
+        "Michelin : Le chiffre d'affaires du Groupe progresse de 1,0 % hors effet de change et 0,1 % à iso-périmètre et change, tiré par la marque MICHELIN, un mix favorable et des acquisitions ciblées en PCS. Guidance annuelle confirmée.",
+        "Morgan Stanley dégrade Michelin, les attentes pour 2027 jugées trop élevées"
       ]
     },
     "Capgemini": {
@@ -221,12 +221,12 @@
       ]
     },
     "Bouygues": {
-      "sentiment": 0.38,
+      "sentiment": 0.5,
       "nb_news": 8,
       "titres_cles": [
+        "COMMUNIQUE DU GROUPE M6 A LA SUITE DE L'ANNONCE DU PROJET D'ACQUISITION PAR BOUYGUES ET TF1 DE LA PARTICIPATION DE RTL GROUP DANS M6",
         "Le groupe Bouygues, le groupe TF1 et RTL Group signent un protocole d'accord d'entrée en négociation exclusives pour créer un acteur français de référence dans l'audiovisuel et le streaming gratuit",
-        "Bouygues : Résultats du Groupe des neuf premiers mois très solides, ROCA annuel du Groupe désormais attendu en légère hausse",
-        "Equans annonce l’acquisition d’une participation majoritaire dans l’entreprise australienne CV Services Pty Ltd"
+        "Bouygues : Résultats du Groupe des neuf premiers mois très solides, ROCA annuel du Groupe désormais attendu en légère hausse"
       ]
     },
     "Engie": {
@@ -262,8 +262,8 @@
       "titres_cles": []
     },
     "Teleperformance": {
-      "sentiment": 0.56,
-      "nb_news": 16,
+      "sentiment": 0.47,
+      "nb_news": 19,
       "titres_cles": [
         "FLEURY MICHON : DECLARATION MENSUELLE RACHAT/VENTE ACTIONS 11 2026",
         "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 30 novembre au 04 décembre 2026",
@@ -271,8 +271,8 @@
       ]
     },
     "Alstom": {
-      "sentiment": -0.22,
-      "nb_news": 9,
+      "sentiment": -0.2,
+      "nb_news": 10,
       "titres_cles": [
         "Les actions Alstom chutent de 6% après des avertissements de J.P. Morgan et Citi",
         "ALSTOM S.A : Alstom remporte des contrats d’une valeur de 1,7 milliard de livres sterling (1,9 milliard d’euros) pour la modernisation du parc de métros de Southeastern au Royaume-Uni",
