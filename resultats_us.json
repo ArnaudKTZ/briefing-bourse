@@ -1,7 +1,7 @@
 {
   "vu": {
     "NVDA": {
-      "rapport": "0001045810-26-000075",
+      "rapport": "0001045810-26-000101",
       "8k": "0001045810-26-000088"
     },
     "AAPL": {
@@ -26,7 +26,7 @@
     },
     "AVGO": {
       "rapport": "0001730168-26-000080",
-      "8k": "0001730168-26-000076"
+      "8k": "0001730168-26-000089"
     },
     "TSLA": {
       "rapport": "0001628280-26-066775",
@@ -42,9 +42,63 @@
     }
   },
   "en_attente": {},
-  "historique": [],
-  "nouveaux": [],
-  "maj": "2026-12-09",
+  "historique": [
+    {
+      "ticker": "NVDA",
+      "nom": "Nvidia",
+      "type": "chiffres",
+      "forme": "10-Q",
+      "depose": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "trimestre": "Q3 2027",
+      "fin_periode": "2026-10-25",
+      "q4_deduit": false,
+      "ca_mds": 115.84,
+      "ca_yoy": 103.2,
+      "marge_nette": 56.4,
+      "benef_net_mds": 65.29,
+      "bpa": 2.7,
+      "bpa_yoy": 107.7,
+      "detecte": "2026-12-10"
+    },
+    {
+      "ticker": "AVGO",
+      "nom": "Broadcom",
+      "type": "annonce",
+      "depose": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+      "detecte": "2026-12-10"
+    }
+  ],
+  "nouveaux": [
+    {
+      "ticker": "NVDA",
+      "nom": "Nvidia",
+      "type": "chiffres",
+      "forme": "10-Q",
+      "depose": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "trimestre": "Q3 2027",
+      "fin_periode": "2026-10-25",
+      "q4_deduit": false,
+      "ca_mds": 115.84,
+      "ca_yoy": 103.2,
+      "marge_nette": 56.4,
+      "benef_net_mds": 65.29,
+      "bpa": 2.7,
+      "bpa_yoy": 107.7,
+      "detecte": "2026-12-10"
+    },
+    {
+      "ticker": "AVGO",
+      "nom": "Broadcom",
+      "type": "annonce",
+      "depose": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+      "detecte": "2026-12-10"
+    }
+  ],
+  "maj": "2026-12-10",
   "entreprises": {
     "NVDA": "Nvidia",
     "AAPL": "Apple",
