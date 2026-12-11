@@ -1,11 +1,11 @@
 {
   "date": "2026-12-11",
-  "heure": "06:45",
+  "heure": "22:27",
   "marche": {
-    "sentiment_global": 0.0,
-    "nb_articles": 18,
+    "sentiment_global": -0.21,
+    "nb_articles": 19,
     "titres_cles": [
-      "La Bourse de Paris en forte hausse jeudi",
+      "La Bourse de Paris emportée par l'aversion pour le risque",
       "La Bourse de Paris en baisse avant l'inflation américaine",
       "La Bourse de Paris termine en hausse avant la Fed",
       "La Bourse de Paris en hausse avant la Fed",
@@ -41,12 +41,12 @@
       ]
     },
     "Airbus": {
-      "sentiment": 0.27,
-      "nb_news": 11,
+      "sentiment": 0.33,
+      "nb_news": 12,
       "titres_cles": [
         "Cerberus Capital s’accorde pour racheter l’unité spatiale d’Airbus en Floride",
         "Airbus livre 74 appareils en octobre et vise un record de livraisons en 2026",
-        "[Communiqué de presse] La croissance du Groupe iliad s'accélère au 3ème trimestre 2026"
+        "Latecoere : Point de Marché : Impact de l'inflation et hausse des coûts"
       ]
     },
     "Schneider Electric": {
@@ -68,11 +68,11 @@
       ]
     },
     "Sanofi": {
-      "sentiment": 0.43,
+      "sentiment": 0.36,
       "nb_news": 14,
       "titres_cles": [
         "Les actions d’Insmed bondissent de plus de 18% sur des rumeurs de rachat par Sanofi",
-        "Communiqué de presse : T3 2026 : croissance à deux chiffres du chiffre d’affaires et du BNPA ; révision à la hausse des perspectives 2026",
+        "Biocytogen conclut avec Sanofi un accord de licence portant sur plusieurs anticorps de liaison",
         "Communiqué de presse : Sanofi annonce une stratégie ciblée pour une croissance rentable, à long terme"
       ]
     },
@@ -342,7 +342,7 @@
     },
     "Thales": {
       "sentiment": 0.0,
-      "nb_news": 6,
+      "nb_news": 7,
       "titres_cles": [
         "Lumibird bondit de 17% après l’offre de Thales avec une prime de 25%",
         "Thales sélectionné pour fournir à l'US Navy une capacité de lutte contre les mines de nouvelle génération",
