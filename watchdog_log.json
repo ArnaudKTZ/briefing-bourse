@@ -1,14 +1,14 @@
 {
   "date": "2026-12-11",
-  "heure": "07:30",
+  "heure": "23:12",
   "statuts": {
     "Agent News": {
       "ok": true,
-      "msg": "OK — 18 articles, sentiment +0.00"
+      "msg": "OK — 19 articles, sentiment -0.21"
     },
     "Briefing 7h": {
       "ok": true,
-      "msg": "OK — briefing du jour envoyé à 07:03"
+      "msg": "OK — briefing du jour envoyé à 22:45"
     },
     "Scoring intraday": {
       "ok": true,
@@ -28,7 +28,7 @@
     },
     "Shadow (vendredi 18h35)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-12-05 (il y a 6 j)"
+      "msg": "OK — dernier rapport le 2026-12-11 (il y a 0 j)"
     },
     "Évaluateur (samedi 7h35)": {
       "ok": true,
