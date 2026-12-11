@@ -1,5 +1,5 @@
 {
-  "capital": 483.94999999999993,
+  "capital": 1773.04,
   "positions": {
     "Publicis": {
       "nb_actions": 10,
@@ -36,18 +36,6 @@
       "stop_pct": 0.0294,
       "tp_pct": 0.0588,
       "score_entree": 83
-    },
-    "TotalEnergies": {
-      "nb_actions": 17,
-      "prix_entree": 81.73,
-      "date_entree": "2026-12-02",
-      "heure_entree": "11:01",
-      "secteur": "Énergie",
-      "cout_total": 1389.41,
-      "frais_achat": 6.95,
-      "stop_pct": 0.0314,
-      "tp_pct": 0.0628,
-      "score_entree": 81
     },
     "BNP Paribas": {
       "nb_actions": 11,
@@ -202,7 +190,7 @@
     "2026-12-08": 9309.42,
     "2026-12-09": 9390.17,
     "2026-12-10": 9329.82,
-    "2026-12-11": 9390.17
+    "2026-12-11": 9086.97
   },
   "trades": [
     {
@@ -424,7 +412,18 @@
       "pnl_pct": -3.93,
       "frais_total": 5.36,
       "raison_sortie": "ÉVITER intraday"
+    },
+    {
+      "nom": "TotalEnergies",
+      "entree": 81.73,
+      "sortie": 76.21,
+      "date_entree": "2026-12-02",
+      "date_sortie": "2026-12-11",
+      "heure_sortie": "11:31",
+      "pnl_pct": -7.22,
+      "frais_total": 13.43,
+      "raison_sortie": "Stop -6.8% (ATR)"
     }
   ],
-  "regime_dernier": "haussier"
+  "regime_dernier": "baissier"
 }

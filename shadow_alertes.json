@@ -6988,5 +6988,15 @@
     "signal": "ACHETER",
     "raison": "Momentum intraday fort +2.44%",
     "envoyee": false
+  },
+  {
+    "date": "2026-12-11",
+    "heure": "11:31",
+    "nom": "Accor",
+    "cours": 50.8,
+    "score": 76,
+    "signal": "ACHETER",
+    "raison": "Momentum intraday fort +2.44%",
+    "envoyee": false
   }
 ]
