@@ -1,30 +1,30 @@
 {
   "date": "2026-12-14",
-  "heure": "06:45",
+  "heure": "22:40",
   "marche": {
-    "sentiment_global": -0.21,
-    "nb_articles": 19,
+    "sentiment_global": -0.3,
+    "nb_articles": 20,
     "titres_cles": [
+      "La Bourse de Paris termine en légère baisse, dans une séance sans relief",
       "La Bourse de Paris emportée par l'aversion pour le risque",
       "La Bourse de Paris en baisse avant l'inflation américaine",
       "La Bourse de Paris termine en hausse avant la Fed",
-      "La Bourse de Paris en hausse avant la Fed",
-      "La Bourse de Paris termine en légère baisse avant la Fed"
+      "La Bourse de Paris en hausse avant la Fed"
     ]
   },
   "valeurs": {
     "LVMH": {
-      "sentiment": 0.17,
-      "nb_news": 6,
+      "sentiment": 0.0,
+      "nb_news": 7,
       "titres_cles": [
+        "La Bourse de Paris termine en légère baisse, dans une séance sans relief",
         "LVMH Acompte sur dividende 2026",
-        "LVMH : Déclaration des transactions sur actions propres",
-        "LVMH remanie la direction de Louis Vuitton, dans un marché du luxe qui ralentit"
+        "LVMH : Déclaration des transactions sur actions propres"
       ]
     },
     "TotalEnergies": {
-      "sentiment": 0.21,
-      "nb_news": 14,
+      "sentiment": 0.2,
+      "nb_news": 15,
       "titres_cles": [
         "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc",
         "États-Unis : TotalEnergies renforce son partenariat avec Continental Resources pour développer sa production de gaz",
@@ -35,7 +35,7 @@
       "sentiment": -0.2,
       "nb_news": 5,
       "titres_cles": [
-        "Citi abaisse son objectif de cours sur Hermès en raison de la faiblesse persistante en Chine",
+        "La Bourse de Paris termine en légère baisse, dans une séance sans relief",
         "Hermès International : Actions et droits de vote au 30 novembre 2026",
         "Hermès International : Actions et droits de vote au 31 octobre 2026"
       ]
@@ -77,12 +77,12 @@
       ]
     },
     "BNP Paribas": {
-      "sentiment": 0.41,
-      "nb_news": 17,
+      "sentiment": 0.56,
+      "nb_news": 18,
       "titres_cles": [
         "BNP Paribas abaisse sa note sur Micron en raison des risques sur les plans de capacité des hyperscalers",
-        "GROUPE BNP PARIBAS : Rachat d'actions - déclaration des transactions sur actions propres du 16 novembre au 20 novembre 2026",
-        "BNP Paribas SA : Rachat d'actions - déclaration des transactions sur actions propres du 9 novembre au 13 novembre 2026"
+        "BNP Paribas SA : Rachat d'actions - déclaration des transactions sur actions propres du 7 décembre au 11 décembre 2026",
+        "GROUPE BNP PARIBAS : Rachat d'actions - déclaration des transactions sur actions propres du 16 novembre au 20 novembre 2026"
       ]
     },
     "Air Liquide": {
@@ -112,7 +112,7 @@
       ]
     },
     "Vinci": {
-      "sentiment": 0.25,
+      "sentiment": 0.2,
       "nb_news": 20,
       "titres_cles": [
         "VINCI renforce sa position de leader des infrastructures en République tchèque avec l’acquisition d’OHLA ŽS",
@@ -133,8 +133,8 @@
       "sentiment": 0.3,
       "nb_news": 10,
       "titres_cles": [
-        "Société Générale : Achèvement du programme de rachat d’actions exceptionnel à des fins d’annulation pour un montant total de 1,5 milliard d’euros",
         "Société Générale : Information sur les opérations effectuées dans le cadre d’un programme de rachat d’actions",
+        "Société Générale : Achèvement du programme de rachat d’actions exceptionnel à des fins d’annulation pour un montant total de 1,5 milliard d’euros",
         "Société Générale : Mise à disposition du troisième amendement au document d’enregistrement universel 2026"
       ]
     },
@@ -202,8 +202,8 @@
       ]
     },
     "Legrand": {
-      "sentiment": 0.58,
-      "nb_news": 12,
+      "sentiment": 0.54,
+      "nb_news": 13,
       "titres_cles": [
         "Legrand annonce la signature d’un contrat de rachat d’actions",
         "RBC relève Legrand à « surperformance » grâce à la demande des datacentres",
@@ -261,12 +261,12 @@
       "titres_cles": []
     },
     "Teleperformance": {
-      "sentiment": 0.47,
+      "sentiment": 0.53,
       "nb_news": 19,
       "titres_cles": [
+        "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 07 au 11 décembre 2026",
         "FLEURY MICHON : DECLARATION MENSUELLE RACHAT/VENTE ACTIONS 11 2026",
-        "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 30 novembre au 04 décembre 2026",
-        "JACQUET METALS SA : PROGRAMME DE RACHAT DE TITRES"
+        "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 30 novembre au 04 décembre 2026"
       ]
     },
     "Alstom": {
