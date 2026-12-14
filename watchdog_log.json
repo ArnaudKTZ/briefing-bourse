@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-14",
-  "heure": "07:30",
+  "date": "2026-12-15",
+  "heure": "00:04",
   "statuts": {
     "Agent News": {
-      "ok": true,
-      "msg": "OK — 19 articles, sentiment -0.21"
+      "ok": false,
+      "msg": "rapport_news.json date du 2026-12-14 (attendu 2026-12-15)"
     },
     "Briefing 7h": {
-      "ok": true,
-      "msg": "OK — briefing du jour envoyé à 07:03"
+      "ok": false,
+      "msg": "Aucune trace du briefing pour 2026-12-15 (dernier : 2026-12-14)"
     },
     "Scoring intraday": {
-      "ok": null,
-      "msg": "Lundi — pas de données intraday attendues hier"
+      "ok": true,
+      "msg": "OK hier — 4 snapshot(s) enregistré(s)"
     },
     "Circuit-breaker satellite": {
       "ok": true,
@@ -24,23 +24,23 @@
     },
     "Dividendes (lundi 8h05)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-12-07 (il y a 7 j)"
+      "msg": "OK — dernier rapport le 2026-12-14 (il y a 1 j)"
     },
     "Shadow (vendredi 18h35)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-12-12 (il y a 2 j)"
+      "msg": "OK — dernier rapport le 2026-12-12 (il y a 3 j)"
     },
     "Évaluateur (samedi 7h35)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-12-12 (il y a 2 j)"
+      "msg": "OK — dernier rapport le 2026-12-12 (il y a 3 j)"
     },
     "Veille (samedi 9h)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-12-12 (il y a 2 j)"
+      "msg": "OK — dernier rapport le 2026-12-12 (il y a 3 j)"
     },
     "Professeur (dimanche 18h)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-12-14 (il y a 0 j)"
+      "msg": "OK — dernier rapport le 2026-12-14 (il y a 1 j)"
     },
     "Dual Momentum (1er, 8h)": {
       "ok": true,
@@ -60,8 +60,11 @@
     },
     "Résultats US (briefing 7h)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-12-14 (il y a 0 j)"
+      "msg": "OK — dernier rapport le 2026-12-14 (il y a 1 j)"
     }
   },
-  "problemes": []
+  "problemes": [
+    "Agent News",
+    "Briefing 7h"
+  ]
 }
