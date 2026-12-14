@@ -1,5 +1,5 @@
 {
-  "capital": 1773.04,
+  "capital": 2780.9700000000003,
   "positions": {
     "Publicis": {
       "nb_actions": 10,
@@ -36,18 +36,6 @@
       "stop_pct": 0.0294,
       "tp_pct": 0.0588,
       "score_entree": 83
-    },
-    "BNP Paribas": {
-      "nb_actions": 11,
-      "prix_entree": 94.11,
-      "date_entree": "2026-12-02",
-      "heure_entree": "11:01",
-      "secteur": "Banques/Finance",
-      "cout_total": 1035.21,
-      "frais_achat": 5.18,
-      "stop_pct": 0.0416,
-      "tp_pct": 0.0832,
-      "score_entree": 81
     },
     "Airbus": {
       "nb_actions": 4,
@@ -192,7 +180,7 @@
     "2026-12-10": 9329.82,
     "2026-12-11": 9107.68,
     "2026-12-12": 9183.11,
-    "2026-12-14": 9175.19
+    "2026-12-14": 9195.65
   },
   "trades": [
     {
@@ -425,6 +413,17 @@
       "pnl_pct": -7.22,
       "frais_total": 13.43,
       "raison_sortie": "Stop -6.8% (ATR)"
+    },
+    {
+      "nom": "BNP Paribas",
+      "entree": 94.11,
+      "sortie": 92.09,
+      "date_entree": "2026-12-02",
+      "date_sortie": "2026-12-14",
+      "heure_sortie": "11:31",
+      "pnl_pct": -2.64,
+      "frais_total": 10.24,
+      "raison_sortie": "ÉVITER intraday"
     }
   ],
   "regime_dernier": "haussier"
