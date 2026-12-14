@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "heure": "05:29",
+  "date": "2026-12-14",
+  "heure": "06:45",
   "marche": {
     "sentiment_global": -0.21,
     "nb_articles": 19,
@@ -86,11 +86,10 @@
       ]
     },
     "Air Liquide": {
-      "sentiment": 1.0,
-      "nb_news": 3,
+      "sentiment": 1.5,
+      "nb_news": 2,
       "titres_cles": [
         "« Mettre l’air dans l’IA » : Air Liquide en hausse après la double upgrade de BofA à Achat",
-        "La plus grosse usine française d'hydrogène vert inaugurée dans l'Aude",
         "Air Liquide bondit après l’entrée d’Elliott à son capital"
       ]
     },
@@ -362,7 +361,7 @@
   "signaux_forts": [
     [
       "Air Liquide",
-      1.0,
+      1.5,
       [
         "« Mettre l’air dans l’IA » : Air Liquide en hausse après la double upgrade de BofA à Achat"
       ]
