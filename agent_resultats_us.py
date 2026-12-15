@@ -91,7 +91,18 @@ def chiffres(fetcher, cik, periode_rapport):
 def main():
     ua = sf.user_agent(None, config=None)
     if not ua:
-        print("  WARN résultats US : SEC_USER_AGENT absent, agent sauté")
+        # Diagnostic sans jamais afficher la valeur (secret)
+        brut = (os.environ.get("SEC_USER_AGENT") or "").strip()
+        if not brut:
+            raison = "vide ou absent"
+        elif sf.PLACEHOLDER in brut:
+            raison = "contient encore l'adresse d'exemple"
+        elif "@" not in brut:
+            raison = "pas d'arobase (@), l'email manque (%d caractères reçus)" % len(brut)
+        else:
+            raison = "rejeté"
+        print("  WARN résultats US : SEC_USER_AGENT %s, agent sauté. "
+              "Format attendu : \"Prénom Nom adresse@mail\"" % raison)
         return 0
     fetcher = sf.Fetcher(ua)
     etat = charger()
