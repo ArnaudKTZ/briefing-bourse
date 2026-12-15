@@ -1,5 +1,5 @@
 {
-  "capital": 2780.9700000000003,
+  "capital": 3562.6400000000003,
   "positions": {
     "Publicis": {
       "nb_actions": 10,
@@ -12,18 +12,6 @@
       "stop_pct": 0.0422,
       "tp_pct": 0.0844,
       "score_entree": 80
-    },
-    "Eurazeo": {
-      "nb_actions": 16,
-      "prix_entree": 49.9,
-      "date_entree": "2026-11-12",
-      "heure_entree": "11:31",
-      "secteur": "Banques/Finance",
-      "cout_total": 798.4,
-      "frais_achat": 3.99,
-      "stop_pct": 0.0548,
-      "tp_pct": 0.1096,
-      "score_entree": 83
     },
     "Bouygues": {
       "nb_actions": 35,
@@ -181,7 +169,7 @@
     "2026-12-11": 9107.68,
     "2026-12-12": 9183.11,
     "2026-12-14": 9177.7,
-    "2026-12-15": 9150.1
+    "2026-12-15": 9131.99
   },
   "trades": [
     {
@@ -424,6 +412,17 @@
       "heure_sortie": "11:31",
       "pnl_pct": -2.64,
       "frais_total": 10.24,
+      "raison_sortie": "ÉVITER intraday"
+    },
+    {
+      "nom": "Eurazeo",
+      "entree": 49.9,
+      "sortie": 49.1,
+      "date_entree": "2026-11-12",
+      "date_sortie": "2026-12-15",
+      "heure_sortie": "16:01",
+      "pnl_pct": -2.1,
+      "frais_total": 7.92,
       "raison_sortie": "ÉVITER intraday"
     }
   ],
