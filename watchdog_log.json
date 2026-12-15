@@ -1,14 +1,14 @@
 {
   "date": "2026-12-15",
-  "heure": "00:04",
+  "heure": "07:30",
   "statuts": {
     "Agent News": {
-      "ok": false,
-      "msg": "rapport_news.json date du 2026-12-14 (attendu 2026-12-15)"
+      "ok": true,
+      "msg": "OK — 20 articles, sentiment -0.30"
     },
     "Briefing 7h": {
-      "ok": false,
-      "msg": "Aucune trace du briefing pour 2026-12-15 (dernier : 2026-12-14)"
+      "ok": true,
+      "msg": "OK — briefing du jour envoyé à 07:03"
     },
     "Scoring intraday": {
       "ok": true,
@@ -24,7 +24,7 @@
     },
     "Dividendes (lundi 8h05)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-12-14 (il y a 1 j)"
+      "msg": "OK — dernier rapport le 2026-12-15 (il y a 0 j)"
     },
     "Shadow (vendredi 18h35)": {
       "ok": true,
@@ -60,11 +60,8 @@
     },
     "Résultats US (briefing 7h)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-12-14 (il y a 1 j)"
+      "msg": "OK — dernier rapport le 2026-12-15 (il y a 0 j)"
     }
   },
-  "problemes": [
-    "Agent News",
-    "Briefing 7h"
-  ]
+  "problemes": []
 }
