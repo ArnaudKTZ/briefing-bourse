@@ -48,8 +48,21 @@ def sauvegarder_log(log):
         json.dump(log, f, ensure_ascii=False, indent=2)
 
 
+HEURE_MIN_CONTROLE_MATIN = 7   # heure Paris avant laquelle les agents du matin ne sont pas exigibles
+
+
+def _trop_tot_pour_controle_matin():
+    """Ajout du 15/12 : le cron GitHub du watchdog dérive parfois de plusieurs
+    heures (run planifié à 00:04 Paris au lieu de 07:30). La date attendue est
+    alors déjà celle du jour alors que News et Briefing n'ont pas encore tourné :
+    fausse alerte. Avant 07h Paris, ces deux contrôles ne sont pas exigibles."""
+    return datetime.datetime.now(TZ_PARIS).hour < HEURE_MIN_CONTROLE_MATIN
+
+
 def verifier_agent_news():
     """Vérifie que rapport_news.json a été produit aujourd'hui."""
+    if _trop_tot_pour_controle_matin():
+        return None, f"avant {HEURE_MIN_CONTROLE_MATIN}h Paris, pas encore exigible"
     today = datetime.datetime.now(TZ_PARIS).date().isoformat()
     data  = charger_json(FICHIER_RAPPORT_NEWS)
     if not data:
@@ -65,6 +78,8 @@ def verifier_briefing():
     """
     Vérifie que le briefing a tourné aujourd'hui en lisant dernier_briefing.json.
     """
+    if _trop_tot_pour_controle_matin():
+        return None, f"avant {HEURE_MIN_CONTROLE_MATIN}h Paris, pas encore exigible"
     today = datetime.datetime.now(TZ_PARIS).date().isoformat()
     data  = charger_json(FICHIER_DERNIER_BRIEFING)
     if not data:
@@ -337,12 +352,12 @@ if __name__ == "__main__":
     print("Vérification Agent News...")
     ok, msg = verifier_agent_news()
     statuts["Agent News"] = (ok, msg)
-    print(f"  {'OK' if ok else 'ECHEC'} : {msg}")
+    print(f"  {'OK' if ok else ('IGNORÉ' if ok is None else 'ECHEC')} : {msg}")
 
     print("Vérification Briefing matin...")
     ok, msg = verifier_briefing()
     statuts["Briefing 7h"] = (ok, msg)
-    print(f"  {'OK' if ok else 'ECHEC'} : {msg}")
+    print(f"  {'OK' if ok else ('IGNORÉ' if ok is None else 'ECHEC')} : {msg}")
 
     print("Vérification Scoring intraday (hier)...")
     ok, msg = verifier_intraday_hier()
