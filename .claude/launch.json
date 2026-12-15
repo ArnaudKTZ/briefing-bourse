@@ -6,6 +6,12 @@
       "runtimeExecutable": "/opt/homebrew/bin/node",
       "runtimeArgs": ["serve.js"],
       "port": 7788
+    },
+    {
+      "name": "prof-guitare",
+      "runtimeExecutable": "/opt/homebrew/bin/node",
+      "runtimeArgs": ["/Users/arnaudkuntz/Desktop/prof-guitare/app/server.js"],
+      "port": 8123
     }
   ]
 }
