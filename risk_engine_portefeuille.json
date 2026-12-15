@@ -181,7 +181,7 @@
     "2026-12-11": 9107.68,
     "2026-12-12": 9183.11,
     "2026-12-14": 9177.7,
-    "2026-12-15": 9156.82
+    "2026-12-15": 9156.47
   },
   "trades": [
     {
@@ -427,5 +427,5 @@
       "raison_sortie": "ÉVITER intraday"
     }
   ],
-  "regime_dernier": "haussier"
+  "regime_dernier": "baissier"
 }
