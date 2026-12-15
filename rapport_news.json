@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "heure": "06:45",
+  "heure": "09:54",
   "marche": {
     "sentiment_global": -0.3,
     "nb_articles": 20,
@@ -23,12 +23,12 @@
       ]
     },
     "TotalEnergies": {
-      "sentiment": 0.2,
-      "nb_news": 15,
+      "sentiment": 0.14,
+      "nb_news": 14,
       "titres_cles": [
         "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc",
         "États-Unis : TotalEnergies renforce son partenariat avec Continental Resources pour développer sa production de gaz",
-        "Émirats arabes unis : TotalEnergies signe un accord d’approvisionnement en gaz naturel liquéfié d’une durée de cinq ans avec Adnoc Gas"
+        "TotalEnergies SE : Déclaration des Transactions sur Actions Propres"
       ]
     },
     "Hermès": {
@@ -184,12 +184,12 @@
       ]
     },
     "Capgemini": {
-      "sentiment": 0.27,
-      "nb_news": 15,
+      "sentiment": 0.21,
+      "nb_news": 14,
       "titres_cles": [
         "Succès du treizième plan d’actionnariat salarié de Capgemini",
-        "La plupart des entreprises prévoient d’adopter une stratégie d’IA multi-modèles, alors que près de six sur dix ont subi des coûts liés à l’IA significativement supérieurs aux prévisions",
-        "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc"
+        "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc",
+        "États-Unis : TotalEnergies renforce son partenariat avec Continental Resources pour développer sa production de gaz"
       ]
     },
     "Renault": {
