@@ -1,5 +1,5 @@
 {
-  "capital": 3562.6400000000003,
+  "capital": 4340.09,
   "positions": {
     "Publicis": {
       "nb_actions": 10,
@@ -23,18 +23,6 @@
       "frais_achat": 7.64,
       "stop_pct": 0.0294,
       "tp_pct": 0.0588,
-      "score_entree": 83
-    },
-    "Airbus": {
-      "nb_actions": 4,
-      "prix_entree": 199.68,
-      "date_entree": "2026-12-02",
-      "heure_entree": "13:16",
-      "secteur": "Industrie/Défense",
-      "cout_total": 798.72,
-      "frais_achat": 3.99,
-      "stop_pct": 0.056,
-      "tp_pct": 0.112,
       "score_entree": 83
     },
     "L'Oréal": {
@@ -170,7 +158,7 @@
     "2026-12-12": 9183.11,
     "2026-12-14": 9177.7,
     "2026-12-15": 9131.99,
-    "2026-12-16": 9055.1
+    "2026-12-16": 9020.29
   },
   "trades": [
     {
@@ -424,6 +412,17 @@
       "heure_sortie": "16:01",
       "pnl_pct": -2.1,
       "frais_total": 7.92,
+      "raison_sortie": "ÉVITER intraday"
+    },
+    {
+      "nom": "Airbus",
+      "entree": 199.68,
+      "sortie": 195.34,
+      "date_entree": "2026-12-02",
+      "date_sortie": "2026-12-16",
+      "heure_sortie": "16:01",
+      "pnl_pct": -2.66,
+      "frais_total": 7.9,
       "raison_sortie": "ÉVITER intraday"
     }
   ],
