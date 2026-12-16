@@ -1,15 +1,15 @@
 {
   "date": "2026-12-16",
-  "heure": "06:45",
+  "heure": "16:39",
   "marche": {
     "sentiment_global": -0.3,
     "nb_articles": 20,
     "titres_cles": [
+      "La Bourse de Paris en baisse avant la BCE",
       "La Bourse de Paris termine en légère baisse, dans une séance sans relief",
       "La Bourse de Paris emportée par l'aversion pour le risque",
       "La Bourse de Paris en baisse avant l'inflation américaine",
-      "La Bourse de Paris termine en hausse avant la Fed",
-      "La Bourse de Paris en hausse avant la Fed"
+      "La Bourse de Paris termine en hausse avant la Fed"
     ]
   },
   "valeurs": {
@@ -23,12 +23,12 @@
       ]
     },
     "TotalEnergies": {
-      "sentiment": 0.14,
-      "nb_news": 14,
+      "sentiment": 0.13,
+      "nb_news": 15,
       "titres_cles": [
         "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc",
         "États-Unis : TotalEnergies renforce son partenariat avec Continental Resources pour développer sa production de gaz",
-        "TotalEnergies SE : Déclaration des Transactions sur Actions Propres"
+        "TotalEnergies et Sembcorp s’associent pour développer le soutage de GNL à Singapour"
       ]
     },
     "Hermès": {
@@ -184,8 +184,8 @@
       ]
     },
     "Capgemini": {
-      "sentiment": 0.21,
-      "nb_news": 14,
+      "sentiment": 0.2,
+      "nb_news": 15,
       "titres_cles": [
         "Succès du treizième plan d’actionnariat salarié de Capgemini",
         "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc",
