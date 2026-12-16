@@ -52090,7 +52090,7 @@
     "2026-12-16": {
       "LVMH": {
         "signal": "ÉVITER",
-        "score": 27,
+        "score": 30,
         "prix": 380.55,
         "secteur": "Luxe",
         "rsi": 40.6,
@@ -52106,13 +52106,13 @@
         "bonus_analystes": 8,
         "bonus_fondamentaux": 3,
         "bonus_convergence_tf": -10,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "TotalEnergies": {
         "signal": "SURVEILLER",
-        "score": 57,
+        "score": 60,
         "prix": 76.0,
         "secteur": "Énergie",
         "rsi": 36.0,
@@ -52128,13 +52128,13 @@
         "bonus_analystes": 8,
         "bonus_fondamentaux": 18,
         "bonus_convergence_tf": -10,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Hermès": {
         "signal": "ÉVITER",
-        "score": 15,
+        "score": 18,
         "prix": 1224.0,
         "secteur": "Luxe",
         "rsi": 35.4,
@@ -52150,13 +52150,13 @@
         "bonus_analystes": 5,
         "bonus_fondamentaux": 8,
         "bonus_convergence_tf": -10,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Airbus": {
         "signal": "SURVEILLER",
-        "score": 58,
+        "score": 61,
         "prix": 200.5,
         "secteur": "Industrie/Défense",
         "rsi": 52.6,
@@ -52172,13 +52172,13 @@
         "bonus_analystes": 8,
         "bonus_fondamentaux": -3,
         "bonus_convergence_tf": 0,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Schneider Electric": {
         "signal": "ÉVITER",
-        "score": 27,
+        "score": 30,
         "prix": 227.25,
         "secteur": "Industrie/Défense",
         "rsi": 44.6,
@@ -52194,13 +52194,13 @@
         "bonus_analystes": 10,
         "bonus_fondamentaux": 5,
         "bonus_convergence_tf": 0,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "L'Oréal": {
         "signal": "ÉVITER",
-        "score": 32,
+        "score": 35,
         "prix": 463.7,
         "secteur": "Luxe",
         "rsi": 67.2,
@@ -52216,13 +52216,13 @@
         "bonus_analystes": 3,
         "bonus_fondamentaux": 1,
         "bonus_convergence_tf": 5,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Sanofi": {
         "signal": "SURVEILLER",
-        "score": 51,
+        "score": 54,
         "prix": 98.24,
         "secteur": "Santé",
         "rsi": 67.6,
@@ -52238,13 +52238,13 @@
         "bonus_analystes": 6,
         "bonus_fondamentaux": 12,
         "bonus_convergence_tf": 0,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "BNP Paribas": {
         "signal": "SURVEILLER",
-        "score": 52,
+        "score": 55,
         "prix": 91.75,
         "secteur": "Banques/Finance",
         "rsi": 47.8,
@@ -52260,13 +52260,13 @@
         "bonus_analystes": 10,
         "bonus_fondamentaux": 20,
         "bonus_convergence_tf": -5,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Air Liquide": {
         "signal": "SURVEILLER",
-        "score": 38,
+        "score": 41,
         "prix": 184.82,
         "secteur": "Santé",
         "rsi": 39.6,
@@ -52282,13 +52282,13 @@
         "bonus_analystes": 9,
         "bonus_fondamentaux": -2,
         "bonus_convergence_tf": -5,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Safran": {
         "signal": "SURVEILLER",
-        "score": 42,
+        "score": 45,
         "prix": 317.4,
         "secteur": "Industrie/Défense",
         "rsi": 57.0,
@@ -52304,13 +52304,13 @@
         "bonus_analystes": 6,
         "bonus_fondamentaux": 0,
         "bonus_convergence_tf": 0,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Danone": {
         "signal": "SURVEILLER",
-        "score": 40,
+        "score": 43,
         "prix": 67.56,
         "secteur": "Conso/Autre",
         "rsi": 49.8,
@@ -52326,13 +52326,13 @@
         "bonus_analystes": 8,
         "bonus_fondamentaux": 0,
         "bonus_convergence_tf": -5,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Vinci": {
         "signal": "SURVEILLER",
-        "score": 50,
+        "score": 53,
         "prix": 119.4,
         "secteur": "Industrie/Défense",
         "rsi": 64.9,
@@ -52348,13 +52348,13 @@
         "bonus_analystes": 8,
         "bonus_fondamentaux": 1,
         "bonus_convergence_tf": 10,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Kering": {
         "signal": "ÉVITER",
-        "score": 26,
+        "score": 29,
         "prix": 166.84,
         "secteur": "Luxe",
         "rsi": 30.6,
@@ -52370,13 +52370,13 @@
         "bonus_analystes": 7,
         "bonus_fondamentaux": -6,
         "bonus_convergence_tf": -10,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Société Générale": {
         "signal": "SURVEILLER",
-        "score": 49,
+        "score": 52,
         "prix": 65.96,
         "secteur": "Banques/Finance",
         "rsi": 49.9,
@@ -52392,13 +52392,13 @@
         "bonus_analystes": 10,
         "bonus_fondamentaux": 20,
         "bonus_convergence_tf": -5,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Stellantis": {
         "signal": "ÉVITER",
-        "score": 31,
+        "score": 34,
         "prix": 2.92,
         "secteur": "Conso/Autre",
         "rsi": 33.6,
@@ -52414,13 +52414,13 @@
         "bonus_analystes": 5,
         "bonus_fondamentaux": 7,
         "bonus_convergence_tf": -10,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Saint-Gobain": {
         "signal": "SURVEILLER",
-        "score": 52,
+        "score": 55,
         "prix": 75.06,
         "secteur": "Industrie/Défense",
         "rsi": 56.3,
@@ -52436,35 +52436,35 @@
         "bonus_analystes": 8,
         "bonus_fondamentaux": 3,
         "bonus_convergence_tf": 10,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "ArcelorMittal": {
         "signal": "ÉVITER",
         "score": 0,
-        "prix": 56.78,
+        "prix": 57.22,
         "secteur": "Industrie/Défense",
-        "rsi": 39.4,
+        "rsi": 40.4,
         "macd": "baissier",
-        "boll_zone": "dans les bandes (16.0%)",
+        "boll_zone": "dans les bandes (18.0%)",
         "golden_cross": false,
         "death_cross": false,
         "volume_anormal": "normal",
-        "pct_52w_bas": 28.7,
+        "pct_52w_bas": 29.7,
         "divergence_rsi": null,
         "pente_ma200": "neutre",
-        "bonus_momentum_rel": -8,
+        "bonus_momentum_rel": 0,
         "bonus_analystes": 0,
         "bonus_fondamentaux": 1,
         "bonus_convergence_tf": -10,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Pernod Ricard": {
         "signal": "SURVEILLER",
-        "score": 46,
+        "score": 49,
         "prix": 71.24,
         "secteur": "Luxe",
         "rsi": 59.3,
@@ -52480,13 +52480,13 @@
         "bonus_analystes": 3,
         "bonus_fondamentaux": 2,
         "bonus_convergence_tf": 5,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Michelin": {
         "signal": "ÉVITER",
-        "score": 31,
+        "score": 34,
         "prix": 32.18,
         "secteur": "Conso/Autre",
         "rsi": 49.7,
@@ -52502,13 +52502,13 @@
         "bonus_analystes": 2,
         "bonus_fondamentaux": 13,
         "bonus_convergence_tf": -5,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Capgemini": {
         "signal": "SURVEILLER",
-        "score": 60,
+        "score": 63,
         "prix": 125.55,
         "secteur": "Tech",
         "rsi": 54.4,
@@ -52524,13 +52524,13 @@
         "bonus_analystes": 8,
         "bonus_fondamentaux": 9,
         "bonus_convergence_tf": 5,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Renault": {
         "signal": "ÉVITER",
-        "score": 29,
+        "score": 32,
         "prix": 26.77,
         "secteur": "Conso/Autre",
         "rsi": 46.1,
@@ -52546,13 +52546,13 @@
         "bonus_analystes": 10,
         "bonus_fondamentaux": 10,
         "bonus_convergence_tf": 0,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Legrand": {
         "signal": "SURVEILLER",
-        "score": 44,
+        "score": 47,
         "prix": 132.25,
         "secteur": "Industrie/Défense",
         "rsi": 51.7,
@@ -52568,13 +52568,13 @@
         "bonus_analystes": 10,
         "bonus_fondamentaux": 8,
         "bonus_convergence_tf": 0,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Publicis": {
         "signal": "SURVEILLER",
-        "score": 50,
+        "score": 53,
         "prix": 105.3,
         "secteur": "Télécom/Média",
         "rsi": 55.6,
@@ -52590,13 +52590,13 @@
         "bonus_analystes": 6,
         "bonus_fondamentaux": 4,
         "bonus_convergence_tf": 0,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Bouygues": {
         "signal": "ÉVITER",
-        "score": 22,
+        "score": 25,
         "prix": 45.98,
         "secteur": "Industrie/Défense",
         "rsi": 67.3,
@@ -52612,13 +52612,13 @@
         "bonus_analystes": 10,
         "bonus_fondamentaux": -1,
         "bonus_convergence_tf": 10,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Engie": {
         "signal": "ACHETER",
-        "score": 65,
+        "score": 68,
         "prix": 26.21,
         "secteur": "Énergie",
         "rsi": 65.4,
@@ -52634,13 +52634,13 @@
         "bonus_analystes": 8,
         "bonus_fondamentaux": 0,
         "bonus_convergence_tf": 10,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Orange": {
         "signal": "SURVEILLER",
-        "score": 41,
+        "score": 44,
         "prix": 16.2,
         "secteur": "Télécom/Média",
         "rsi": 74.7,
@@ -52656,13 +52656,13 @@
         "bonus_analystes": 8,
         "bonus_fondamentaux": 7,
         "bonus_convergence_tf": 10,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Vivendi": {
         "signal": "ÉVITER",
-        "score": 15,
+        "score": 18,
         "prix": 1.69,
         "secteur": "Télécom/Média",
         "rsi": 61.9,
@@ -52678,13 +52678,13 @@
         "bonus_analystes": 5,
         "bonus_fondamentaux": -6,
         "bonus_convergence_tf": 10,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Eurofins Scientific": {
         "signal": "ÉVITER",
-        "score": 32,
+        "score": 35,
         "prix": 89.9,
         "secteur": "Santé",
         "rsi": 57.8,
@@ -52700,13 +52700,13 @@
         "bonus_analystes": -4,
         "bonus_fondamentaux": -4,
         "bonus_convergence_tf": 0,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Teleperformance": {
         "signal": "SURVEILLER",
-        "score": 41,
+        "score": 44,
         "prix": 62.68,
         "secteur": "Télécom/Média",
         "rsi": 38.0,
@@ -52722,13 +52722,13 @@
         "bonus_analystes": 3,
         "bonus_fondamentaux": 7,
         "bonus_convergence_tf": -5,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Alstom": {
         "signal": "ÉVITER",
-        "score": 27,
+        "score": 30,
         "prix": 8.8,
         "secteur": "Industrie/Défense",
         "rsi": 31.2,
@@ -52744,13 +52744,13 @@
         "bonus_analystes": 5,
         "bonus_fondamentaux": 7,
         "bonus_convergence_tf": -10,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Worldline": {
         "signal": "ÉVITER",
-        "score": 26,
+        "score": 29,
         "prix": 10.21,
         "secteur": "Tech",
         "rsi": 51.2,
@@ -52766,13 +52766,13 @@
         "bonus_analystes": 1,
         "bonus_fondamentaux": 4,
         "bonus_convergence_tf": 0,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Veolia": {
-        "signal": "ÉVITER",
-        "score": 33,
+        "signal": "SURVEILLER",
+        "score": 36,
         "prix": 36.36,
         "secteur": "Conso/Autre",
         "rsi": 68.0,
@@ -52788,35 +52788,35 @@
         "bonus_analystes": 6,
         "bonus_fondamentaux": -6,
         "bonus_convergence_tf": 10,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "STMicroelectronics": {
         "signal": "ÉVITER",
-        "score": 21,
-        "prix": 39.96,
+        "score": 27,
+        "prix": 39.57,
         "secteur": "Tech",
-        "rsi": 43.5,
+        "rsi": 42.5,
         "macd": "baissier",
-        "boll_zone": "dans les bandes (26.0%)",
+        "boll_zone": "dans les bandes (18.0%)",
         "golden_cross": false,
         "death_cross": false,
         "volume_anormal": "normal",
-        "pct_52w_bas": 57.7,
+        "pct_52w_bas": 56.2,
         "divergence_rsi": null,
         "pente_ma200": "haussiere",
-        "bonus_momentum_rel": -8,
+        "bonus_momentum_rel": 0,
         "bonus_analystes": 10,
         "bonus_fondamentaux": 2,
-        "bonus_convergence_tf": -5,
-        "malus_macro": -3,
+        "bonus_convergence_tf": -10,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Dassault Systèmes": {
         "signal": "SURVEILLER",
-        "score": 59,
+        "score": 62,
         "prix": 22.82,
         "secteur": "Tech",
         "rsi": 44.8,
@@ -52832,13 +52832,13 @@
         "bonus_analystes": 3,
         "bonus_fondamentaux": 11,
         "bonus_convergence_tf": 0,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Edenred": {
         "signal": "SURVEILLER",
-        "score": 60,
+        "score": 63,
         "prix": 24.12,
         "secteur": "Conso/Autre",
         "rsi": 38.4,
@@ -52854,13 +52854,13 @@
         "bonus_analystes": 7,
         "bonus_fondamentaux": 15,
         "bonus_convergence_tf": -10,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Accor": {
-        "signal": "ÉVITER",
-        "score": 35,
+        "signal": "SURVEILLER",
+        "score": 38,
         "prix": 51.26,
         "secteur": "Conso/Autre",
         "rsi": 59.6,
@@ -52876,13 +52876,13 @@
         "bonus_analystes": 6,
         "bonus_fondamentaux": -11,
         "bonus_convergence_tf": 0,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Eurazeo": {
         "signal": "SURVEILLER",
-        "score": 49,
+        "score": 52,
         "prix": 49.48,
         "secteur": "Banques/Finance",
         "rsi": 50.0,
@@ -52898,13 +52898,13 @@
         "bonus_analystes": 0,
         "bonus_fondamentaux": 11,
         "bonus_convergence_tf": 0,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Thales": {
         "signal": "ÉVITER",
-        "score": 21,
+        "score": 24,
         "prix": 269.2,
         "secteur": "Industrie/Défense",
         "rsi": 74.6,
@@ -52920,13 +52920,13 @@
         "bonus_analystes": 6,
         "bonus_fondamentaux": -1,
         "bonus_convergence_tf": 5,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       },
       "Forvia": {
         "signal": "SURVEILLER",
-        "score": 39,
+        "score": 42,
         "prix": 9.02,
         "secteur": "Industrie/Défense",
         "rsi": 56.4,
@@ -52942,39 +52942,39 @@
         "bonus_analystes": 10,
         "bonus_fondamentaux": -2,
         "bonus_convergence_tf": 5,
-        "malus_macro": -3,
+        "malus_macro": 0,
         "malus_fear_greed": 0,
         "malus_banque_centrale": -15
       }
     }
   },
   "stats": {
-    "total": 5238,
-    "corrects": 2311,
+    "total": 5254,
+    "corrects": 2319,
     "precision": 44.1,
-    "acheter_total": 3608,
-    "acheter_corrects": 1553,
-    "eviter_total": 1630,
-    "eviter_corrects": 758,
+    "acheter_total": 3610,
+    "acheter_corrects": 1554,
+    "eviter_total": 1644,
+    "eviter_corrects": 765,
     "par_secteur": {
       "Luxe": {
-        "total": 677,
-        "corrects": 299
+        "total": 681,
+        "corrects": 302
       },
       "Santé": {
         "total": 418,
         "corrects": 176
       },
       "Conso/Autre": {
-        "total": 908,
+        "total": 909,
         "corrects": 402
       },
       "Industrie/Défense": {
-        "total": 1311,
-        "corrects": 560
+        "total": 1316,
+        "corrects": 563
       },
       "Télécom/Média": {
-        "total": 564,
+        "total": 566,
         "corrects": 261
       },
       "Énergie": {
@@ -52982,11 +52982,11 @@
         "corrects": 144
       },
       "Tech": {
-        "total": 564,
-        "corrects": 254
+        "total": 567,
+        "corrects": 256
       },
       "Banques/Finance": {
-        "total": 493,
+        "total": 494,
         "corrects": 215
       }
     }
