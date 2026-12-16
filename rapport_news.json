@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "heure": "16:39",
+  "heure": "19:23",
   "marche": {
     "sentiment_global": -0.3,
     "nb_articles": 20,
@@ -63,8 +63,8 @@
       "nb_news": 12,
       "titres_cles": [
         "Jefferies relève L’Oréal à l’achat et hausse son objectif de 44%",
-        "Radancy réinvente l'expérience carrières globale à l'ère de l'IA",
-        "NIQ nomme Danny Lange et Chris Tung membres de son conseil d’administration"
+        "EssilorLuxottica: La fondazione Giorgio Armani annonce la cession d'une participation de 15 % dans Giorgio Armani S.p.A. à L'Oréal, à EssilorLuxottica et à la famille Armani",
+        "Radancy réinvente l'expérience carrières globale à l'ère de l'IA"
       ]
     },
     "Sanofi": {
@@ -166,12 +166,12 @@
       ]
     },
     "Pernod Ricard": {
-      "sentiment": 0.23,
-      "nb_news": 13,
+      "sentiment": 0.29,
+      "nb_news": 14,
       "titres_cles": [
         "SUCCES DE L'OFFRE DE RACHAT SUR LES OBLIGATIONS DE PERNOD RICARD",
         "PERNOD RICARD ANNONCE LE LANCEMENT D'UNE OFFRE DE RACHAT SUR SEPT SOUCHES D'OBLIGATIONS EXISTANTES VENANT A ECHEANCE EN SEPTEMBRE 2027, OCTOBRE 2027, NOVEMBRE 2028, AVRIL 2030, NOVEMBRE 2030, MARS 2032 ET NOVEMBRE 2032, ET ANNONCE SON INTENTION ...",
-        "Les actions européennes chutent, tirées par le CAC 40 et l’énergie"
+        "Pernod Ricard : Résultat de l’option pour le paiement du solde du dividende 2025/26 en actions"
       ]
     },
     "Michelin": {
