@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "heure": "19:23",
+  "heure": "21:24",
   "marche": {
     "sentiment_global": -0.3,
     "nb_articles": 20,
@@ -63,8 +63,8 @@
       "nb_news": 12,
       "titres_cles": [
         "Jefferies relève L’Oréal à l’achat et hausse son objectif de 44%",
-        "EssilorLuxottica: La fondazione Giorgio Armani annonce la cession d'une participation de 15 % dans Giorgio Armani S.p.A. à L'Oréal, à EssilorLuxottica et à la famille Armani",
-        "Radancy réinvente l'expérience carrières globale à l'ère de l'IA"
+        "L’Oréal et EssilorLuxottica acquièrent 12% du capital de Giorgio Armani",
+        "EssilorLuxottica: La fondazione Giorgio Armani annonce la cession d'une participation de 15 % dans Giorgio Armani S.p.A. à L'Oréal, à EssilorLuxottica et à la famille Armani"
       ]
     },
     "Sanofi": {
@@ -139,8 +139,8 @@
       ]
     },
     "Stellantis": {
-      "sentiment": 0.64,
-      "nb_news": 14,
+      "sentiment": 0.54,
+      "nb_news": 13,
       "titres_cles": [
         "CREDIT AGRICOLE SA : Dépréciation de la totalité de l’écart d’acquisition sur Leasys  d’un montant de 372 millions d’euros, sans impact sur la solvabilité ni le dividende",
         "La Bourse de Paris en forte hausse jeudi",
