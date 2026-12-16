@@ -1,18 +1,6 @@
 {
-  "capital": 4340.09,
+  "capital": 5342.55,
   "positions": {
-    "Publicis": {
-      "nb_actions": 10,
-      "prix_entree": 102.95,
-      "date_entree": "2026-11-10",
-      "heure_entree": "09:01",
-      "secteur": "Télécom/Média",
-      "cout_total": 1029.5,
-      "frais_achat": 5.15,
-      "stop_pct": 0.0422,
-      "tp_pct": 0.0844,
-      "score_entree": 80
-    },
     "Bouygues": {
       "nb_actions": 35,
       "prix_entree": 43.63,
@@ -158,7 +146,7 @@
     "2026-12-12": 9183.11,
     "2026-12-14": 9177.7,
     "2026-12-15": 9131.99,
-    "2026-12-16": 9020.29
+    "2026-12-16": 9011.35
   },
   "trades": [
     {
@@ -423,6 +411,17 @@
       "heure_sortie": "16:01",
       "pnl_pct": -2.66,
       "frais_total": 7.9,
+      "raison_sortie": "ÉVITER intraday"
+    },
+    {
+      "nom": "Publicis",
+      "entree": 102.95,
+      "sortie": 100.75,
+      "date_entree": "2026-11-10",
+      "date_sortie": "2026-12-16",
+      "heure_sortie": "18:51",
+      "pnl_pct": -2.63,
+      "frais_total": 10.19,
       "raison_sortie": "ÉVITER intraday"
     }
   ],
