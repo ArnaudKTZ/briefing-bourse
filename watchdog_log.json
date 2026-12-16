@@ -1,14 +1,14 @@
 {
   "date": "2026-12-16",
-  "heure": "02:25",
+  "heure": "07:30",
   "statuts": {
     "Agent News": {
-      "ok": null,
-      "msg": "avant 7h Paris, pas encore exigible"
+      "ok": true,
+      "msg": "OK — 20 articles, sentiment -0.30"
     },
     "Briefing 7h": {
-      "ok": null,
-      "msg": "avant 7h Paris, pas encore exigible"
+      "ok": true,
+      "msg": "OK — briefing du jour envoyé à 07:03"
     },
     "Scoring intraday": {
       "ok": true,
