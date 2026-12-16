@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "heure": "09:54",
+  "date": "2026-12-16",
+  "heure": "01:46",
   "marche": {
     "sentiment_global": -0.3,
     "nb_articles": 20,
@@ -112,7 +112,7 @@
       ]
     },
     "Vinci": {
-      "sentiment": 0.2,
+      "sentiment": 0.15,
       "nb_news": 20,
       "titres_cles": [
         "VINCI renforce sa position de leader des infrastructures en République tchèque avec l’acquisition d’OHLA ŽS",
@@ -139,12 +139,12 @@
       ]
     },
     "Stellantis": {
-      "sentiment": 0.58,
-      "nb_news": 12,
+      "sentiment": 0.64,
+      "nb_news": 14,
       "titres_cles": [
+        "CREDIT AGRICOLE SA : Dépréciation de la totalité de l’écart d’acquisition sur Leasys  d’un montant de 372 millions d’euros, sans impact sur la solvabilité ni le dividende",
         "La Bourse de Paris en forte hausse jeudi",
-        "Stellantis et Renault en hausse après l’accord UE-Chine sur les hybrides",
-        "Les législateurs de l’UE s’accordent pour assouplir les objectifs d’émissions automobiles de 2035"
+        "Stellantis et Renault en hausse après l’accord UE-Chine sur les hybrides"
       ]
     },
     "Saint-Gobain": {
@@ -197,8 +197,8 @@
       "nb_news": 7,
       "titres_cles": [
         "Renault Group émet avec succès des obligations pour 750 millions d'euros",
-        "Information sur la date de la prochaine  Assemblée générale des actionnaires de Renault S.A.",
-        "Renault Group démontre la résilience de son chiffre d’affaires au 3ème trimestre et confirme ses perspectives financières 2026"
+        "Information relative au nombre total de droits de vote et de capital - 30 novembre 2026",
+        "Information sur la date de la prochaine  Assemblée générale des actionnaires de Renault S.A."
       ]
     },
     "Legrand": {
@@ -270,7 +270,7 @@
       ]
     },
     "Alstom": {
-      "sentiment": -0.2,
+      "sentiment": -0.3,
       "nb_news": 10,
       "titres_cles": [
         "Les actions Alstom chutent de 6% après des avertissements de J.P. Morgan et Citi",
@@ -349,12 +349,12 @@
       ]
     },
     "Forvia": {
-      "sentiment": 0.29,
-      "nb_news": 17,
+      "sentiment": 0.33,
+      "nb_news": 18,
       "titres_cles": [
         "FORVIA : MISE EN OEUVRE DU PROGRAMME DE RACHAT D'ACTIONS APPROUVÉ PAR L'ASSEMBLÉE GÉNÉRALE DU 4 JUIN 2026",
-        "FORVIA FINALISE LA CESSION D’INTERIORS À APOLLO ET RENFORCE SON POSITIONNEMENT STRATÉGIQUE ET SA STRUCTURE FINANCIÈRE -  RÉDUCTION DE LA DETTE NETTE DE 1,1 MILLIARD D’EUROS",
-        "VENTES GLOBALEMENT STABLES AU T3, FINALISATION DE LA CESSION D’INTERIORS AU T4, OBJECTIFS 2026 CONFIRMÉS"
+        "FORVIA AJUSTE SA PRÉVISION DE MARGE OPÉRATIONNELLE POUR 2026 AUTOUR DE 6,0 % ET CONFIRME TOUS SES AUTRES OBJECTIFS",
+        "FORVIA FINALISE LA CESSION D’INTERIORS À APOLLO ET RENFORCE SON POSITIONNEMENT STRATÉGIQUE ET SA STRUCTURE FINANCIÈRE -  RÉDUCTION DE LA DETTE NETTE DE 1,1 MILLIARD D’EUROS"
       ]
     }
   },
