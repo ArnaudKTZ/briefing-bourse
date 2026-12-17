@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "heure": "15:37",
+  "heure": "18:19",
   "marche": {
     "sentiment_global": -0.25,
     "nb_articles": 20,
@@ -41,12 +41,12 @@
       ]
     },
     "Airbus": {
-      "sentiment": 0.33,
+      "sentiment": 0.5,
       "nb_news": 12,
       "titres_cles": [
+        "Carmila poursuit sa croissance en Espagne avec l’acquisition d’Albacenter",
         "Cerberus Capital s’accorde pour racheter l’unité spatiale d’Airbus en Floride",
-        "Airbus livre 74 appareils en octobre et vise un record de livraisons en 2026",
-        "Latecoere : Point de Marché : Impact de l'inflation et hausse des coûts"
+        "Airbus livre 74 appareils en octobre et vise un record de livraisons en 2026"
       ]
     },
     "Schneider Electric": {
@@ -68,12 +68,12 @@
       ]
     },
     "Sanofi": {
-      "sentiment": 0.36,
+      "sentiment": 0.57,
       "nb_news": 14,
       "titres_cles": [
+        "Communiqué de presse : Sanofi et Cheplapharm annoncent la signature de leur accord de partenariat stratégique autour des médicaments matures",
         "Les actions d’Insmed bondissent de plus de 18% sur des rumeurs de rachat par Sanofi",
-        "Biocytogen conclut avec Sanofi un accord de licence portant sur plusieurs anticorps de liaison",
-        "Communiqué de presse : Sanofi annonce une stratégie ciblée pour une croissance rentable, à long terme"
+        "EUROAPI signe un accord de six ans avec Sanofi portant sur la fourniture de principes actifs pharmaceutiques - Sanofi et EPIC Bpifrance prolongent leurs engagements de conservation de leurs actions"
       ]
     },
     "BNP Paribas": {
@@ -175,8 +175,8 @@
       ]
     },
     "Michelin": {
-      "sentiment": 0.2,
-      "nb_news": 15,
+      "sentiment": 0.21,
+      "nb_news": 14,
       "titres_cles": [
         "Sodexo crée un Conseil d’Innovation Culinaire afin de mobiliser l’expertise et la créativité de chefs renommés au bénéfice de ses clients et consommateurs",
         "Michelin : Le chiffre d'affaires du Groupe progresse de 1,0 % hors effet de change et 0,1 % à iso-périmètre et change, tiré par la marque MICHELIN, un mix favorable et des acquisitions ciblées en PCS. Guidance annuelle confirmée.",
@@ -184,12 +184,12 @@
       ]
     },
     "Capgemini": {
-      "sentiment": 0.13,
-      "nb_news": 15,
+      "sentiment": 0.12,
+      "nb_news": 16,
       "titres_cles": [
         "Succès du treizième plan d’actionnariat salarié de Capgemini",
         "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc",
-        "Cybervulnérabilités : près de trois organisations sur quatre craignent de ne pas pouvoir suivre le rythme de l’IA"
+        "Capgemini SE : Déclaration du nombre d'actions et de droits de vote"
       ]
     },
     "Renault": {
