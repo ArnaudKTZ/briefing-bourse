@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
-  "heure": "06:45",
+  "heure": "12:16",
   "marche": {
-    "sentiment_global": -0.3,
+    "sentiment_global": -0.25,
     "nb_articles": 20,
     "titres_cles": [
       "La Bourse de Paris en baisse avant la BCE",
@@ -28,7 +28,7 @@
       "titres_cles": [
         "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc",
         "États-Unis : TotalEnergies renforce son partenariat avec Continental Resources pour développer sa production de gaz",
-        "TotalEnergies et Sembcorp s’associent pour développer le soutage de GNL à Singapour"
+        "Papouasie-Nouvelle-Guinée : TotalEnergies approuve la décision finale d’investissement de Papua LNG"
       ]
     },
     "Hermès": {
@@ -261,7 +261,7 @@
       "titres_cles": []
     },
     "Teleperformance": {
-      "sentiment": 0.53,
+      "sentiment": 0.58,
       "nb_news": 19,
       "titres_cles": [
         "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 07 au 11 décembre 2026",
