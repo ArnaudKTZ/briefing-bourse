@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "heure": "21:24",
+  "date": "2026-12-17",
+  "heure": "06:45",
   "marche": {
     "sentiment_global": -0.3,
     "nb_articles": 20,
@@ -323,8 +323,8 @@
       ]
     },
     "Accor": {
-      "sentiment": 0.5,
-      "nb_news": 12,
+      "sentiment": 0.46,
+      "nb_news": 13,
       "titres_cles": [
         "Lancement d'une tranche de 250 millions d'euros du programme de rachat d'actions",
         "Eleven signe un accord quinquennal en tant que partenaire mondial d'Accor pour le produit de portail Wi-Fi « Wi-Fi for ALL »",
