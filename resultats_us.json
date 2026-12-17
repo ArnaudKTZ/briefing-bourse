@@ -88,26 +88,7 @@
       "detecte": "2026-12-10"
     }
   ],
-  "nouveaux": [
-    {
-      "ticker": "AVGO",
-      "nom": "Broadcom",
-      "type": "chiffres",
-      "forme": "10-K",
-      "depose": "2026-12-16",
-      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-      "trimestre": "Q4 2026",
-      "fin_periode": "2026-11-01",
-      "q4_deduit": true,
-      "ca_mds": 35.44,
-      "ca_yoy": 96.7,
-      "marge_nette": 44.4,
-      "benef_net_mds": 15.72,
-      "bpa": 3.22,
-      "bpa_yoy": 84.0,
-      "detecte": "2026-12-17"
-    }
-  ],
+  "nouveaux": [],
   "maj": "2026-12-17",
   "entreprises": {
     "NVDA": "Nvidia",
