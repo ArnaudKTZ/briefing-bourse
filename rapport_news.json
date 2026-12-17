@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "heure": "12:16",
+  "heure": "15:37",
   "marche": {
     "sentiment_global": -0.25,
     "nb_articles": 20,
@@ -28,7 +28,7 @@
       "titres_cles": [
         "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc",
         "États-Unis : TotalEnergies renforce son partenariat avec Continental Resources pour développer sa production de gaz",
-        "Papouasie-Nouvelle-Guinée : TotalEnergies approuve la décision finale d’investissement de Papua LNG"
+        "TotalEnergies : la plainte de quatre associations pour \"climaticide\" jugée irrecevable"
       ]
     },
     "Hermès": {
@@ -184,12 +184,12 @@
       ]
     },
     "Capgemini": {
-      "sentiment": 0.2,
+      "sentiment": 0.13,
       "nb_news": 15,
       "titres_cles": [
         "Succès du treizième plan d’actionnariat salarié de Capgemini",
         "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc",
-        "États-Unis : TotalEnergies renforce son partenariat avec Continental Resources pour développer sa production de gaz"
+        "Cybervulnérabilités : près de trois organisations sur quatre craignent de ne pas pouvoir suivre le rythme de l’IA"
       ]
     },
     "Renault": {
