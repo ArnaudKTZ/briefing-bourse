@@ -7058,5 +7058,25 @@
     "signal": "ACHETER",
     "raison": "Momentum intraday fort +2.01%",
     "envoyee": false
+  },
+  {
+    "date": "2026-12-18",
+    "heure": "18:19",
+    "nom": "Airbus",
+    "cours": 199.48,
+    "score": 85,
+    "signal": "ACHETER",
+    "raison": "Score exceptionnel 85/100",
+    "envoyee": false
+  },
+  {
+    "date": "2026-12-18",
+    "heure": "18:19",
+    "nom": "STMicroelectronics",
+    "cours": 46.83,
+    "score": 71,
+    "signal": "ACHETER",
+    "raison": "Momentum intraday fort +2.03%",
+    "envoyee": false
   }
 ]
