@@ -7018,5 +7018,25 @@
     "signal": "ACHETER",
     "raison": "Momentum intraday fort +2.2%",
     "envoyee": false
+  },
+  {
+    "date": "2026-12-18",
+    "heure": "14:01",
+    "nom": "Société Générale",
+    "cours": 67.21,
+    "score": 80,
+    "signal": "ACHETER",
+    "raison": "Momentum intraday fort +2.1%",
+    "envoyee": false
+  },
+  {
+    "date": "2026-12-18",
+    "heure": "14:01",
+    "nom": "Legrand",
+    "cours": 136.35,
+    "score": 72,
+    "signal": "ACHETER",
+    "raison": "Momentum intraday fort +2.06%",
+    "envoyee": false
   }
 ]
