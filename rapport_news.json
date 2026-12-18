@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-17",
-  "heure": "18:19",
+  "date": "2026-12-18",
+  "heure": "06:45",
   "marche": {
-    "sentiment_global": -0.25,
+    "sentiment_global": -0.2,
     "nb_articles": 20,
     "titres_cles": [
+      "La Bourse de Paris finit en hausse, entre IA et BCE",
       "La Bourse de Paris en baisse avant la BCE",
       "La Bourse de Paris termine en légère baisse, dans une séance sans relief",
       "La Bourse de Paris emportée par l'aversion pour le risque",
-      "La Bourse de Paris en baisse avant l'inflation américaine",
-      "La Bourse de Paris termine en hausse avant la Fed"
+      "La Bourse de Paris en baisse avant l'inflation américaine"
     ]
   },
   "valeurs": {
@@ -23,12 +23,12 @@
       ]
     },
     "TotalEnergies": {
-      "sentiment": 0.13,
+      "sentiment": 0.2,
       "nb_news": 15,
       "titres_cles": [
+        "Accord de l'ensemble des syndicats sur les salaires, chez TotalEnergies",
         "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc",
-        "États-Unis : TotalEnergies renforce son partenariat avec Continental Resources pour développer sa production de gaz",
-        "TotalEnergies : la plainte de quatre associations pour \"climaticide\" jugée irrecevable"
+        "États-Unis : TotalEnergies renforce son partenariat avec Continental Resources pour développer sa production de gaz"
       ]
     },
     "Hermès": {
@@ -130,8 +130,8 @@
       ]
     },
     "Société Générale": {
-      "sentiment": 0.3,
-      "nb_news": 10,
+      "sentiment": 0.27,
+      "nb_news": 11,
       "titres_cles": [
         "Société Générale : Information sur les opérations effectuées dans le cadre d’un programme de rachat d’actions",
         "Société Générale : Achèvement du programme de rachat d’actions exceptionnel à des fins d’annulation pour un montant total de 1,5 milliard d’euros",
@@ -139,12 +139,12 @@
       ]
     },
     "Stellantis": {
-      "sentiment": 0.54,
+      "sentiment": 0.23,
       "nb_news": 13,
       "titres_cles": [
         "CREDIT AGRICOLE SA : Dépréciation de la totalité de l’écart d’acquisition sur Leasys  d’un montant de 372 millions d’euros, sans impact sur la solvabilité ni le dividende",
         "La Bourse de Paris en forte hausse jeudi",
-        "Stellantis et Renault en hausse après l’accord UE-Chine sur les hybrides"
+        "Face à la crise, Stellantis réduit ses capacités de production"
       ]
     },
     "Saint-Gobain": {
@@ -187,7 +187,7 @@
       "sentiment": 0.12,
       "nb_news": 16,
       "titres_cles": [
-        "Succès du treizième plan d’actionnariat salarié de Capgemini",
+        "Accord de l'ensemble des syndicats sur les salaires, chez TotalEnergies",
         "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc",
         "Capgemini SE : Déclaration du nombre d'actions et de droits de vote"
       ]
@@ -270,8 +270,8 @@
       ]
     },
     "Alstom": {
-      "sentiment": -0.3,
-      "nb_news": 10,
+      "sentiment": -0.22,
+      "nb_news": 9,
       "titres_cles": [
         "Les actions Alstom chutent de 6% après des avertissements de J.P. Morgan et Citi",
         "ALSTOM S.A : Alstom remporte des contrats d’une valeur de 1,7 milliard de livres sterling (1,9 milliard d’euros) pour la modernisation du parc de métros de Southeastern au Royaume-Uni",
@@ -318,8 +318,8 @@
       "sentiment": 0.0,
       "nb_news": 2,
       "titres_cles": [
-        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire",
-        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique"
+        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique",
+        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire"
       ]
     },
     "Accor": {
