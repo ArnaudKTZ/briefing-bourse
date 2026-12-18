@@ -1,15 +1,15 @@
 {
   "date": "2026-12-18",
-  "heure": "11:48",
+  "heure": "15:24",
   "marche": {
-    "sentiment_global": -0.15,
+    "sentiment_global": -0.2,
     "nb_articles": 20,
     "titres_cles": [
+      "Les actions Vinci progressent malgré un recul de 6,2% du trafic autoroutier en novembre",
       "La Bourse de Paris finit en hausse, entre IA et BCE",
       "La Bourse de Paris en baisse avant la BCE",
       "La Bourse de Paris termine en légère baisse, dans une séance sans relief",
-      "La Bourse de Paris emportée par l'aversion pour le risque",
-      "La Bourse de Paris en baisse avant l'inflation américaine"
+      "La Bourse de Paris emportée par l'aversion pour le risque"
     ]
   },
   "valeurs": {
@@ -112,8 +112,8 @@
       ]
     },
     "Vinci": {
-      "sentiment": 0.15,
-      "nb_news": 20,
+      "sentiment": 0.1,
+      "nb_news": 21,
       "titres_cles": [
         "VINCI renforce sa position de leader des infrastructures en République tchèque avec l’acquisition d’OHLA ŽS",
         "VINCI signe avec l'État le contrat de concession de la future liaison autoroutière A154 - A120",
