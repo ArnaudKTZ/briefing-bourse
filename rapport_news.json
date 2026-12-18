@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "heure": "15:24",
+  "heure": "17:54",
   "marche": {
     "sentiment_global": -0.2,
     "nb_articles": 20,
@@ -121,12 +121,12 @@
       ]
     },
     "Kering": {
-      "sentiment": -0.09,
+      "sentiment": 0.0,
       "nb_news": 11,
       "titres_cles": [
+        "Kering : Acompte sur dividende au titre de l'exercice 2026",
         "Coty dégradé à Vendre par Goldman Sachs, le ratio risque/rendement devient négatif",
-        "Kering : Virginia Burlina nommée Directrice de la Création d'Alexander McQueen",
-        "Kering : Publication mensuelle du nombre d’actions composant le capital et du nombre total de droits de vote (Novembre 2026)"
+        "Kering : Virginia Burlina nommée Directrice de la Création d'Alexander McQueen"
       ]
     },
     "Société Générale": {
@@ -318,8 +318,8 @@
       "sentiment": 0.0,
       "nb_news": 2,
       "titres_cles": [
-        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique",
-        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire"
+        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire",
+        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique"
       ]
     },
     "Accor": {
