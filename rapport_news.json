@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
-  "heure": "06:45",
+  "heure": "11:48",
   "marche": {
-    "sentiment_global": -0.2,
+    "sentiment_global": -0.15,
     "nb_articles": 20,
     "titres_cles": [
       "La Bourse de Paris finit en hausse, entre IA et BCE",
@@ -68,12 +68,12 @@
       ]
     },
     "Sanofi": {
-      "sentiment": 0.57,
+      "sentiment": 0.43,
       "nb_news": 14,
       "titres_cles": [
         "Communiqué de presse : Sanofi et Cheplapharm annoncent la signature de leur accord de partenariat stratégique autour des médicaments matures",
-        "Les actions d’Insmed bondissent de plus de 18% sur des rumeurs de rachat par Sanofi",
-        "EUROAPI signe un accord de six ans avec Sanofi portant sur la fourniture de principes actifs pharmaceutiques - Sanofi et EPIC Bpifrance prolongent leurs engagements de conservation de leurs actions"
+        "EUROAPI signe un accord de six ans avec Sanofi portant sur la fourniture de principes actifs pharmaceutiques - Sanofi et EPIC Bpifrance prolongent leurs engagements de conservation de leurs actions",
+        "Biocytogen conclut avec Sanofi un accord de licence portant sur plusieurs anticorps de liaison"
       ]
     },
     "BNP Paribas": {
@@ -261,7 +261,7 @@
       "titres_cles": []
     },
     "Teleperformance": {
-      "sentiment": 0.58,
+      "sentiment": 0.47,
       "nb_news": 19,
       "titres_cles": [
         "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 07 au 11 décembre 2026",
