@@ -1,14 +1,30 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-19",
   "nb_articles": 40,
-  "top": [],
+  "top": [
+    {
+      "titre": "What Can Machine Learning Learn About Bitcoin's Next-Day Direction?",
+      "lien": "https://arxiv.org/abs/2612.18797v1",
+      "date": "2026-12-11",
+      "score": 13,
+      "hits": [
+        "momentum",
+        "walk-forward",
+        "out-of-sample",
+        "machine learning"
+      ],
+      "deja_tranche": [],
+      "extrait": "We forecast the sign of Bitcoin's next-24-hour return every hour, using 25 causal price, volatility and order-flow features from Binance spot data. We compare 20 supervised learners from eight families: penalised logistic regression, discriminant analysis, nearest neighbours, linear and kernel SVMs, a single tree, bagged and boosted trees, multilayer perceptrons and a GRU."
+    }
+  ],
   "ecartes_hors_portee": {
-    "contrats à terme": 2,
+    "options": 4,
+    "tenue de marché": 3,
+    "carnet d'ordres": 2,
+    "couverture par dérivés": 1,
     "réseaux de neurones": 2,
-    "options": 2,
-    "couverture par dérivés": 2,
     "informatique quantique": 1,
-    "déjà montré": 1
+    "contrats à terme": 1
   },
   "depots_13f": []
 }
