@@ -4,100 +4,100 @@
   "n_obs": 3510,
   "horizons": {
     "J+1": {
-      "univers_moy": -0.32,
+      "univers_moy": -0.3,
       "acheter": {
-        "n": 1228,
+        "n": 1231,
         "moy": -0.38,
         "edge": -0.07,
         "edge_net": -1.07
       },
       "eviter": {
-        "n": 613,
-        "moy": -0.36,
+        "n": 628,
+        "moy": -0.31,
         "edge": -0.02
       }
     },
     "J+3": {
-      "univers_moy": -0.45,
+      "univers_moy": -0.46,
       "acheter": {
-        "n": 1224,
-        "moy": -0.47,
-        "edge": -0.07,
-        "edge_net": -1.07
-      },
-      "eviter": {
-        "n": 584,
-        "moy": -0.69,
-        "edge": 0.05
-      }
-    },
-    "J+5": {
-      "univers_moy": -0.56,
-      "acheter": {
-        "n": 1214,
-        "moy": -0.59,
-        "edge": 0.01,
-        "edge_net": -0.99
-      },
-      "eviter": {
-        "n": 562,
-        "moy": -0.94,
-        "edge": 0.2
-      }
-    },
-    "J+10": {
-      "univers_moy": -0.81,
-      "acheter": {
-        "n": 1153,
-        "moy": -0.85,
+        "n": 1226,
+        "moy": -0.46,
         "edge": -0.06,
         "edge_net": -1.06
       },
       "eviter": {
-        "n": 538,
-        "moy": -1.3,
-        "edge": 0.07
+        "n": 596,
+        "moy": -0.72,
+        "edge": 0.04
+      }
+    },
+    "J+5": {
+      "univers_moy": -0.57,
+      "acheter": {
+        "n": 1221,
+        "moy": -0.6,
+        "edge": 0.0,
+        "edge_net": -1.0
+      },
+      "eviter": {
+        "n": 568,
+        "moy": -0.96,
+        "edge": 0.2
+      }
+    },
+    "J+10": {
+      "univers_moy": -0.82,
+      "acheter": {
+        "n": 1170,
+        "moy": -0.85,
+        "edge": -0.04,
+        "edge_net": -1.04
+      },
+      "eviter": {
+        "n": 540,
+        "moy": -1.33,
+        "edge": 0.09
       }
     }
   },
   "buckets_j5": {
     "85+": {
-      "n": 423,
-      "moy": -0.77
+      "n": 424,
+      "moy": -0.76
     },
     "75-84": {
-      "n": 350,
-      "moy": -0.18
+      "n": 353,
+      "moy": -0.19
     },
     "65-74": {
-      "n": 441,
-      "moy": -0.74
+      "n": 444,
+      "moy": -0.77
     }
   },
   "ic_j5": {
-    "ic_moyen": -0.0046,
-    "n_jours": 84,
-    "pct_positifs": 50
+    "ic_moyen": -0.0039,
+    "n_jours": 85,
+    "pct_positifs": 51
   },
   "regimes": {
     "haussier": {
       "n_obs": 1404,
       "stats": {
-        "univers_moy": -1.92,
+        "univers_moy": -1.9,
         "acheter": {
-          "n": 463,
+          "n": 470,
           "moy": -1.83,
-          "edge": 0.14,
-          "edge_net": -0.86
+          "edge": 0.13,
+          "edge_net": -0.87
         },
         "eviter": {
-          "n": 240,
-          "moy": -2.23,
+          "n": 246,
+          "moy": -2.24,
           "edge": 0.41
         }
       },
       "ic_moyen": 0.0486,
-      "n_jours_ic": 33
+      "n_jours_ic": 34
     },
     "baissier": {
       "n_obs": 2106,
@@ -129,53 +129,53 @@
     "calme": {
       "n_obs": 3510,
       "stats": {
-        "univers_moy": -0.56,
+        "univers_moy": -0.57,
         "acheter": {
-          "n": 1214,
-          "moy": -0.59,
-          "edge": 0.01,
-          "edge_net": -0.99
+          "n": 1221,
+          "moy": -0.6,
+          "edge": 0.0,
+          "edge_net": -1.0
         },
         "eviter": {
-          "n": 562,
-          "moy": -0.94,
+          "n": 568,
+          "moy": -0.96,
           "edge": 0.2
         }
       },
-      "ic_moyen": -0.0046,
-      "n_jours_ic": 84
+      "ic_moyen": -0.0039,
+      "n_jours_ic": 85
     }
   },
-  "verdict": "Sur 1214 ACHETER : les ACHETER ne se distinguent pas de l'univers (+0.01 pts bruts à J+5), soit -0.99 pts NETS de frais : perdant en réel ; les ÉVITER sont neutres ; le score ne discrimine PAS (85+ ne bat pas 65-74) ; IC de Spearman -0.005 : le score n'a aucun pouvoir de classement.",
+  "verdict": "Sur 1221 ACHETER : les ACHETER ne se distinguent pas de l'univers (+0.00 pts bruts à J+5), soit -1.00 pts NETS de frais : perdant en réel ; les ÉVITER sont neutres ; le score ne discrimine PAS (85+ ne bat pas 65-74) ; IC de Spearman -0.004 : le score n'a aucun pouvoir de classement.",
   "fenetre_propre": {
     "depuis": "2026-07-02",
     "n_obs": 3510,
     "n_jours": 90,
     "j5": {
-      "univers_moy": -0.56,
+      "univers_moy": -0.57,
       "acheter": {
-        "n": 1214,
-        "moy": -0.59,
-        "edge": 0.01,
-        "edge_net": -0.99
+        "n": 1221,
+        "moy": -0.6,
+        "edge": 0.0,
+        "edge_net": -1.0
       },
       "eviter": {
-        "n": 562,
-        "moy": -0.94,
+        "n": 568,
+        "moy": -0.96,
         "edge": 0.2
       }
     },
     "ic_j5": {
-      "ic_moyen": -0.0046,
-      "n_jours": 84,
-      "pct_positifs": 50
+      "ic_moyen": -0.0039,
+      "n_jours": 85,
+      "pct_positifs": 51
     },
-    "edge_net_j5": -0.99,
+    "edge_net_j5": -1.0,
     "cas_grille": 1,
     "verdict": "CAS 1 de la grille figée (IC <= 0 OU edge net <= 0) : satellite maintenu 100% virtuel, aucun passage en réel, effort sur la Phase 1 V5."
   },
   "contribution_par_indicateur_j5": {
-    "univers_moy": -0.56,
+    "univers_moy": -0.57,
     "rsi": {
       "survente (<30)": {
         "n": 174,
@@ -183,53 +183,53 @@
         "edge": 0.75
       },
       "bas (30-45)": {
-        "n": 1182,
-        "moy": -0.7,
-        "edge": -0.17
-      },
-      "neutre (45-55)": {
-        "n": 958,
-        "moy": -0.68,
+        "n": 1193,
+        "moy": -0.71,
         "edge": -0.18
       },
+      "neutre (45-55)": {
+        "n": 969,
+        "moy": -0.68,
+        "edge": -0.17
+      },
       "haut (55-70)": {
-        "n": 806,
-        "moy": -0.58,
+        "n": 820,
+        "moy": -0.59,
         "edge": 0.16
       },
       "surachat (>=70)": {
-        "n": 158,
-        "moy": -0.03,
-        "edge": 0.74
+        "n": 159,
+        "moy": -0.04,
+        "edge": 0.73
       }
     },
     "macd": {
       "haussier": {
-        "n": 1604,
+        "n": 1626,
         "moy": -0.81,
-        "edge": -0.16
+        "edge": -0.15
       },
       "baissier": {
-        "n": 1674,
-        "moy": -0.33,
-        "edge": 0.16
+        "n": 1689,
+        "moy": -0.34,
+        "edge": 0.15
       }
     },
     "bollinger": {
       "sous bande basse (survendu)": {
-        "n": 161,
-        "moy": 0.26,
+        "n": 163,
+        "moy": 0.25,
         "edge": 0.5
       },
       "dans les bandes": {
-        "n": 2970,
-        "moy": -0.67,
+        "n": 3003,
+        "moy": -0.68,
         "edge": -0.07
       },
       "au-dessus bande haute (suracheté)": {
-        "n": 147,
-        "moy": 0.72,
-        "edge": 0.89
+        "n": 149,
+        "moy": 0.73,
+        "edge": 0.91
       }
     },
     "cross": {
@@ -245,5 +245,5 @@
       }
     }
   },
-  "verdict_par_indicateur": "Indicateurs avec edge mesurable pris seuls : rsi=survente (<30) : edge positif +0.75 pts (n=174) ; rsi=surachat (>=70) : edge positif +0.74 pts (n=158) ; bollinger=sous bande basse (survendu) : edge positif +0.50 pts (n=161) ; bollinger=au-dessus bande haute (suracheté) : edge positif +0.89 pts (n=147) ; cross=death cross actif : edge positif +0.47 pts (n=35). Sans edge mesurable : rsi=bas (30-45) (n=1182), rsi=neutre (45-55) (n=958), rsi=haut (55-70) (n=806), macd=haussier (n=1604), macd=baissier (n=1674), bollinger=dans les bandes (n=2970)."
+  "verdict_par_indicateur": "Indicateurs avec edge mesurable pris seuls : rsi=survente (<30) : edge positif +0.75 pts (n=174) ; rsi=surachat (>=70) : edge positif +0.73 pts (n=159) ; bollinger=sous bande basse (survendu) : edge positif +0.50 pts (n=163) ; bollinger=au-dessus bande haute (suracheté) : edge positif +0.91 pts (n=149) ; cross=death cross actif : edge positif +0.47 pts (n=35). Sans edge mesurable : rsi=bas (30-45) (n=1193), rsi=neutre (45-55) (n=969), rsi=haut (55-70) (n=820), macd=haussier (n=1626), macd=baissier (n=1689), bollinger=dans les bandes (n=3003)."
 }
