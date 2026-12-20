@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-20",
   "evaluations": [
     {
       "agent": "Dual Momentum (cœur)",
@@ -18,11 +18,11 @@
     },
     {
       "agent": "Briefing V4 (signaux)",
-      "metrique": "44.1% précision (5191 signaux)",
+      "metrique": "44.0% précision (5344 signaux)",
       "note": "E",
       "confiance": "forte",
-      "verdict": "Précision 44.1% : sous le hasard. À cantonner en poche satellite.",
-      "valeur_suivie": 44.1,
+      "verdict": "Précision 44.0% : sous le hasard. À cantonner en poche satellite.",
+      "valeur_suivie": 44.0,
       "meta_borne": true
     },
     {
@@ -30,12 +30,12 @@
       "metrique": "-22.1% (93 trades)",
       "note": "E",
       "confiance": "forte",
-      "verdict": "PF -22.1% sous le CAC (-2.3%) : ne crée pas de valeur.",
+      "verdict": "PF -22.1% sous le CAC (-3.2%) : ne crée pas de valeur.",
       "valeur_suivie": -22.1
     },
     {
       "agent": "Agent News",
-      "metrique": "actif (rapport du 2026-12-14)",
+      "metrique": "actif (rapport du 2026-12-18)",
       "note": "C",
       "confiance": "faible",
       "verdict": "Collecte le sentiment presse. Impact réel sur la précision pas encore mesuré (à connecter au harnais)."
@@ -43,50 +43,15 @@
   ],
   "evolution": {
     "Crypto DM (BTC/ETH)": 0.0,
-    "Briefing V4 (signaux)": 0.2,
+    "Briefing V4 (signaux)": -0.1,
     "Portefeuille virtuel V4": 0.0
   },
   "doutes_meta": [],
   "stagnations": [
-    "Portefeuille virtuel V4 : noté D ou E lors des 4 dernières évaluations sans amélioration (depuis le 2026-11-22). Aucune évolution testée sur cette période à ma connaissance — mérite une décision explicite (couper, retester, ou accepter tel quel).",
-    "Briefing V4 (signaux) : noté D ou E lors des 4 dernières évaluations sans amélioration (depuis le 2026-11-22). Aucune évolution testée sur cette période à ma connaissance — mérite une décision explicite (couper, retester, ou accepter tel quel)."
+    "Briefing V4 (signaux) : noté D ou E lors des 4 dernières évaluations sans amélioration (depuis le 2026-11-29). Aucune évolution testée sur cette période à ma connaissance — mérite une décision explicite (couper, retester, ou accepter tel quel).",
+    "Portefeuille virtuel V4 : noté D ou E lors des 4 dernières évaluations sans amélioration (depuis le 2026-11-29). Aucune évolution testée sur cette période à ma connaissance — mérite une décision explicite (couper, retester, ou accepter tel quel)."
   ],
   "historique": [
-    {
-      "date": "2026-09-27",
-      "evals": [
-        {
-          "agent": "Dual Momentum (cœur)",
-          "note": "B",
-          "valeur": null,
-          "meta_borne": false
-        },
-        {
-          "agent": "Crypto DM (BTC/ETH)",
-          "note": "D",
-          "valeur": -22.6,
-          "meta_borne": false
-        },
-        {
-          "agent": "Briefing V4 (signaux)",
-          "note": "E",
-          "valeur": 43.0,
-          "meta_borne": true
-        },
-        {
-          "agent": "Portefeuille virtuel V4",
-          "note": "E",
-          "valeur": -17.5,
-          "meta_borne": false
-        },
-        {
-          "agent": "Agent News",
-          "note": "C",
-          "valeur": null,
-          "meta_borne": false
-        }
-      ]
-    },
     {
       "date": "2026-10-04",
       "evals": [
@@ -456,6 +421,41 @@
           "agent": "Briefing V4 (signaux)",
           "note": "E",
           "valeur": 44.1,
+          "meta_borne": true
+        },
+        {
+          "agent": "Portefeuille virtuel V4",
+          "note": "E",
+          "valeur": -22.1,
+          "meta_borne": false
+        },
+        {
+          "agent": "Agent News",
+          "note": "C",
+          "valeur": null,
+          "meta_borne": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "evals": [
+        {
+          "agent": "Dual Momentum (cœur)",
+          "note": "B",
+          "valeur": null,
+          "meta_borne": false
+        },
+        {
+          "agent": "Crypto DM (BTC/ETH)",
+          "note": "B",
+          "valeur": 5.8,
+          "meta_borne": false
+        },
+        {
+          "agent": "Briefing V4 (signaux)",
+          "note": "E",
+          "valeur": 44.0,
           "meta_borne": true
         },
         {
