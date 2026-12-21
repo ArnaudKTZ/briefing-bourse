@@ -1,5 +1,5 @@
 {
-  "capital": 6958.43,
+  "capital": 4296.46,
   "positions": {
     "L'Oréal": {
       "nb_actions": 3,
@@ -24,6 +24,42 @@
       "stop_pct": 0.054,
       "tp_pct": 0.108,
       "score_entree": 84
+    },
+    "BNP Paribas": {
+      "nb_actions": 11,
+      "prix_entree": 93.15,
+      "date_entree": "2026-12-21",
+      "heure_entree": "11:31",
+      "secteur": "Banques/Finance",
+      "cout_total": 1024.65,
+      "frais_achat": 5.12,
+      "stop_pct": 0.0408,
+      "tp_pct": 0.0816,
+      "score_entree": 86
+    },
+    "Renault": {
+      "nb_actions": 29,
+      "prix_entree": 27.72,
+      "date_entree": "2026-12-21",
+      "heure_entree": "11:31",
+      "secteur": "Conso/Autre",
+      "cout_total": 803.88,
+      "frais_achat": 4.02,
+      "stop_pct": 0.0548,
+      "tp_pct": 0.1096,
+      "score_entree": 85
+    },
+    "Airbus": {
+      "nb_actions": 4,
+      "prix_entree": 205.05,
+      "date_entree": "2026-12-21",
+      "heure_entree": "11:31",
+      "secteur": "Industrie/Défense",
+      "cout_total": 820.2,
+      "frais_achat": 4.1,
+      "stop_pct": 0.0508,
+      "tp_pct": 0.1016,
+      "score_entree": 81
     }
   },
   "historique_valeur": {
@@ -137,7 +173,7 @@
     "2026-12-16": 9011.35,
     "2026-12-17": 9028.45,
     "2026-12-18": 9080.78,
-    "2026-12-21": 9080.78
+    "2026-12-21": 9064.09
   },
   "trades": [
     {
@@ -427,5 +463,5 @@
       "raison_sortie": "Take-profit 6.3% (ATR)"
     }
   ],
-  "regime_dernier": "baissier"
+  "regime_dernier": "haussier"
 }
