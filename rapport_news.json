@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "heure": "13:21",
+  "heure": "18:13",
   "marche": {
     "sentiment_global": -0.05,
     "nb_articles": 20,
@@ -23,8 +23,8 @@
       ]
     },
     "TotalEnergies": {
-      "sentiment": 0.19,
-      "nb_news": 16,
+      "sentiment": 0.18,
+      "nb_news": 17,
       "titres_cles": [
         "Etats-Unis : TotalEnergies et NextDecade signent un accord stratégique pour développer conjointement 3 nouveaux trains de GNL sur le site de Rio Grande LNG",
         "Accord de l'ensemble des syndicats sur les salaires, chez TotalEnergies",
@@ -77,7 +77,7 @@
       ]
     },
     "BNP Paribas": {
-      "sentiment": 0.53,
+      "sentiment": 0.58,
       "nb_news": 19,
       "titres_cles": [
         "BNP Paribas abaisse sa note sur Micron en raison des risques sur les plans de capacité des hyperscalers",
@@ -122,11 +122,11 @@
     },
     "Kering": {
       "sentiment": 0.0,
-      "nb_news": 12,
+      "nb_news": 13,
       "titres_cles": [
         "Kering : Acompte sur dividende au titre de l'exercice 2026",
         "Coty dégradé à Vendre par Goldman Sachs, le ratio risque/rendement devient négatif",
-        "Kering enregistre une dépréciation de 1,2 milliard € sur sa participation dans Valentino"
+        "Kering : Publication mensuelle du nombre d’actions composant le capital et du nombre total de droits de vote (Décembre 2026)"
       ]
     },
     "Société Générale": {
@@ -166,8 +166,8 @@
       ]
     },
     "Pernod Ricard": {
-      "sentiment": 0.29,
-      "nb_news": 14,
+      "sentiment": 0.27,
+      "nb_news": 15,
       "titres_cles": [
         "SUCCES DE L'OFFRE DE RACHAT SUR LES OBLIGATIONS DE PERNOD RICARD",
         "PERNOD RICARD ANNONCE LE LANCEMENT D'UNE OFFRE DE RACHAT SUR SEPT SOUCHES D'OBLIGATIONS EXISTANTES VENANT A ECHEANCE EN SEPTEMBRE 2027, OCTOBRE 2027, NOVEMBRE 2028, AVRIL 2030, NOVEMBRE 2030, MARS 2032 ET NOVEMBRE 2032, ET ANNONCE SON INTENTION ...",
@@ -184,8 +184,8 @@
       ]
     },
     "Capgemini": {
-      "sentiment": 0.18,
-      "nb_news": 17,
+      "sentiment": 0.17,
+      "nb_news": 18,
       "titres_cles": [
         "Etats-Unis : TotalEnergies et NextDecade signent un accord stratégique pour développer conjointement 3 nouveaux trains de GNL sur le site de Rio Grande LNG",
         "Accord de l'ensemble des syndicats sur les salaires, chez TotalEnergies",
@@ -197,13 +197,13 @@
       "nb_news": 7,
       "titres_cles": [
         "Renault Group émet avec succès des obligations pour 750 millions d'euros",
-        "Information relative au nombre total de droits de vote et de capital - 30 novembre 2026",
-        "Information sur la date de la prochaine  Assemblée générale des actionnaires de Renault S.A."
+        "La Turquie bataille pour son inclusion dans le \"Made in Europe\"",
+        "Information relative au nombre total de droits de vote et de capital - 30 novembre 2026"
       ]
     },
     "Legrand": {
-      "sentiment": 0.54,
-      "nb_news": 13,
+      "sentiment": 0.5,
+      "nb_news": 14,
       "titres_cles": [
         "Legrand annonce la signature d’un contrat de rachat d’actions",
         "RBC relève Legrand à « surperformance » grâce à la demande des datacentres",
@@ -260,7 +260,7 @@
       "titres_cles": []
     },
     "Teleperformance": {
-      "sentiment": 0.63,
+      "sentiment": 0.58,
       "nb_news": 19,
       "titres_cles": [
         "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 14 au 18 décembre 2026",
