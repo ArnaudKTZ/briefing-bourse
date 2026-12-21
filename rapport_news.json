@@ -1,15 +1,15 @@
 {
   "date": "2026-12-21",
-  "heure": "06:45",
+  "heure": "13:21",
   "marche": {
-    "sentiment_global": -0.15,
+    "sentiment_global": -0.05,
     "nb_articles": 20,
     "titres_cles": [
+      "La Bourse de Paris en petite hausse à l'approche des fêtes",
       "La Bourse de Paris termine en petite hausse",
       "Les actions Vinci progressent malgré un recul de 6,2% du trafic autoroutier en novembre",
       "La Bourse de Paris finit en hausse, entre IA et BCE",
-      "La Bourse de Paris en baisse avant la BCE",
-      "La Bourse de Paris termine en légère baisse, dans une séance sans relief"
+      "La Bourse de Paris en baisse avant la BCE"
     ]
   },
   "valeurs": {
@@ -23,7 +23,7 @@
       ]
     },
     "TotalEnergies": {
-      "sentiment": 0.25,
+      "sentiment": 0.19,
       "nb_news": 16,
       "titres_cles": [
         "Etats-Unis : TotalEnergies et NextDecade signent un accord stratégique pour développer conjointement 3 nouveaux trains de GNL sur le site de Rio Grande LNG",
@@ -77,8 +77,8 @@
       ]
     },
     "BNP Paribas": {
-      "sentiment": 0.56,
-      "nb_news": 18,
+      "sentiment": 0.53,
+      "nb_news": 19,
       "titres_cles": [
         "BNP Paribas abaisse sa note sur Micron en raison des risques sur les plans de capacité des hyperscalers",
         "BNP Paribas SA : Rachat d'actions - déclaration des transactions sur actions propres du 7 décembre au 11 décembre 2026",
@@ -122,11 +122,11 @@
     },
     "Kering": {
       "sentiment": 0.0,
-      "nb_news": 11,
+      "nb_news": 12,
       "titres_cles": [
         "Kering : Acompte sur dividende au titre de l'exercice 2026",
         "Coty dégradé à Vendre par Goldman Sachs, le ratio risque/rendement devient négatif",
-        "Kering : Virginia Burlina nommée Directrice de la Création d'Alexander McQueen"
+        "Kering enregistre une dépréciation de 1,2 milliard € sur sa participation dans Valentino"
       ]
     },
     "Société Générale": {
@@ -148,12 +148,12 @@
       ]
     },
     "Saint-Gobain": {
-      "sentiment": 1.0,
-      "nb_news": 3,
+      "sentiment": 0.75,
+      "nb_news": 4,
       "titres_cles": [
         "RBC relève Saint-Gobain à « surperformance » grâce au pouvoir de fixation des prix et à la capacité de F&A",
         "UBS dégrade Saint-Gobain et relève Rockwool face au ralentissement du marché américain de la toiture",
-        "La 19e édition de la Europe-China Business and Technology Cooperation Fair dynamise la coopération commerciale"
+        "Saint-Gobain cède sa filiale Dahl en Finlande et dans les Baltes à Sonepar"
       ]
     },
     "ArcelorMittal": {
@@ -220,12 +220,12 @@
       ]
     },
     "Bouygues": {
-      "sentiment": 0.6,
-      "nb_news": 10,
+      "sentiment": 0.64,
+      "nb_news": 11,
       "titres_cles": [
         "Acquisition de SFR : Bouygues Telecom, Free-Groupe iliad et Orange signent un accord engageant avec Altice France et un accord social avec les organisations syndicales",
-        "Bouygues, Free et Orange signent un accord pour racheter SFR pour 20,35 milliards €",
-        "COMMUNIQUE DU GROUPE M6 A LA SUITE DE L'ANNONCE DU PROJET D'ACQUISITION PAR BOUYGUES ET TF1 DE LA PARTICIPATION DE RTL GROUP DANS M6"
+        "Bouygues, Free-Iliad et Orange signent un accord pour racheter SFR pour 20,35 milliards €",
+        "Bouygues, Free et Orange signent un accord pour racheter SFR pour 20,35 milliards €"
       ]
     },
     "Engie": {
@@ -260,12 +260,12 @@
       "titres_cles": []
     },
     "Teleperformance": {
-      "sentiment": 0.47,
+      "sentiment": 0.63,
       "nb_news": 19,
       "titres_cles": [
+        "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 14 au 18 décembre 2026",
         "JACQUET METALS SA : PROGRAMME DE RACHAT DE TITRES",
-        "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 07 au 11 décembre 2026",
-        "FLEURY MICHON : DECLARATION MENSUELLE RACHAT/VENTE ACTIONS 11 2026"
+        "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 07 au 11 décembre 2026"
       ]
     },
     "Alstom": {
@@ -370,13 +370,6 @@
       1.06,
       [
         "Orange : Orange annonce avoir procédé à l'acquisition d'actions propres dans le cadre de son programme de rachat d'actions"
-      ]
-    ],
-    [
-      "Saint-Gobain",
-      1.0,
-      [
-        "RBC relève Saint-Gobain à « surperformance » grâce au pouvoir de fixation des prix et à la capacité de F&A"
       ]
     ]
   ]
