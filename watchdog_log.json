@@ -1,14 +1,14 @@
 {
   "date": "2026-12-21",
-  "heure": "07:30",
+  "heure": "14:22",
   "statuts": {
     "Agent News": {
       "ok": true,
-      "msg": "OK — 20 articles, sentiment -0.15"
+      "msg": "OK — 20 articles, sentiment -0.05"
     },
     "Briefing 7h": {
       "ok": true,
-      "msg": "OK — briefing du jour envoyé à 07:03"
+      "msg": "OK — briefing du jour envoyé à 13:39"
     },
     "Scoring intraday": {
       "ok": null,
@@ -24,7 +24,7 @@
     },
     "Dividendes (lundi 8h05)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-12-15 (il y a 6 j)"
+      "msg": "OK — dernier rapport le 2026-12-21 (il y a 0 j)"
     },
     "Shadow (vendredi 18h35)": {
       "ok": true,
