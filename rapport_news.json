@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-18",
-  "heure": "17:54",
+  "date": "2026-12-21",
+  "heure": "06:45",
   "marche": {
-    "sentiment_global": -0.2,
+    "sentiment_global": -0.15,
     "nb_articles": 20,
     "titres_cles": [
+      "La Bourse de Paris termine en petite hausse",
       "Les actions Vinci progressent malgré un recul de 6,2% du trafic autoroutier en novembre",
       "La Bourse de Paris finit en hausse, entre IA et BCE",
       "La Bourse de Paris en baisse avant la BCE",
-      "La Bourse de Paris termine en légère baisse, dans une séance sans relief",
-      "La Bourse de Paris emportée par l'aversion pour le risque"
+      "La Bourse de Paris termine en légère baisse, dans une séance sans relief"
     ]
   },
   "valeurs": {
     "LVMH": {
       "sentiment": 0.0,
-      "nb_news": 7,
+      "nb_news": 8,
       "titres_cles": [
         "La Bourse de Paris termine en légère baisse, dans une séance sans relief",
         "LVMH Acompte sur dividende 2026",
@@ -23,12 +23,12 @@
       ]
     },
     "TotalEnergies": {
-      "sentiment": 0.2,
-      "nb_news": 15,
+      "sentiment": 0.25,
+      "nb_news": 16,
       "titres_cles": [
+        "Etats-Unis : TotalEnergies et NextDecade signent un accord stratégique pour développer conjointement 3 nouveaux trains de GNL sur le site de Rio Grande LNG",
         "Accord de l'ensemble des syndicats sur les salaires, chez TotalEnergies",
-        "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc",
-        "États-Unis : TotalEnergies renforce son partenariat avec Continental Resources pour développer sa production de gaz"
+        "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc"
       ]
     },
     "Hermès": {
@@ -41,8 +41,8 @@
       ]
     },
     "Airbus": {
-      "sentiment": 0.5,
-      "nb_news": 12,
+      "sentiment": 0.55,
+      "nb_news": 11,
       "titres_cles": [
         "Carmila poursuit sa croissance en Espagne avec l’acquisition d’Albacenter",
         "Cerberus Capital s’accorde pour racheter l’unité spatiale d’Airbus en Floride",
@@ -94,12 +94,12 @@
       ]
     },
     "Safran": {
-      "sentiment": 0.5,
-      "nb_news": 4,
+      "sentiment": 0.17,
+      "nb_news": 6,
       "titres_cles": [
         "Défense: Safran signe un protocole d'accord pour acquérir 70,1 % du grec Theon",
-        "Dassault Aviation signe un accord de coopération avec l’AED Cluster Portugal",
-        "Safran prolonge jusqu'en 2030 le mandat de son directeur général Olivier Andriès"
+        "Un incendie se déclare dans une usine Safran en zone industrielle à risque",
+        "Dassault Aviation signe un accord de coopération avec l’AED Cluster Portugal"
       ]
     },
     "Danone": {
@@ -139,12 +139,12 @@
       ]
     },
     "Stellantis": {
-      "sentiment": 0.23,
+      "sentiment": 0.31,
       "nb_news": 13,
       "titres_cles": [
         "CREDIT AGRICOLE SA : Dépréciation de la totalité de l’écart d’acquisition sur Leasys  d’un montant de 372 millions d’euros, sans impact sur la solvabilité ni le dividende",
         "La Bourse de Paris en forte hausse jeudi",
-        "Face à la crise, Stellantis réduit ses capacités de production"
+        "Stellantis prévoit des hausses de prix aux États-Unis en janvier"
       ]
     },
     "Saint-Gobain": {
@@ -184,12 +184,12 @@
       ]
     },
     "Capgemini": {
-      "sentiment": 0.12,
-      "nb_news": 16,
+      "sentiment": 0.18,
+      "nb_news": 17,
       "titres_cles": [
+        "Etats-Unis : TotalEnergies et NextDecade signent un accord stratégique pour développer conjointement 3 nouveaux trains de GNL sur le site de Rio Grande LNG",
         "Accord de l'ensemble des syndicats sur les salaires, chez TotalEnergies",
-        "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc",
-        "Capgemini SE : Déclaration du nombre d'actions et de droits de vote"
+        "Allemagne : TotalEnergies renforce son business Électricité avec l’acquisition des actifs solaires d’Enerparc"
       ]
     },
     "Renault": {
@@ -220,25 +220,24 @@
       ]
     },
     "Bouygues": {
-      "sentiment": 0.5,
-      "nb_news": 8,
+      "sentiment": 0.6,
+      "nb_news": 10,
       "titres_cles": [
-        "COMMUNIQUE DU GROUPE M6 A LA SUITE DE L'ANNONCE DU PROJET D'ACQUISITION PAR BOUYGUES ET TF1 DE LA PARTICIPATION DE RTL GROUP DANS M6",
-        "Le groupe Bouygues, le groupe TF1 et RTL Group signent un protocole d'accord d'entrée en négociation exclusives pour créer un acteur français de référence dans l'audiovisuel et le streaming gratuit",
-        "Bouygues : Résultats du Groupe des neuf premiers mois très solides, ROCA annuel du Groupe désormais attendu en légère hausse"
+        "Acquisition de SFR : Bouygues Telecom, Free-Groupe iliad et Orange signent un accord engageant avec Altice France et un accord social avec les organisations syndicales",
+        "Bouygues, Free et Orange signent un accord pour racheter SFR pour 20,35 milliards €",
+        "COMMUNIQUE DU GROUPE M6 A LA SUITE DE L'ANNONCE DU PROJET D'ACQUISITION PAR BOUYGUES ET TF1 DE LA PARTICIPATION DE RTL GROUP DANS M6"
       ]
     },
     "Engie": {
-      "sentiment": 0.33,
-      "nb_news": 3,
+      "sentiment": 0.5,
+      "nb_news": 2,
       "titres_cles": [
         "Sitetracker choisi par BNZ pour soutenir la croissance évolutive des énergies renouvelables multitechnologiques en Europe du Sud",
-        "Macron chez Airbus lundi à Toulouse",
         "Citi désigne ses valeurs préférées dans les utilities européennes pour 2025"
       ]
     },
     "Orange": {
-      "sentiment": 0.94,
+      "sentiment": 1.06,
       "nb_news": 16,
       "titres_cles": [
         "Orange : Orange annonce avoir procédé à l'acquisition d'actions propres dans le cadre de son programme de rachat d'actions",
@@ -264,18 +263,18 @@
       "sentiment": 0.47,
       "nb_news": 19,
       "titres_cles": [
+        "JACQUET METALS SA : PROGRAMME DE RACHAT DE TITRES",
         "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 07 au 11 décembre 2026",
-        "FLEURY MICHON : DECLARATION MENSUELLE RACHAT/VENTE ACTIONS 11 2026",
-        "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 30 novembre au 04 décembre 2026"
+        "FLEURY MICHON : DECLARATION MENSUELLE RACHAT/VENTE ACTIONS 11 2026"
       ]
     },
     "Alstom": {
-      "sentiment": -0.22,
+      "sentiment": -0.11,
       "nb_news": 9,
       "titres_cles": [
         "Les actions Alstom chutent de 6% après des avertissements de J.P. Morgan et Citi",
-        "ALSTOM S.A : Alstom remporte des contrats d’une valeur de 1,7 milliard de livres sterling (1,9 milliard d’euros) pour la modernisation du parc de métros de Southeastern au Royaume-Uni",
-        "ALSTOM S.A : Résultats préliminaires d’Alstom pour le premier semestre de l’exercice fiscal 2026/27 Perspectives 2026/27 ajustées en raison de certaines difficultés d’exécution en Europe. Plans opérationnels et mesures de désendettement"
+        "ALSTOM S.A : Alstom franchit une nouvelle étape dans sa transformation industrielle avec un accord sur son site de Kassel, en Allemagne",
+        "ALSTOM S.A : Alstom remporte des contrats d’une valeur de 1,7 milliard de livres sterling (1,9 milliard d’euros) pour la modernisation du parc de métros de Southeastern au Royaume-Uni"
       ]
     },
     "Worldline": {
@@ -323,8 +322,8 @@
       ]
     },
     "Accor": {
-      "sentiment": 0.46,
-      "nb_news": 13,
+      "sentiment": 0.5,
+      "nb_news": 12,
       "titres_cles": [
         "Lancement d'une tranche de 250 millions d'euros du programme de rachat d'actions",
         "Eleven signe un accord quinquennal en tant que partenaire mondial d'Accor pour le produit de portail Wi-Fi « Wi-Fi for ALL »",
@@ -364,6 +363,13 @@
       1.5,
       [
         "« Mettre l’air dans l’IA » : Air Liquide en hausse après la double upgrade de BofA à Achat"
+      ]
+    ],
+    [
+      "Orange",
+      1.06,
+      [
+        "Orange : Orange annonce avoir procédé à l'acquisition d'actions propres dans le cadre de son programme de rachat d'actions"
       ]
     ],
     [
