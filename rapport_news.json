@@ -1,15 +1,15 @@
 {
   "date": "2026-12-21",
-  "heure": "18:13",
+  "heure": "21:26",
   "marche": {
-    "sentiment_global": -0.05,
+    "sentiment_global": 0.0,
     "nb_articles": 20,
     "titres_cles": [
+      "La Bourse de Paris termine en hausse",
       "La Bourse de Paris en petite hausse à l'approche des fêtes",
       "La Bourse de Paris termine en petite hausse",
       "Les actions Vinci progressent malgré un recul de 6,2% du trafic autoroutier en novembre",
-      "La Bourse de Paris finit en hausse, entre IA et BCE",
-      "La Bourse de Paris en baisse avant la BCE"
+      "La Bourse de Paris finit en hausse, entre IA et BCE"
     ]
   },
   "valeurs": {
@@ -260,8 +260,8 @@
       "titres_cles": []
     },
     "Teleperformance": {
-      "sentiment": 0.58,
-      "nb_news": 19,
+      "sentiment": 0.55,
+      "nb_news": 20,
       "titres_cles": [
         "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 14 au 18 décembre 2026",
         "JACQUET METALS SA : PROGRAMME DE RACHAT DE TITRES",
