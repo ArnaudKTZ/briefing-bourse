@@ -2534,10 +2534,11 @@ chiffres faux. La dernière valeur connue reste affichée dans la PWA.</p>
     print(f"Email d'alerte envoyé à : {', '.join(DESTINATAIRES)} — raison : {raison}")
 
 
-def envoyer_email(briefing, perf_stats, html_portefeuille="", html_dual_momentum=""):
+def envoyer_email(briefing, perf_stats, html_portefeuille="", html_dual_momentum="", sujet_extra=""):
     today     = datetime.date.today()
-    precision = perf_stats.get("precision", 0)
-    sujet     = f"Agent Bourse V5 — {today.strftime('%d/%m/%Y')} | Precision : {precision}%"
+    # Objet recentré (22/12) : argent réel et World contre son plus haut, plus la "précision"
+    # des signaux du satellite, qui n'a plus à s'afficher chaque matin.
+    sujet     = f"Briefing bourse {today.strftime('%d/%m/%Y')}" + (f" | {sujet_extra}" if sujet_extra else "")
     if ALERTE_ASSURANCE_VIE:
         sujet = f"⚠️ {ALERTE_ASSURANCE_VIE} | {sujet}"
 
@@ -2552,10 +2553,9 @@ def envoyer_email(briefing, perf_stats, html_portefeuille="", html_dual_momentum
     html = f"""<html><body style='font-family:Arial,sans-serif;font-size:13px;
 color:#222;max-width:1000px;margin:auto;padding:20px;'>
 <div style='background:linear-gradient(135deg,#1a1a2e,#16213e);color:white;padding:16px 20px;border-radius:8px 8px 0 0;'>
-  <h2 style='margin:0;font-size:18px;'>Agent Bourse V5 — {today.strftime('%d/%m/%Y')}</h2>
+  <h2 style='margin:0;font-size:18px;'>Briefing bourse — {today.strftime('%d/%m/%Y')}</h2>
   <p style='margin:6px 0 0;font-size:12px;opacity:0.8;'>
-    RSI + Stochastique + MACD + Bollinger + ATR + Bougies + Pivot Points + Beta + Auto-apprentissage
-    | Precision : <strong>{precision}%</strong>
+    Argent réel · plan krach · World passif · labo virtuel
   </p>
 </div>
 <div style='border:1px solid #ddd;border-top:none;padding:20px;border-radius:0 0 8px 8px;'>
@@ -2734,40 +2734,23 @@ if __name__ == "__main__":
         )
         raise SystemExit(0)
 
-    print("Génération briefing par Claude...")
-    prompt  = construire_prompt(donnees, cac_cours, cac_var, perf_resume, perf["stats"], momentum, pf_resume, est_lundi, macro=macro)
-    client  = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
-    # Sonnet 4.6 depuis le 06/07 (décision Arnaud) : les scores et signaux sont
-    # calculés AVANT cet appel, le modèle ne fait que rédiger le journal.
-    # Tarif 3/15 USD par MTok contre 5/25 pour Opus, qualité équivalente sur
-    # une tâche de rédaction factuelle.
+    # Briefing recentré (décision d'Arnaud, 22/12) : plus d'appel à l'API Claude ni de signaux
+    # ACHETER/ÉVITER dans le mail (edge net -1,00 pt, pivot du 23/08). Les scores, le portefeuille
+    # virtuel et performance.json restent calculés : l'Évaluateur et le Chercheur en dépendent.
+    # L'ancien appel Sonnet 4.6 et construire_prompt() restent dans l'historique git.
+    print("Briefing recentré (sans appel API)...")
+    etat_krach = None
     try:
-        message = client.messages.create(
-            model="claude-sonnet-4-6",
-            # 8000 depuis le 06/07 : le premier briefing Sonnet a tapé pile le
-            # plafond de 6000 (sortie tronquée), Sonnet rédige plus long qu'Opus.
-            max_tokens=8000,
-            messages=[{"role": "user", "content": prompt}]
-        )
-        briefing = message.content[0].text
-        _loguer_cout("briefing", "claude-sonnet-4-6",
-                     message.usage.input_tokens, message.usage.output_tokens)
+        import plan_krach
+        etat_krach = plan_krach.mettre_a_jour()
     except Exception as e:
-        # Échec API (crédit épuisé le 06/07, panne...) : Claude ne sert qu'à la
-        # RÉDACTION — les scores du jour sont déjà calculés. On sauvegarde les
-        # recos (sinon l'Évaluateur perd sa journée), on alerte, et on sort en
-        # code 0 pour que le workflow committe les données. Échec visible,
-        # données préservées.
-        print(f"ERREUR appel Claude : {e}")
-        print("Sauvegarde recommandations malgré tout (données Évaluateur préservées)...")
-        sauvegarder_recommandations(perf, donnees)
-        envoyer_email_alerte(
-            f"Appel API Claude impossible : {e}. "
-            f"Les scores du jour sont calculés et sauvegardés (rien de perdu pour la mesure), "
-            f"seul le briefing rédigé manque. Si le message parle de crédit, recharger sur "
-            f"console.anthropic.com (Plans & Billing) puis relancer le workflow."
-        )
-        raise SystemExit(0)
+        print(f"  WARN plan krach : {e}")
+    try:
+        import briefing_recentre
+        briefing = briefing_recentre.generer_briefing_recentre(cac_cours, cac_var, macro, etat_krach)
+    except Exception as e:
+        print(f"  WARN briefing recentré : {e}")
+        briefing = "**Briefing du jour** : texte indisponible, voir les blocs ci-dessus."
 
     print("Sauvegarde recommandations...")
     sauvegarder_recommandations(perf, donnees)
@@ -2799,17 +2782,28 @@ if __name__ == "__main__":
     except Exception as e:
         print(f"  Comparaison CAC indisponible : {e}")
 
-    html_pf = generer_html_portefeuille(pf_data, pf_donnees_dict, perf_cac_pf, date_debut_pf)
-    # Assurance vie (argent réel) en tête, résultats des géants du World s'il y a
-    # du nouveau, puis le cœur Dual Momentum
-    # Plan krach : bloc visible seulement si le World est à -10 % ou plus de son plus haut
+    # Le tableau des positions virtuelles ACHETER/ÉVITER n'est plus envoyé : une ligne de labo suffit
+    # (le portefeuille reste calculé et visible dans la PWA).
+    try:
+        import briefing_recentre
+        html_pf = briefing_recentre.generer_ligne_labo(pf_data)
+    except Exception as e:
+        print(f"  WARN ligne labo : {e}")
+        html_pf = ""
+    # Plan krach (si palier atteint), assurance vie (argent réel), résultats des géants du World
+    # s'il y a du nouveau, puis le cœur Dual Momentum (virtuel)
     try:
         import plan_krach
-        html_krach = plan_krach.generer_html_plan_krach()
+        html_krach = plan_krach.generer_html_plan_krach(etat_krach)
     except Exception as e:
         print(f"  WARN plan krach : {e}")
         html_krach = ""
     html_dm = html_krach + generer_html_assurance_vie() + generer_html_resultats_us() + generer_html_dual_momentum()
-    envoyer_email(briefing, perf["stats"], html_pf, html_dm)
+    try:
+        sujet_extra = briefing_recentre.resume_sujet(etat_krach)  # lit assurance_vie.json écrit juste avant
+    except Exception as e:
+        print(f"  WARN objet du mail : {e}")
+        sujet_extra = ""
+    envoyer_email(briefing, perf["stats"], html_pf, html_dm, sujet_extra)
 
     print("Terminé.")
