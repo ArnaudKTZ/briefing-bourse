@@ -2769,7 +2769,14 @@ if __name__ == "__main__":
     html_pf = generer_html_portefeuille(pf_data, pf_donnees_dict, perf_cac_pf, date_debut_pf)
     # Assurance vie (argent réel) en tête, résultats des géants du World s'il y a
     # du nouveau, puis le cœur Dual Momentum
-    html_dm = generer_html_assurance_vie() + generer_html_resultats_us() + generer_html_dual_momentum()
+    # Plan krach : bloc visible seulement si le World est à -10 % ou plus de son plus haut
+    try:
+        import plan_krach
+        html_krach = plan_krach.generer_html_plan_krach()
+    except Exception as e:
+        print(f"  WARN plan krach : {e}")
+        html_krach = ""
+    html_dm = html_krach + generer_html_assurance_vie() + generer_html_resultats_us() + generer_html_dual_momentum()
     envoyer_email(briefing, perf["stats"], html_pf, html_dm)
 
     print("Terminé.")

@@ -337,7 +337,7 @@ async function charger() {
   document.getElementById('content').innerHTML = '<div class="loader"><div class="spinner"></div>Chargement...</div>';
 
   try {
-    const [rPerf, rId, rNews, rEspion, rPf, rDmSt, rDmPf, rProf, rAv, rRu] = await Promise.allSettled([
+    const [rPerf, rId, rNews, rEspion, rPf, rDmSt, rDmPf, rProf, rAv, rRu, rKr] = await Promise.allSettled([
       fetchJSON('performance.json'),
       fetchJSON('intraday_scores.json'),
       fetchJSON('rapport_news.json'),
@@ -348,6 +348,7 @@ async function charger() {
       fetchJSON('professeur_rapport.json'),
       fetchJSON('assurance_vie.json'),
       fetchJSON('resultats_us.json'),
+      fetchJSON('plan_krach.json'),
     ]);
 
     const perf   = rPerf.status   === 'fulfilled' ? rPerf.value   : null;
@@ -360,6 +361,7 @@ async function charger() {
     const prof = rProf.status === 'fulfilled' ? rProf.value : null;
     const av   = rAv.status   === 'fulfilled' ? rAv.value   : null;
     const ru   = rRu.status   === 'fulfilled' ? rRu.value   : null;
+    const kr   = rKr.status   === 'fulfilled' ? rKr.value   : null;
     if (pf)   _cachePf   = pf;
     if (dmSt) _cacheDmSt = dmSt;
     if (dmPf) _cacheDmPf = dmPf;
@@ -449,6 +451,15 @@ async function charger() {
         html += `</tbody></table></div>`;
       }
       html += `</div>`;
+    }
+
+    // ── PLAN KRACH (visible seulement si le World est à -10 % ou plus de son plus haut) ──
+    if (kr && kr.palier && !kr.suspect) {
+      const dh = kr.date_plus_haut;
+      html += `<div class="section"><div class="stitle" style="color:#e65100">Plan krach : ${kr.palier.titre}</div><div class="card-wide">`;
+      html += `<div>Le World est à <strong>${kr.drawdown_pct.toFixed(1)} %</strong> de son plus haut (${kr.plus_haut.toFixed(2)}€ le ${dh.slice(8,10)}/${dh.slice(5,7)}/${dh.slice(2,4)}).</div>`;
+      html += `<div style="margin-top:6px"><strong>Décidé à froid :</strong> ${kr.palier.consigne}</div>`;
+      html += `<div class="sub" style="margin-top:6px;font-size:12px">${kr.palier.rappel}</div></div></div>`;
     }
 
     // ── ASSURANCE VIE (argent réel) ──
