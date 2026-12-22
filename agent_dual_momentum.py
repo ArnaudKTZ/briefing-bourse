@@ -181,12 +181,19 @@ def gerer_portefeuille_etf_facteur(now):
     else:
         pf = {"date_init": today, "capital_depart": CAPITAL_DEPART, "historique_valeur": {}}
 
-    prix = {}
+    # Fenêtre de 3 mois : EQUA.PA (Quality Europe) est peu liquide et Yahoo n'y a parfois
+    # aucune barre sur 5 jours (dernière barre du 09/12 vue le 22/12). On prend le dernier
+    # cours connu et on trace sa date ; au-delà de 10 jours on le signale.
+    prix, dates_cours = {}, {}
     for nom, ticker in ETF_FACTEUR.items():
         try:
-            h = yf.Ticker(ticker).history(period="5d")["Close"].dropna()
+            h = yf.Ticker(ticker).history(period="3mo")["Close"].dropna()
             if not h.empty:
                 prix[nom] = float(h.iloc[-1])
+                dates_cours[nom] = h.index[-1].date().isoformat()
+                age = (now.date() - h.index[-1].date()).days
+                if age > 10:
+                    print(f"  ETF facteur {nom} : dernier cours vieux de {age} jours ({dates_cours[nom]})")
         except Exception as e:
             print(f"  ETF facteur {nom} : indisponible ({e})")
 
@@ -201,6 +208,7 @@ def gerer_portefeuille_etf_facteur(now):
     valeur = sum(pf["units"].get(nom, 0) * p for nom, p in prix.items())
     pf["historique_valeur"][today] = round(valeur, 2)
     pf["dernier_cours"] = prix
+    pf["date_dernier_cours"] = dates_cours
 
     with open(FICHIER_ETF_FACTEUR, "w", encoding="utf-8") as f:
         json.dump(pf, f, ensure_ascii=False, indent=2)

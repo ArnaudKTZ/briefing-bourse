@@ -1908,6 +1908,20 @@ def markdown_vers_html(texte):
     return "\n".join(html)
 
 
+JOURS_MAX_COURS_PERIME = 4  # week-end + jour férié = 4 jours max entre deux séances
+
+
+def _dernier_cours_frais(ticker):
+    """(cours, date_iso, frais). frais=False si la dernière barre Yahoo est trop vieille :
+    Yahoo laisse parfois des trous (18 et 21/12 absents le 22/12) et le dernier cours
+    connu était alors écrit comme cours du jour (variation fausse, valeur fausse)."""
+    h = yf.Ticker(ticker).history(period="10d")["Close"].dropna()
+    if h.empty:
+        raise ValueError(f"{ticker} : aucun cours")
+    d = h.index[-1].date()
+    return float(h.iloc[-1]), d.isoformat(), (datetime.date.today() - d).days <= JOURS_MAX_COURS_PERIME
+
+
 def valoriser_portefeuille_dm():
     """Valorise au prix du jour le portefeuille virtuel V5 (cœur). Renvoie une ligne HTML ou ''."""
     fichier = "dual_momentum_portefeuille.json"
@@ -1919,8 +1933,15 @@ def valoriser_portefeuille_dm():
         uw, uu, cash = pf.get("units_world", 0), pf.get("units_usa", 0), pf.get("cash", 0)
         date_init = pf.get("date_init", "")
         capital   = pf.get("capital_depart", 10000)
-        cw8 = float(yf.Ticker("CW8.PA").history(period="5d")["Close"].dropna().iloc[-1])
-        ese = float(yf.Ticker("ESE.PA").history(period="5d")["Close"].dropna().iloc[-1])
+        cw8, d_cw8, f_cw8 = _dernier_cours_frais("CW8.PA")
+        ese, d_ese, f_ese = _dernier_cours_frais("ESE.PA")
+        frais = f_cw8 and f_ese
+        if not frais:
+            # Cours périmé : on garde les derniers cours fiables déjà enregistrés
+            print(f"  WARN cœur DM : cours périmés (CW8 {d_cw8}, ESE {d_ese}), valeur du jour non mise à jour")
+            anc = pf.get("cours_actuel") or {}
+            cw8 = anc.get("World") or cw8
+            ese = anc.get("USA") or ese
         valeur = uw * cw8 + uu * ese + cash
         perf = (valeur - capital) / capital * 100
         # Référence : World buy & hold depuis le départ
@@ -1991,12 +2012,16 @@ def valoriser_portefeuille_dm():
             f"</tbody></table>"
         )
         # Mise à jour du JSON pour la PWA
-        pf["cours_actuel"] = {"World": round(cw8, 4), "USA": round(ese, 4)}
-        pf["valeur_actuelle"] = round(valeur, 2)
-        pf["perf_actuelle"] = round(perf, 4)
-        pf["historique_valeur"][datetime.date.today().isoformat()] = round(valeur, 2)
-        with open(fichier, "w", encoding="utf-8") as f:
-            json.dump(pf, f, ensure_ascii=False, indent=2)
+        # (jamais avec un cours périmé : bug du 22/12, valeur du 17/12 écrite sous la date du 22)
+        if frais:
+            pf["cours_actuel"] = {"World": round(cw8, 4), "USA": round(ese, 4)}
+            pf["valeur_actuelle"] = round(valeur, 2)
+            pf["perf_actuelle"] = round(perf, 4)
+            pf["historique_valeur"][datetime.date.today().isoformat()] = round(valeur, 2)
+            with open(fichier, "w", encoding="utf-8") as f:
+                json.dump(pf, f, ensure_ascii=False, indent=2)
+        else:
+            ref += " · ⚠ cours du jour indisponible chez Yahoo, dernière valeur fiable affichée"
 
         resume_pf = (
             f"<p style='margin:6px 0 0;font-size:13px;color:#555;'>Portefeuille virtuel V5 "
@@ -2203,6 +2228,13 @@ def generer_html_assurance_vie():
         cours = float(hist.iloc[-1])
         var_jour = (cours / float(hist.iloc[-2]) - 1) * 100 if len(hist) >= 2 else None
         dates_hist = [d.strftime("%Y-%m-%d") for d in hist.index]
+        frais = (aujourdhui - hist.index[-1].date()).days <= JOURS_MAX_COURS_PERIME
+        if not frais:
+            # Dernière barre trop vieille : on garde le dernier cours fiable enregistré
+            # (le 22/12, le cours du 17/12 était présenté comme +3,29 % du jour)
+            print(f"  WARN assurance vie : cours périmé ({dates_hist[-1]}), valeur du jour non mise à jour")
+            cours = float(av.get("cours_actuel") or cours)
+            var_jour = av.get("var_jour")
 
         def cours_a(date_str):
             # 1re clôture à partir du jour du versement (le jour même si séance)
@@ -2278,9 +2310,10 @@ def generer_html_assurance_vie():
                                 "conseil": av.get("conseils", {}).get(prochain.isoformat()) if prochain else None}
             bloc_conseil = f"<p style='margin:8px 0 0;font-size:12px;color:#2a5490;'>{ligne_alloc}</p>" + bloc_conseil
 
-        av["historique_valeur"][aujourdhui.isoformat()] = round(valeur, 2)
-        av["cours_actuel"] = round(cours, 4)
-        av["var_jour"] = round(var_jour, 2) if var_jour is not None else None
+        if frais:
+            av["historique_valeur"][aujourdhui.isoformat()] = round(valeur, 2)
+            av["cours_actuel"] = round(cours, 4)
+            av["var_jour"] = round(var_jour, 2) if var_jour is not None else None
         av["valeur_actuelle"] = round(valeur, 2)
         av["total_verse"] = round(verse, 2)
         with open(FICHIER_ASSURANCE_VIE, "w", encoding="utf-8") as f:
