@@ -2226,7 +2226,11 @@ def generer_html_assurance_vie():
         if hist.empty:
             hist = yf.Ticker(sup_etf["ticker"]).history(period="5d")["Close"].dropna()
         cours = float(hist.iloc[-1])
-        var_jour = (cours / float(hist.iloc[-2]) - 1) * 100 if len(hist) >= 2 else None
+        # Variation "du jour" seulement si les deux dernières barres se suivent vraiment : le 22/12,
+        # les barres des 18 et 21/12 manquaient chez Yahoo et le +2,01 % comparait au 17/12.
+        var_jour = None
+        if len(hist) >= 2 and (hist.index[-1].date() - hist.index[-2].date()).days <= JOURS_MAX_COURS_PERIME:
+            var_jour = (cours / float(hist.iloc[-2]) - 1) * 100
         dates_hist = [d.strftime("%Y-%m-%d") for d in hist.index]
         frais = (aujourdhui - hist.index[-1].date()).days <= JOURS_MAX_COURS_PERIME
         if not frais:
