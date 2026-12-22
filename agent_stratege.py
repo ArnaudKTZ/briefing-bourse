@@ -120,6 +120,16 @@ def collecter_faits(now):
         # réel n'est engagé par les agents ; Arnaud passe ses ordres lui-même.
         "nature_portefeuilles": "TOUS VIRTUELS (paper trading). Aucun argent réel engagé par les agents.",
     }
+    # Mise à jour du 22/12 : le texte ci-dessus est périmé (assurance vie réelle, décision World
+    # passif). Le module stratege_labo fournit la version à jour et les faits du Chercheur et
+    # de la Veille, que le Stratège ne voyait pas.
+    try:
+        import stratege_labo
+        faits["nature_portefeuilles"] = stratege_labo.nature_portefeuilles()
+        faits["chercheur"] = stratege_labo.faits_chercheur()
+        faits["veille"] = stratege_labo.faits_veille()
+    except Exception as e:
+        print(f"  WARN faits Chercheur/Veille : {e}")
 
     dm_st = charger("dual_momentum_statut.json") or {}
     dm_pf = charger("dual_momentum_portefeuille.json") or {}
@@ -239,6 +249,18 @@ Règles absolues :
   frais inclus, ou mesure rétroactive sur les données existantes). Rien n'entre en prod
   sans passer la recette.
 - Si un statut de principe a changé depuis l'audit (amélioration ou régression), signale-le.
+- Les faits contiennent désormais "chercheur" (hypothèses testées avec correction statistique)
+  et "veille" (pistes de lecture). Ta proposition ne peut s'appuyer QUE sur : (a) un résultat du
+  Chercheur dont le verdict est "VALIDÉE EN VIRTUEL" (liste "validees_en_virtuel" ; si elle est
+  vide, n'invoque aucun résultat du Chercheur comme preuve), ou (b) une hypothèse NOUVELLE que
+  tu énonces avec ses critères avant tout test (quoi mesurer, horizon, seuil, nombre
+  d'observations minimal), présentée comme "à pré-inscrire dans le Chercheur", jamais comme un
+  résultat. Les pistes de la Veille sont des pistes de lecture, jamais une preuve. Cite les
+  hypothèses déjà REJETÉES pour ne pas les reproposer. Un mois sans hypothèse crédible est un
+  bon mois : tu peux alors proposer une amélioration de discipline ou de fiabilité du système.
+- Argent réel : uniquement l'assurance vie (et un PEA vide), en World passif depuis le
+  22/12 ; tout le reste est virtuel. Ne propose jamais de changer l'allocation de l'argent réel
+  sur la base d'un signal ou d'un agent.
 - Honnêteté totale, zéro flatterie : Arnaud préfère une vérité dure à un compliment creux.
 - Tutoie Arnaud. Français. Pas de tirets longs.
 
