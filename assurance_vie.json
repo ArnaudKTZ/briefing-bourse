@@ -65,7 +65,7 @@
     "2026-12-22": 300.48
   },
   "cours_actuel": 5.117,
-  "var_jour": 2.01,
+  "var_jour": null,
   "valeur_actuelle": 300.48,
   "total_verse": 300.0,
   "cible": {
