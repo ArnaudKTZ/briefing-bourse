@@ -1,0 +1,145 @@
+{
+  "cree_le": "2026-12-22",
+  "hypotheses": {
+    "H1a": {
+      "titre": "RSI en survente (<30), gardé 10 jours",
+      "question": "Le rebond après une survente existe à 5 jours (+1,22 pt brut) mais les frais le mangent. Tenir 10 jours au lieu de 5 dilue-t-il assez les frais pour rester positif ?",
+      "type": "forward",
+      "criteres": {
+        "n_jours_min": 30,
+        "n_obs_min": 100,
+        "edge_net_min": 0.3
+      },
+      "pre_enregistre": "2026-12-22",
+      "evaluations": [
+        {
+          "n_jours": 68,
+          "n_obs": 174,
+          "alpha_corrige": 0.0125,
+          "edge_net": -1.978,
+          "edge_brut": -0.978,
+          "ic_bas": -6.604,
+          "ic_haut": 0.722,
+          "verdict": "REJETÉE",
+          "phrase": "Edge net -1.98 pt par trade : négatif après frais.",
+          "date": "2026-12-22",
+          "reteste": true
+        }
+      ]
+    },
+    "H1b": {
+      "titre": "RSI en survente (<30), gardé 20 jours",
+      "question": "Même idée que H1a, en tenant 20 jours (un seul aller-retour de frais pour un gain potentiellement plus grand).",
+      "type": "forward",
+      "criteres": {
+        "n_jours_min": 30,
+        "n_obs_min": 100,
+        "edge_net_min": 0.3
+      },
+      "pre_enregistre": "2026-12-22",
+      "evaluations": [
+        {
+          "n_jours": 62,
+          "n_obs": 168,
+          "alpha_corrige": 0.0125,
+          "edge_net": -2.798,
+          "edge_brut": -1.798,
+          "ic_bas": -5.938,
+          "ic_haut": 0.799,
+          "verdict": "REJETÉE",
+          "phrase": "Edge net -2.80 pt par trade : négatif après frais.",
+          "date": "2026-12-22",
+          "reteste": true
+        }
+      ]
+    },
+    "H2a": {
+      "titre": "Seulement les 3 meilleurs ACHETER du jour, gardés 5 jours",
+      "question": "Tous les ACHETER ensemble font -1,00 pt net. Concentrer sur les 3 plus hauts scores (donc 3 fois moins de frais) change-t-il le verdict ?",
+      "type": "forward",
+      "criteres": {
+        "n_jours_min": 30,
+        "n_obs_min": 100,
+        "edge_net_min": 0.3
+      },
+      "pre_enregistre": "2026-12-22",
+      "evaluations": [
+        {
+          "n_jours": 85,
+          "n_obs": 253,
+          "alpha_corrige": 0.0125,
+          "edge_net": -1.569,
+          "edge_brut": -0.569,
+          "ic_bas": -2.416,
+          "ic_haut": -0.902,
+          "verdict": "REJETÉE",
+          "phrase": "Edge net -1.57 pt par trade : négatif après frais.",
+          "date": "2026-12-22",
+          "reteste": true
+        }
+      ]
+    },
+    "H2b": {
+      "titre": "Seulement les 3 meilleurs ACHETER du jour, gardés 10 jours",
+      "question": "Même idée que H2a, avec 10 jours de détention.",
+      "type": "forward",
+      "criteres": {
+        "n_jours_min": 30,
+        "n_obs_min": 100,
+        "edge_net_min": 0.3
+      },
+      "pre_enregistre": "2026-12-22",
+      "evaluations": [
+        {
+          "n_jours": 80,
+          "n_obs": 239,
+          "alpha_corrige": 0.0125,
+          "edge_net": -1.922,
+          "edge_brut": -0.922,
+          "ic_bas": -3.603,
+          "ic_haut": -0.861,
+          "verdict": "REJETÉE",
+          "phrase": "Edge net -1.92 pt par trade : négatif après frais.",
+          "date": "2026-12-22",
+          "reteste": true
+        }
+      ]
+    },
+    "H3": {
+      "titre": "Les propositions du Stratège servent-elles ?",
+      "question": "Personne ne sait combien de ses propositions mensuelles ont été utiles. Il faut au moins 6 propositions avec une issue documentée (champ 'issue').",
+      "type": "attente",
+      "criteres": {
+        "propositions_min": 6
+      },
+      "pre_enregistre": "2026-12-22",
+      "evaluations": [
+        {
+          "verdict": "DONNÉES INSUFFISANTES",
+          "phrase": "4 propositions enregistrées, 0 avec une issue documentée (il en faut 6). Aucun agent n'écrit encore ce champ 'issue' : à renseigner avec Arnaud à chaque bilan mensuel.",
+          "date": "2026-12-22",
+          "reteste": true
+        }
+      ]
+    },
+    "H4": {
+      "titre": "ETF Quality/Low Vol Europe contre le satellite et le World",
+      "question": "Le suivi mensuel des ETF facteur ne marche vraiment que depuis le 22/12. Comparaison descriptive à partir de 6 points mensuels (trop peu pour une inférence).",
+      "type": "attente",
+      "criteres": {
+        "points_min": 6
+      },
+      "pre_enregistre": "2026-12-22",
+      "evaluations": [
+        {
+          "verdict": "DONNÉES INSUFFISANTES",
+          "phrase": "2 points mensuels enregistrés (il en faut 6). Dernier rendement cumulé : +1.01 %.",
+          "date": "2026-12-22",
+          "reteste": true
+        }
+      ]
+    }
+  },
+  "n_variantes": 4,
+  "alpha_corrige": 0.0125
+}

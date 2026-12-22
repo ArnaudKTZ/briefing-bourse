@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-22",
+  "n_variantes": 4,
+  "alpha_corrige": 0.0125,
+  "n_jours_historique": 90,
+  "resultats": [
+    {
+      "id": "H1a",
+      "titre": "RSI en survente (<30), gardé 10 jours",
+      "verdict": "REJETÉE",
+      "phrase": "Edge net -1.98 pt par trade : négatif après frais.",
+      "n_obs": 174,
+      "edge_net": -1.978
+    },
+    {
+      "id": "H1b",
+      "titre": "RSI en survente (<30), gardé 20 jours",
+      "verdict": "REJETÉE",
+      "phrase": "Edge net -2.80 pt par trade : négatif après frais.",
+      "n_obs": 168,
+      "edge_net": -2.798
+    },
+    {
+      "id": "H2a",
+      "titre": "Seulement les 3 meilleurs ACHETER du jour, gardés 5 jours",
+      "verdict": "REJETÉE",
+      "phrase": "Edge net -1.57 pt par trade : négatif après frais.",
+      "n_obs": 253,
+      "edge_net": -1.569
+    },
+    {
+      "id": "H2b",
+      "titre": "Seulement les 3 meilleurs ACHETER du jour, gardés 10 jours",
+      "verdict": "REJETÉE",
+      "phrase": "Edge net -1.92 pt par trade : négatif après frais.",
+      "n_obs": 239,
+      "edge_net": -1.922
+    },
+    {
+      "id": "H3",
+      "titre": "Les propositions du Stratège servent-elles ?",
+      "verdict": "DONNÉES INSUFFISANTES",
+      "phrase": "4 propositions enregistrées, 0 avec une issue documentée (il en faut 6). Aucun agent n'écrit encore ce champ 'issue' : à renseigner avec Arnaud à chaque bilan mensuel.",
+      "n_obs": null,
+      "edge_net": null
+    },
+    {
+      "id": "H4",
+      "titre": "ETF Quality/Low Vol Europe contre le satellite et le World",
+      "verdict": "DONNÉES INSUFFISANTES",
+      "phrase": "2 points mensuels enregistrés (il en faut 6). Dernier rendement cumulé : +1.01 %.",
+      "n_obs": null,
+      "edge_net": null
+    }
+  ],
+  "contexte_horizons": {
+    "rsi_survente": {
+      "J+5": {
+        "n_obs": 174,
+        "n_jours": 68,
+        "edge_net": -0.89
+      },
+      "J+10": {
+        "n_obs": 174,
+        "n_jours": 68,
+        "edge_net": -1.978
+      },
+      "J+20": {
+        "n_obs": 168,
+        "n_jours": 62,
+        "edge_net": -2.798
+      }
+    },
+    "top3_acheter": {
+      "J+5": {
+        "n_obs": 253,
+        "n_jours": 85,
+        "edge_net": -1.569
+      },
+      "J+10": {
+        "n_obs": 239,
+        "n_jours": 80,
+        "edge_net": -1.922
+      },
+      "J+20": {
+        "n_obs": 209,
+        "n_jours": 70,
+        "edge_net": -1.95
+      }
+    }
+  },
+  "regle": "Le Chercheur ne modifie jamais la production : une hypothèse VALIDÉE EN VIRTUEL devient une proposition à Arnaud, à suivre en virtuel avant tout euro réel."
+}

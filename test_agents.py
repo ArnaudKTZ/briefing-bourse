@@ -34,6 +34,7 @@ AGENTS = [
     "agent_shadow.py",
     "agent_evaluateur.py",
     "agent_screener_fondamental.py",
+    "agent_chercheur.py",
 ]
 
 # Packages tiers connus (stdlib exclus)
@@ -56,6 +57,7 @@ WORKFLOWS = {
     ".github/workflows/shadow.yml":            "agent_shadow.py",
     ".github/workflows/evaluateur.yml":        "agent_evaluateur.py",
     ".github/workflows/screener_fondamental.yml": "agent_screener_fondamental.py",
+    ".github/workflows/chercheur.yml":         "agent_chercheur.py",
 }
 
 # Secrets requis par agent (si l'agent envoie des emails ou appelle l'API)
@@ -72,6 +74,7 @@ SECRETS_REQUIS = {
     "agent_shadow.py":         {"ZOHO_EMAIL", "ZOHO_PASSWORD"},
     "agent_evaluateur.py":     {"ZOHO_EMAIL", "ZOHO_PASSWORD"},
     "agent_screener_fondamental.py": {"ZOHO_EMAIL", "ZOHO_PASSWORD"},
+    "agent_chercheur.py":      set(),  # aucun mail, aucun secret
 }
 
 # JSON produits → fraîcheur max attendue en heures (None = pas vérifié)

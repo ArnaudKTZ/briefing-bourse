@@ -364,6 +364,21 @@ def generer_bloc_labo(dernier_bilan):
                      f"{html_escape((fp.get('verdict') or '')[:220])}</li>" if en is not None else
                      f"<li><strong>Évaluateur</strong> ({_date_fr(ev.get('date'))}){badge(ev)} : "
                      f"{html_escape((ev.get('verdict') or '')[:260])}</li>")
+    ch = charger("chercheur_rapport.json")
+    if ch:
+        res = ch.get("resultats", [])
+        comptes = {}
+        for r in res:
+            comptes[r["verdict"]] = comptes.get(r["verdict"], 0) + 1
+        def _accord(v, n):  # "rejetée" au singulier, "rejetées" au pluriel ("données insuffisantes" ne change pas)
+            return v.lower() + ("s" if n > 1 and v in ("REJETÉE", "NON PROUVÉE") else "")
+        synthese = ", ".join(f"{n} {html_escape(_accord(v, n))}" for v, n in comptes.items())
+        valides = [r for r in res if r["verdict"] == "VALIDÉE EN VIRTUEL"]
+        suite = ("<strong>À regarder avec Arnaud : " + html_escape(", ".join(r["id"] for r in valides)) +
+                 "</strong> (candidate au suivi en virtuel, jamais en réel sans accord)." if valides
+                 else "Rien à adopter, aucune modification de la production.")
+        items.append(f"<li><strong>Chercheur</strong> ({_date_fr(ch.get('date'))}){badge(ch)} : "
+                     f"{len(res)} hypothèses suivies ({synthese}). {suite}</li>")
     sc = charger("screener_fondamental_cac40.json")
     if sc:
         top = ", ".join(sc.get("top", [])[:6]) or "aucune"

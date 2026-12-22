@@ -1,0 +1,37 @@
+name: Agent Chercheur hebdomadaire
+
+on:
+  schedule:
+    - cron: '0 6 * * 6'  # Samedi 8h heure française (UTC+2 été), après l'Évaluateur de 7h35
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  hypotheses:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v3
+
+      - name: Installer Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+
+      - name: Installer les dépendances
+        run: pip install yfinance pandas numpy
+
+      - name: Lancer l'agent Chercheur (aucun mail, aucun secret)
+        run: python agent_chercheur.py
+
+      - name: Sauvegarder le registre et le rapport sur GitHub
+        run: |
+          git config user.name "Agent Bourse"
+          git config user.email "actions@github.com"
+          git add chercheur_registre.json chercheur_rapport.json || true
+          git diff --staged --quiet || git commit -m "Chercheur $(date +%Y-%m-%d)" || true
+          git pull --rebase https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git main || true
+          git push https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git HEAD:main || true
