@@ -7198,5 +7198,15 @@
     "signal": "ACHETER",
     "raison": "Momentum intraday fort +2.14%",
     "envoyee": false
+  },
+  {
+    "date": "2026-12-22",
+    "heure": "14:01",
+    "nom": "Publicis",
+    "cours": 104.95,
+    "score": 86,
+    "signal": "ACHETER",
+    "raison": "Score exceptionnel 86/100",
+    "envoyee": false
   }
 ]
