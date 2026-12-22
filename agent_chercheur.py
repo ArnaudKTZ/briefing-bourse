@@ -32,6 +32,7 @@ import random
 import yfinance as yf
 
 from marche_config import CAC40
+import chercheur_historique as hist
 
 FICHIER_PERFORMANCE = "performance.json"
 FICHIER_REGISTRE    = "chercheur_registre.json"
@@ -78,6 +79,40 @@ HYPOTHESES = [
         "titre": "Seulement les 3 meilleurs ACHETER du jour, gardés 10 jours",
         "question": "Même idée que H2a, avec 10 jours de détention.",
         "criteres": CRITERES_STANDARD, "pre_enregistre": "2026-12-22",
+    },
+    # ── Nouvelle philosophie (22/12) : approches LENTES, testées sur l'historique des cours ─────
+    # Pré-inscrites AVANT tout résultat : les paramètres ci-dessous sont figés, le test est lancé
+    # UNE SEULE FOIS sur les données réelles, sans réglage. Univers = CAC actuel (biais du
+    # survivant, signalé dans chaque verdict). Entrée à la clôture du lendemain du signal.
+    {
+        "id": "H5", "type": "historique", "methode": "basse_vol", "horizon": 21,
+        "titre": "Valeurs calmes : les 10 moins volatiles, rééquilibrées chaque mois",
+        "question": ("Un portefeuille des 10 valeurs les moins volatiles du CAC (écart-type sur 60 jours), "
+                     "rééquilibré tous les 21 jours de bourse, bat-il la moyenne de l'univers APRÈS frais "
+                     "(frais seulement sur la part renouvelée) ? Effet documenté : surtout moins de risque, "
+                     "pas forcément plus de rendement."),
+        "criteres": {"n_mois_min": 60, "edge_net_min": 0.10},   # +0,10 pt par mois, soit environ +1,2 %/an
+        "pre_enregistre": "2026-12-22",
+    },
+    {
+        "id": "H6", "type": "historique", "methode": "baisse", "selection": "baisse20", "horizon": 100,
+        "titre": "Acheter une valeur tombée de 20 % sous son plus haut annuel, tenir 100 jours",
+        "question": ("Version prix seulement de « acheter une bonne entreprise qui a baissé » (la qualité "
+                     "ROE/dette n'est pas testable sans regarder l'avenir). Signal : franchissement de -20 % "
+                     "sous le plus haut des 252 jours. Détention 100 jours de bourse (environ 5 mois). "
+                     "Un événement par valeur tous les 100 jours."),
+        "criteres": {"n_jours_min": 60, "n_obs_min": 100, "edge_net_min": 1.0},
+        "pre_enregistre": "2026-12-22",
+    },
+    {
+        "id": "H7", "type": "historique", "methode": "saut_volume", "selection": "saut_volume", "horizon": 60,
+        "titre": "Forte hausse sur gros volume (proxy de bonne nouvelle), tenir 60 jours",
+        "question": ("Après une hausse d'au moins +4 % en une séance sur un volume d'au moins 2 fois la moyenne "
+                     "des 20 jours précédents (proxy d'une bonne surprise de résultats : les dates de résultats "
+                     "ne sont pas fiables chez Yahoo), la valeur continue-t-elle de surperformer l'univers "
+                     "pendant 60 jours de bourse ? Un événement par valeur tous les 60 jours."),
+        "criteres": {"n_jours_min": 60, "n_obs_min": 100, "edge_net_min": 1.0},
+        "pre_enregistre": "2026-12-22",
     },
     {
         "id": "H3", "type": "attente", "test": "stratege_propositions",
@@ -177,6 +212,8 @@ def marquer_top3(obs, n=3):
 SELECTEURS = {
     "rsi_survente": lambda o: prix_ok(o.get("rsi")) and o["rsi"] < 30,
     "top3_acheter": lambda o: bool(o.get("top3_acheter")),
+    "baisse20":     lambda o: o.get("tag") == "baisse20",
+    "saut_volume":  lambda o: o.get("tag") == "saut_volume",
 }
 
 
@@ -241,6 +278,75 @@ def evaluer_forward(obs, hypo, alpha):
         res.update(verdict="NON PROUVÉE",
                    phrase=(f"Edge net {edge_net:+.2f} pt, mais intervalle [{bas:+.2f} ; {haut:+.2f}] : "
                            f"on ne peut pas exclure zéro, ou l'edge est sous le seuil de {crit['edge_net_min']:+.2f} pt."))
+    return res
+
+
+NOTE_SURVIVANT = ("Biais du survivant : l'univers est le CAC actuel (les valeurs sorties de l'indice sont "
+                  "absentes), ce qui flatte ce type de stratégie.")
+
+
+def _verdict_edge(res, edge_net, bas, haut, crit, unite=""):
+    """Même grille de verdict que evaluer_forward (VALIDÉE / REJETÉE / NON PROUVÉE)."""
+    if edge_net >= crit["edge_net_min"] and bas > 0:
+        res.update(verdict="VALIDÉE EN VIRTUEL",
+                   phrase=(f"Edge net {edge_net:+.2f} pt{unite} (borne basse {bas:+.2f} > 0 à seuil corrigé). "
+                           f"Candidate à un suivi en virtuel, jamais en réel sans ton accord."))
+    elif edge_net <= 0:
+        res.update(verdict="REJETÉE", phrase=f"Edge net {edge_net:+.2f} pt{unite} : négatif après frais.")
+    else:
+        res.update(verdict="NON PROUVÉE",
+                   phrase=(f"Edge net {edge_net:+.2f} pt{unite}, mais intervalle [{bas:+.2f} ; {haut:+.2f}] : "
+                           f"on ne peut pas exclure zéro, ou l'edge est sous le seuil de {crit['edge_net_min']:+.2f} pt."))
+    return res
+
+
+def evaluer_basse_vol(periodes, hypo, alpha):
+    crit = hypo["criteres"]
+    res = {"n_jours": len(periodes), "n_obs": len(periodes), "alpha_corrige": round(alpha, 5)}
+    if len(periodes) < crit["n_mois_min"]:
+        res.update(verdict="DONNÉES INSUFFISANTES",
+                   phrase=f"{len(periodes)} mois évaluables : il en faut au moins {crit['n_mois_min']}.")
+        return res
+    valeurs = [p["exces_net"] for p in periodes]
+    edge_net = sum(valeurs) / len(valeurs)
+    bas, haut = bootstrap_blocs(valeurs, 1, alpha)
+    turnover = sum(p["turnover"] for p in periodes) / len(periodes)
+    res.update(edge_net=round(edge_net, 3), edge_brut=round(edge_net + FRAIS_ALLER_RETOUR * turnover, 3),
+               ic_bas=round(bas, 3), ic_haut=round(haut, 3), turnover_moyen=round(turnover, 3))
+    _verdict_edge(res, edge_net, bas, haut, crit, unite=" par mois")
+    r_ptf = hist.stats_risque([p["rend_ptf"] for p in periodes])
+    r_uni = hist.stats_risque([p["rend_univ"] for p in periodes])
+    if r_ptf and r_uni:
+        res["risque"] = {"ptf": r_ptf, "univers": r_uni}
+        res["phrase"] += (f" Risque (contexte, hors verdict) : volatilité {r_ptf['vol_annualisee_pct']:.1f} % "
+                          f"contre {r_uni['vol_annualisee_pct']:.1f} % pour l'univers, pire mois "
+                          f"{r_ptf['pire_mois_pct']:+.1f} % contre {r_uni['pire_mois_pct']:+.1f} %. "
+                          f"Renouvellement moyen {turnover * 100:.0f} % par mois. {NOTE_SURVIVANT}")
+    return res
+
+
+def evaluer_historique(hypo, donnees, alpha):
+    """Test d'une hypothèse « lente » sur l'historique des cours. donnees = (closes, volumes)."""
+    closes, volumes = donnees
+    if not hist.univers_suffisant(closes):
+        return {"verdict": "DONNÉES INSUFFISANTES",
+                "phrase": "Historique Yahoo insuffisant (il faut 30 valeurs avec au moins 5 ans de cours).",
+                "n_jours": 0, "n_obs": 0}
+    debut, fin = closes.index[0].date().isoformat(), closes.index[-1].date().isoformat()
+    if hypo["methode"] == "basse_vol":
+        res = evaluer_basse_vol(hist.portefeuille_mensuel_basse_vol(closes), hypo, alpha)
+    else:
+        if hypo["methode"] == "baisse":
+            evts = hist.evenements_baisse(closes, seuil=-0.20, fenetre=252, refroidissement=hypo["horizon"])
+            obs = hist.observations_evenements(evts, closes, hypo["horizon"], "baisse20")
+        else:
+            evts = hist.evenements_saut_volume(closes, volumes, saut=0.04, mult_volume=2.0, fenetre_vol=20,
+                                               refroidissement=hypo["horizon"])
+            obs = hist.observations_evenements(evts, closes, hypo["horizon"], "saut_volume")
+        res = evaluer_forward(obs, hypo, alpha)
+        if res.get("verdict") != "DONNÉES INSUFFISANTES":
+            res["phrase"] += " " + NOTE_SURVIVANT
+    res["periode_donnees"] = f"{debut} à {fin}"
     return res
 
 
@@ -325,8 +431,10 @@ def main():
     print(f"{len(obs)} observations construites.")
 
     registre = charger_json(FICHIER_REGISTRE, {"cree_le": aujourdhui, "hypotheses": {}}) or {"hypotheses": {}}
-    n_variantes = sum(1 for h in HYPOTHESES if h["type"] == "forward")
+    # Toutes les hypothèses chiffrées comptent pour Bonferroni (22/12 : 4 forward + 3 historiques = 7)
+    n_variantes = sum(1 for h in HYPOTHESES if h["type"] in ("forward", "historique"))
     alpha = ALPHA_GLOBAL / max(1, n_variantes)
+    cache_hist = {}
     registre["n_variantes"] = n_variantes
     registre["alpha_corrige"] = round(alpha, 5)
 
@@ -343,6 +451,19 @@ def main():
                     res = dict(reg["evaluations"][-1], reteste=False)
                 else:
                     res = evaluer_forward(obs, hypo, alpha)
+                    res.update(date=aujourdhui, reteste=True)
+                    reg["evaluations"].append(res)
+            elif hypo["type"] == "historique":
+                # Anti-regard-répété : évalué UNE fois. Seuls « données insuffisantes » et « erreur »
+                # sont réessayés au passage suivant ; pour refaire un test, supprimer son entrée du registre.
+                dernier = (reg["evaluations"] or [{}])[-1]
+                if dernier and dernier.get("verdict") not in ("DONNÉES INSUFFISANTES", "ERREUR", None):
+                    res = dict(dernier, reteste=False)
+                else:
+                    if "donnees" not in cache_hist:
+                        print("  Chargement de l'historique des cours (11 ans)...")
+                        cache_hist["donnees"] = hist.charger_historique(CAC40)
+                    res = evaluer_historique(hypo, cache_hist["donnees"], alpha)
                     res.update(date=aujourdhui, reteste=True)
                     reg["evaluations"].append(res)
             else:

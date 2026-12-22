@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "n_variantes": 4,
-  "alpha_corrige": 0.0125,
+  "n_variantes": 7,
+  "alpha_corrige": 0.00714,
   "n_jours_historique": 90,
   "resultats": [
     {
@@ -37,6 +37,30 @@
       "edge_net": -1.922
     },
     {
+      "id": "H5",
+      "titre": "Valeurs calmes : les 10 moins volatiles, rééquilibrées chaque mois",
+      "verdict": "REJETÉE",
+      "phrase": "Edge net -0.29 pt par mois : négatif après frais. Risque (contexte, hors verdict) : volatilité 14.1 % contre 17.6 % pour l'univers, pire mois -19.0 % contre -20.1 %. Renouvellement moyen 24 % par mois. Biais du survivant : l'univers est le CAC actuel (les valeurs sorties de l'indice sont absentes), ce qui flatte ce type de stratégie.",
+      "n_obs": 147,
+      "edge_net": -0.293
+    },
+    {
+      "id": "H6",
+      "titre": "Acheter une valeur tombée de 20 % sous son plus haut annuel, tenir 100 jours",
+      "verdict": "REJETÉE",
+      "phrase": "Edge net -3.65 pt par trade : négatif après frais. Biais du survivant : l'univers est le CAC actuel (les valeurs sorties de l'indice sont absentes), ce qui flatte ce type de stratégie.",
+      "n_obs": 318,
+      "edge_net": -3.647
+    },
+    {
+      "id": "H7",
+      "titre": "Forte hausse sur gros volume (proxy de bonne nouvelle), tenir 60 jours",
+      "verdict": "REJETÉE",
+      "phrase": "Edge net -1.45 pt par trade : négatif après frais. Biais du survivant : l'univers est le CAC actuel (les valeurs sorties de l'indice sont absentes), ce qui flatte ce type de stratégie.",
+      "n_obs": 329,
+      "edge_net": -1.449
+    },
+    {
       "id": "H3",
       "titre": "Les propositions du Stratège servent-elles ?",
       "verdict": "DONNÉES INSUFFISANTES",
@@ -68,19 +92,19 @@
       "J+20": {
         "n_obs": 168,
         "n_jours": 62,
-        "edge_net": -2.798
+        "edge_net": -2.793
       }
     },
     "top3_acheter": {
       "J+5": {
         "n_obs": 253,
         "n_jours": 85,
-        "edge_net": -1.569
+        "edge_net": -1.572
       },
       "J+10": {
         "n_obs": 239,
         "n_jours": 80,
-        "edge_net": -1.922
+        "edge_net": -1.924
       },
       "J+20": {
         "n_obs": 209,

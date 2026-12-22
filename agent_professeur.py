@@ -98,7 +98,27 @@ def evaluer_briefing_v4():
     else:
         note, verdict = "E", f"Précision {p}% : sous le hasard. À cantonner en poche satellite."
 
-    return {"agent": "Briefing V4 (signaux)", "metrique": f"{p}% précision ({n} signaux)",
+    metrique = f"{p}% précision ({n} signaux)"
+    # 22/12 : la précision seule trompe (45 % de justes peut être rentable, 70 % peut perdre de l'argent).
+    # On met en tête l'écart NET DE FRAIS contre l'univers (Évaluateur) ; la précision reste en indicatif
+    # et reste la valeur suivie dans le temps (continuité de la série).
+    try:
+        ev = charger("evaluateur_rapport.json") or {}
+        a5 = ((ev.get("horizons") or {}).get("J+5") or {}).get("acheter") or {}
+        edge_net, n_ev = a5.get("edge_net"), a5.get("n")
+        ic = (ev.get("ic_j5") or {}).get("ic_moyen")
+        if isinstance(edge_net, (int, float)) and n >= 20:
+            ic_txt = f", pouvoir de classement {ic:+.3f}" if isinstance(ic, (int, float)) else ""
+            metrique = f"écart net {edge_net:+.2f} pt à J+5 ({n_ev} ACHETER)"
+            if edge_net <= 0:
+                note = "E"
+            verdict = (f"Écart net de frais contre l'univers : {edge_net:+.2f} pt à J+5{ic_txt}. "
+                       f"{'Perdant après frais. ' if edge_net <= 0 else ''}"
+                       f"Précision brute {p}% sur {n} signaux (indicatif : elle ne dit pas si on gagne de l'argent). "
+                       f"À cantonner en poche satellite.")
+    except Exception:
+        pass   # repli : l'affichage historique par la précision
+    return {"agent": "Briefing V4 (signaux)", "metrique": metrique,
             "note": note, "confiance": conf, "verdict": verdict,
             "valeur_suivie": p, "meta_borne": True}   # métrique bornée 0-100 : comparable dans le temps
 

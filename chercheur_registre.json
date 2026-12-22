@@ -119,6 +119,12 @@
           "phrase": "4 propositions enregistrées, 0 avec une issue documentée (il en faut 6). Aucun agent n'écrit encore ce champ 'issue' : à renseigner avec Arnaud à chaque bilan mensuel.",
           "date": "2026-12-22",
           "reteste": true
+        },
+        {
+          "verdict": "DONNÉES INSUFFISANTES",
+          "phrase": "4 propositions enregistrées, 0 avec une issue documentée (il en faut 6). Aucun agent n'écrit encore ce champ 'issue' : à renseigner avec Arnaud à chaque bilan mensuel.",
+          "date": "2026-12-22",
+          "reteste": true
         }
       ]
     },
@@ -136,10 +142,107 @@
           "phrase": "2 points mensuels enregistrés (il en faut 6). Dernier rendement cumulé : +1.01 %.",
           "date": "2026-12-22",
           "reteste": true
+        },
+        {
+          "verdict": "DONNÉES INSUFFISANTES",
+          "phrase": "2 points mensuels enregistrés (il en faut 6). Dernier rendement cumulé : +1.01 %.",
+          "date": "2026-12-22",
+          "reteste": true
+        }
+      ]
+    },
+    "H5": {
+      "titre": "Valeurs calmes : les 10 moins volatiles, rééquilibrées chaque mois",
+      "question": "Un portefeuille des 10 valeurs les moins volatiles du CAC (écart-type sur 60 jours), rééquilibré tous les 21 jours de bourse, bat-il la moyenne de l'univers APRÈS frais (frais seulement sur la part renouvelée) ? Effet documenté : surtout moins de risque, pas forcément plus de rendement.",
+      "type": "historique",
+      "criteres": {
+        "n_mois_min": 60,
+        "edge_net_min": 0.1
+      },
+      "pre_enregistre": "2026-12-22",
+      "evaluations": [
+        {
+          "n_jours": 147,
+          "n_obs": 147,
+          "alpha_corrige": 0.00714,
+          "edge_net": -0.293,
+          "edge_brut": -0.049,
+          "ic_bas": -0.848,
+          "ic_haut": 0.267,
+          "turnover_moyen": 0.244,
+          "verdict": "REJETÉE",
+          "phrase": "Edge net -0.29 pt par mois : négatif après frais. Risque (contexte, hors verdict) : volatilité 14.1 % contre 17.6 % pour l'univers, pire mois -19.0 % contre -20.1 %. Renouvellement moyen 24 % par mois. Biais du survivant : l'univers est le CAC actuel (les valeurs sorties de l'indice sont absentes), ce qui flatte ce type de stratégie.",
+          "risque": {
+            "ptf": {
+              "vol_annualisee_pct": 14.14,
+              "pire_mois_pct": -18.96
+            },
+            "univers": {
+              "vol_annualisee_pct": 17.55,
+              "pire_mois_pct": -20.13
+            }
+          },
+          "periode_donnees": "2014-06-02 à 2026-12-22",
+          "date": "2026-12-22",
+          "reteste": true
+        }
+      ]
+    },
+    "H6": {
+      "titre": "Acheter une valeur tombée de 20 % sous son plus haut annuel, tenir 100 jours",
+      "question": "Version prix seulement de « acheter une bonne entreprise qui a baissé » (la qualité ROE/dette n'est pas testable sans regarder l'avenir). Signal : franchissement de -20 % sous le plus haut des 252 jours. Détention 100 jours de bourse (environ 5 mois). Un événement par valeur tous les 100 jours.",
+      "type": "historique",
+      "criteres": {
+        "n_jours_min": 60,
+        "n_obs_min": 100,
+        "edge_net_min": 1.0
+      },
+      "pre_enregistre": "2026-12-22",
+      "evaluations": [
+        {
+          "n_jours": 239,
+          "n_obs": 318,
+          "alpha_corrige": 0.00714,
+          "edge_net": -3.647,
+          "edge_brut": -2.647,
+          "ic_bas": -5.142,
+          "ic_haut": -2.889,
+          "verdict": "REJETÉE",
+          "phrase": "Edge net -3.65 pt par trade : négatif après frais. Biais du survivant : l'univers est le CAC actuel (les valeurs sorties de l'indice sont absentes), ce qui flatte ce type de stratégie.",
+          "periode_donnees": "2014-06-02 à 2026-12-22",
+          "date": "2026-12-22",
+          "reteste": true
+        }
+      ]
+    },
+    "H7": {
+      "titre": "Forte hausse sur gros volume (proxy de bonne nouvelle), tenir 60 jours",
+      "question": "Après une hausse d'au moins +4 % en une séance sur un volume d'au moins 2 fois la moyenne des 20 jours précédents (proxy d'une bonne surprise de résultats : les dates de résultats ne sont pas fiables chez Yahoo), la valeur continue-t-elle de surperformer l'univers pendant 60 jours de bourse ? Un événement par valeur tous les 60 jours.",
+      "type": "historique",
+      "criteres": {
+        "n_jours_min": 60,
+        "n_obs_min": 100,
+        "edge_net_min": 1.0
+      },
+      "pre_enregistre": "2026-12-22",
+      "evaluations": [
+        {
+          "n_jours": 257,
+          "n_obs": 329,
+          "alpha_corrige": 0.00714,
+          "edge_net": -1.449,
+          "edge_brut": -0.449,
+          "ic_bas": -3.144,
+          "ic_haut": 0.394,
+          "verdict": "REJETÉE",
+          "phrase": "Edge net -1.45 pt par trade : négatif après frais. Biais du survivant : l'univers est le CAC actuel (les valeurs sorties de l'indice sont absentes), ce qui flatte ce type de stratégie.",
+          "periode_donnees": "2014-06-02 à 2026-12-22",
+          "date": "2026-12-22",
+          "reteste": true
         }
       ]
     }
   },
-  "n_variantes": 4,
-  "alpha_corrige": 0.0125
+  "n_variantes": 7,
+  "alpha_corrige": 0.00714
 }
