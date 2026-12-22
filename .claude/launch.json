@@ -4,14 +4,26 @@
     {
       "name": "AT26 Newsletter",
       "runtimeExecutable": "/opt/homebrew/bin/node",
-      "runtimeArgs": ["serve.js"],
+      "runtimeArgs": [
+        "serve.js"
+      ],
       "port": 7788
     },
     {
       "name": "prof-guitare",
       "runtimeExecutable": "/opt/homebrew/bin/node",
-      "runtimeArgs": ["/Users/arnaudkuntz/Desktop/prof-guitare/app/server.js"],
+      "runtimeArgs": [
+        "/Users/arnaudkuntz/Desktop/prof-guitare/app/server.js"
+      ],
       "port": 8123
+    },
+    {
+      "name": "prof-italien",
+      "runtimeExecutable": "/opt/homebrew/bin/node",
+      "runtimeArgs": [
+        "/Users/arnaudkuntz/Desktop/prof-italien/app/server.js"
+      ],
+      "port": 8124
     }
   ]
 }
