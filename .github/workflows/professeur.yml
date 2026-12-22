@@ -1,8 +1,8 @@
 name: Agent Professeur (réunion hebdomadaire)
 
 on:
-  schedule:
-    - cron: '0 16 * * 0'  # Dimanche 18h heure française (UTC+2) — bilan avant la semaine
+  # Planning natif GitHub retiré le 22/12 : déclenché par cron-job.org (dimanche 18h Paris),
+  # sinon double exécution (deux mails) et retards de 4 à 14 h.
   workflow_dispatch:
 
 permissions:

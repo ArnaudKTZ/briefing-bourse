@@ -1,8 +1,8 @@
 name: Agent Veille (éclaireur recherche)
 
 on:
-  schedule:
-    - cron: '0 7 * * 6'  # Samedi 9h heure française (UTC+2) — digest hebdo
+  # Planning natif GitHub retiré le 22/12 : déclenché par cron-job.org (samedi 9h Paris),
+  # sinon double exécution et retards de 4 à 15 h.
   workflow_dispatch:
 
 permissions:

@@ -1,8 +1,8 @@
 name: Agent Chercheur hebdomadaire
 
 on:
-  schedule:
-    - cron: '0 6 * * 6'  # Samedi 8h heure française (UTC+2 été), après l'Évaluateur de 7h35
+  # Planning natif GitHub retiré le 22/12 : déclenché par cron-job.org (samedi 8h Paris,
+  # après l'Évaluateur de 7h35), sinon double exécution.
   workflow_dispatch:
 
 permissions:
