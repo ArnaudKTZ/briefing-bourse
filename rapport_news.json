@@ -1,15 +1,15 @@
 {
   "date": "2026-12-22",
-  "heure": "06:45",
+  "heure": "13:07",
   "marche": {
-    "sentiment_global": 0.0,
+    "sentiment_global": 0.05,
     "nb_articles": 20,
     "titres_cles": [
+      "La Bourse de Paris poursuit son rebond avant Noël",
       "La Bourse de Paris termine en hausse",
       "La Bourse de Paris en petite hausse à l'approche des fêtes",
       "La Bourse de Paris termine en petite hausse",
-      "Les actions Vinci progressent malgré un recul de 6,2% du trafic autoroutier en novembre",
-      "La Bourse de Paris finit en hausse, entre IA et BCE"
+      "Les actions Vinci progressent malgré un recul de 6,2% du trafic autoroutier en novembre"
     ]
   },
   "valeurs": {
@@ -23,8 +23,8 @@
       ]
     },
     "TotalEnergies": {
-      "sentiment": 0.18,
-      "nb_news": 17,
+      "sentiment": 0.19,
+      "nb_news": 16,
       "titres_cles": [
         "Etats-Unis : TotalEnergies et NextDecade signent un accord stratégique pour développer conjointement 3 nouveaux trains de GNL sur le site de Rio Grande LNG",
         "Accord de l'ensemble des syndicats sur les salaires, chez TotalEnergies",
@@ -184,8 +184,8 @@
       ]
     },
     "Capgemini": {
-      "sentiment": 0.17,
-      "nb_news": 18,
+      "sentiment": 0.18,
+      "nb_news": 17,
       "titres_cles": [
         "Etats-Unis : TotalEnergies et NextDecade signent un accord stratégique pour développer conjointement 3 nouveaux trains de GNL sur le site de Rio Grande LNG",
         "Accord de l'ensemble des syndicats sur les salaires, chez TotalEnergies",
@@ -317,8 +317,8 @@
       "sentiment": 0.0,
       "nb_news": 2,
       "titres_cles": [
-        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire",
-        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique"
+        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique",
+        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire"
       ]
     },
     "Accor": {
