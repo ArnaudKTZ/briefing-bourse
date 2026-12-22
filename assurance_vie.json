@@ -23,17 +23,18 @@
   },
   "versements": [
     {
-      "date": "2026-11-15",
+      "date": "2026-12-18",
       "support": "ETF",
       "montant": 210,
-      "parts": null
+      "parts": 41.1315
     },
     {
-      "date": "2026-11-15",
+      "date": "2026-12-21",
       "support": "EURO",
       "montant": 90
     }
   ],
+  "releve_reel_22_12": "Espace client Boursorama du 22/12/2026 : ETF 41,1315 parts, prix de revient 5,10 EUR, date de valeur 18/12 ; fonds euros 90,00 EUR, date de valeur 21/12 ; total 299,98 EUR ; ouverture fiscale 13/11 ; versements libres programmes 50 EUR/mois. Les valeurs de historique_valeur avant le 22/12 sont des estimations (investissement suppose au 16/11).",
   "historique_valeur": {
     "2026-11-16": 300.01,
     "2026-11-17": 298.41,
