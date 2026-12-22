@@ -1,15 +1,15 @@
 {
   "date": "2026-12-22",
-  "heure": "16:17",
+  "heure": "19:14",
   "marche": {
-    "sentiment_global": 0.05,
+    "sentiment_global": 0.15,
     "nb_articles": 20,
     "titres_cles": [
+      "La Bourse de Paris finit en hausse",
       "La Bourse de Paris poursuit son rebond avant Noël",
       "La Bourse de Paris termine en hausse",
       "La Bourse de Paris en petite hausse à l'approche des fêtes",
-      "La Bourse de Paris termine en petite hausse",
-      "Les actions Vinci progressent malgré un recul de 6,2% du trafic autoroutier en novembre"
+      "La Bourse de Paris termine en petite hausse"
     ]
   },
   "valeurs": {
@@ -112,12 +112,12 @@
       ]
     },
     "Vinci": {
-      "sentiment": 0.1,
+      "sentiment": 0.14,
       "nb_news": 21,
       "titres_cles": [
+        "VINCI finalise l'acquisition de neuf autoroutes en concession en Inde",
         "VINCI renforce sa position de leader des infrastructures en République tchèque avec l’acquisition d’OHLA ŽS",
-        "VINCI signe avec l'État le contrat de concession de la future liaison autoroutière A154 - A120",
-        "VINCI Energies a finalisé l’acquisition de la société américaine Infratech"
+        "VINCI signe avec l'État le contrat de concession de la future liaison autoroutière A154 - A120"
       ]
     },
     "Kering": {
@@ -296,12 +296,12 @@
       ]
     },
     "STMicroelectronics": {
-      "sentiment": 0.0,
-      "nb_news": 8,
+      "sentiment": 0.11,
+      "nb_news": 9,
       "titres_cles": [
+        "La Bourse de Paris finit en hausse",
         "La Bourse de Paris en hausse, soutenue par Sanofi",
-        "Les actions mondiales des semi-conducteurs s’envolent après l’introduction en bourse record d’Anthropic",
-        "Les actions européennes reculent sous la pression des nouvelles restrictions américaines sur les puces"
+        "Les actions mondiales des semi-conducteurs s’envolent après l’introduction en bourse record d’Anthropic"
       ]
     },
     "Dassault Systèmes": {
@@ -317,8 +317,8 @@
       "sentiment": 0.0,
       "nb_news": 2,
       "titres_cles": [
-        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire",
-        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique"
+        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique",
+        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire"
       ]
     },
     "Accor": {
