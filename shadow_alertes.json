@@ -7248,5 +7248,15 @@
     "signal": "ACHETER",
     "raison": "Score exceptionnel 86/100",
     "envoyee": false
+  },
+  {
+    "date": "2026-12-23",
+    "heure": "15:43",
+    "nom": "ArcelorMittal",
+    "cours": 61.65,
+    "score": 73,
+    "signal": "ACHETER",
+    "raison": "Momentum intraday fort +2.31%",
+    "envoyee": false
   }
 ]
