@@ -1,8 +1,8 @@
 {
   "date": "2026-12-23",
-  "heure": "06:45",
+  "heure": "12:51",
   "marche": {
-    "sentiment_global": 0.15,
+    "sentiment_global": 0.1,
     "nb_articles": 20,
     "titres_cles": [
       "La Bourse de Paris finit en hausse",
@@ -317,8 +317,8 @@
       "sentiment": 0.0,
       "nb_news": 2,
       "titres_cles": [
-        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire",
-        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique"
+        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique",
+        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire"
       ]
     },
     "Accor": {
