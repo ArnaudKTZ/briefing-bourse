@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-22",
-  "heure": "13:52",
+  "date": "2026-12-23",
+  "heure": "07:30",
   "statuts": {
     "Agent News": {
       "ok": true,
-      "msg": "OK — 20 articles, sentiment +0.05"
+      "msg": "OK — 20 articles, sentiment +0.15"
     },
     "Briefing 7h": {
       "ok": true,
-      "msg": "OK — briefing du jour envoyé à 13:25"
+      "msg": "OK — briefing du jour envoyé à 07:01"
     },
     "Scoring intraday": {
       "ok": true,
@@ -24,27 +24,27 @@
     },
     "Dividendes (lundi 8h05)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-12-21 (il y a 1 j)"
+      "msg": "OK — dernier rapport le 2026-12-21 (il y a 2 j)"
     },
     "Shadow (vendredi 18h35)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-12-18 (il y a 4 j)"
+      "msg": "OK — dernier rapport le 2026-12-18 (il y a 5 j)"
     },
     "Évaluateur (samedi 7h35)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-12-19 (il y a 3 j)"
+      "msg": "OK — dernier rapport le 2026-12-19 (il y a 4 j)"
     },
     "Veille (samedi 9h)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-12-19 (il y a 3 j)"
+      "msg": "OK — dernier rapport le 2026-12-19 (il y a 4 j)"
     },
     "Chercheur (samedi 8h)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-12-22 (il y a 0 j)"
+      "msg": "OK — dernier rapport le 2026-12-22 (il y a 1 j)"
     },
     "Professeur (dimanche 18h)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-12-20 (il y a 2 j)"
+      "msg": "OK — dernier rapport le 2026-12-20 (il y a 3 j)"
     },
     "Dual Momentum (1er, 8h)": {
       "ok": true,
@@ -64,7 +64,7 @@
     },
     "Résultats US (briefing 7h)": {
       "ok": true,
-      "msg": "OK — dernier rapport le 2026-12-22 (il y a 0 j)"
+      "msg": "OK — dernier rapport le 2026-12-23 (il y a 0 j)"
     }
   },
   "problemes": []
