@@ -1,15 +1,15 @@
 {
   "date": "2026-12-23",
-  "heure": "16:12",
+  "heure": "19:11",
   "marche": {
     "sentiment_global": 0.1,
     "nb_articles": 20,
     "titres_cles": [
+      "La Bourse de Paris termine en nette hausse",
       "La Bourse de Paris finit en hausse",
       "La Bourse de Paris poursuit son rebond avant Noël",
       "La Bourse de Paris termine en hausse",
-      "La Bourse de Paris en petite hausse à l'approche des fêtes",
-      "La Bourse de Paris termine en petite hausse"
+      "La Bourse de Paris en petite hausse à l'approche des fêtes"
     ]
   },
   "valeurs": {
@@ -77,7 +77,7 @@
       ]
     },
     "BNP Paribas": {
-      "sentiment": 0.58,
+      "sentiment": 0.63,
       "nb_news": 19,
       "titres_cles": [
         "BNP Paribas abaisse sa note sur Micron en raison des risques sur les plans de capacité des hyperscalers",
@@ -121,12 +121,12 @@
       ]
     },
     "Kering": {
-      "sentiment": 0.0,
-      "nb_news": 13,
+      "sentiment": 0.07,
+      "nb_news": 14,
       "titres_cles": [
         "Kering : Acompte sur dividende au titre de l'exercice 2026",
         "Coty dégradé à Vendre par Goldman Sachs, le ratio risque/rendement devient négatif",
-        "Kering : Publication mensuelle du nombre d’actions composant le capital et du nombre total de droits de vote (Décembre 2026)"
+        "La Bourse de Paris termine en nette hausse"
       ]
     },
     "Société Générale": {
@@ -175,12 +175,12 @@
       ]
     },
     "Michelin": {
-      "sentiment": 0.21,
-      "nb_news": 14,
+      "sentiment": 0.27,
+      "nb_news": 15,
       "titres_cles": [
         "Sodexo crée un Conseil d’Innovation Culinaire afin de mobiliser l’expertise et la créativité de chefs renommés au bénéfice de ses clients et consommateurs",
-        "Michelin : Le chiffre d'affaires du Groupe progresse de 1,0 % hors effet de change et 0,1 % à iso-périmètre et change, tiré par la marque MICHELIN, un mix favorable et des acquisitions ciblées en PCS. Guidance annuelle confirmée.",
-        "Morgan Stanley dégrade Michelin, les attentes pour 2027 jugées trop élevées"
+        "Michelin annonce l’acquisition d’IMPREG Group et poursuit le développement de son activité Polymer Composite Solutions",
+        "Michelin : Le chiffre d'affaires du Groupe progresse de 1,0 % hors effet de change et 0,1 % à iso-périmètre et change, tiré par la marque MICHELIN, un mix favorable et des acquisitions ciblées en PCS. Guidance annuelle confirmée."
       ]
     },
     "Capgemini": {
@@ -296,8 +296,8 @@
       ]
     },
     "STMicroelectronics": {
-      "sentiment": 0.11,
-      "nb_news": 9,
+      "sentiment": 0.12,
+      "nb_news": 8,
       "titres_cles": [
         "La Bourse de Paris finit en hausse",
         "La Bourse de Paris en hausse, soutenue par Sanofi",
