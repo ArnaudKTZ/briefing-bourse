@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "heure": "12:51",
+  "heure": "16:12",
   "marche": {
     "sentiment_global": 0.1,
     "nb_articles": 20,
@@ -103,7 +103,7 @@
       ]
     },
     "Danone": {
-      "sentiment": 0.58,
+      "sentiment": 0.5,
       "nb_news": 12,
       "titres_cles": [
         "Danone finalise l’acquisition de MADE Group, renforçant ainsi sa présence dans les segments en forte croissance de la nutrition saine en Asie-Pacifique",
@@ -139,7 +139,7 @@
       ]
     },
     "Stellantis": {
-      "sentiment": 0.31,
+      "sentiment": 0.23,
       "nb_news": 13,
       "titres_cles": [
         "CREDIT AGRICOLE SA : Dépréciation de la totalité de l’écart d’acquisition sur Leasys  d’un montant de 372 millions d’euros, sans impact sur la solvabilité ni le dividende",
@@ -317,8 +317,8 @@
       "sentiment": 0.0,
       "nb_news": 2,
       "titres_cles": [
-        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique",
-        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire"
+        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire",
+        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique"
       ]
     },
     "Accor": {
