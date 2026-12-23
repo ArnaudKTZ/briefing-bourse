@@ -7258,5 +7258,15 @@
     "signal": "ACHETER",
     "raison": "Momentum intraday fort +2.31%",
     "envoyee": false
+  },
+  {
+    "date": "2026-12-23",
+    "heure": "16:01",
+    "nom": "STMicroelectronics",
+    "cours": 45.06,
+    "score": 86,
+    "signal": "ACHETER",
+    "raison": "Score exceptionnel 86/100",
+    "envoyee": false
   }
 ]

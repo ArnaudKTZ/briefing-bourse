@@ -1,5 +1,5 @@
 {
-  "capital": 1423.77,
+  "capital": 970.92,
   "positions": {
     "L'Oréal": {
       "nb_actions": 3,
@@ -96,6 +96,18 @@
       "stop_pct": 0.0358,
       "tp_pct": 0.0716,
       "score_entree": 81
+    },
+    "STMicroelectronics": {
+      "nb_actions": 10,
+      "prix_entree": 45.06,
+      "date_entree": "2026-12-23",
+      "heure_entree": "16:01",
+      "secteur": "Tech",
+      "cout_total": 450.6,
+      "frais_achat": 2.25,
+      "stop_pct": 0.0932,
+      "tp_pct": 0.1864,
+      "score_entree": 86
     }
   },
   "historique_valeur": {
@@ -211,7 +223,7 @@
     "2026-12-18": 9080.78,
     "2026-12-21": 9085.93,
     "2026-12-22": 9082.43,
-    "2026-12-23": 9198.84
+    "2026-12-23": 9196.99
   },
   "trades": [
     {
