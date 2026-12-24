@@ -1,15 +1,15 @@
 {
   "date": "2026-12-24",
-  "heure": "06:45",
+  "heure": "12:57",
   "marche": {
-    "sentiment_global": 0.1,
+    "sentiment_global": 0.2,
     "nb_articles": 20,
     "titres_cles": [
+      "La Bourse de Paris en hausse, pour une séance écourtée",
       "La Bourse de Paris termine en nette hausse",
       "La Bourse de Paris finit en hausse",
       "La Bourse de Paris poursuit son rebond avant Noël",
-      "La Bourse de Paris termine en hausse",
-      "La Bourse de Paris en petite hausse à l'approche des fêtes"
+      "La Bourse de Paris termine en hausse"
     ]
   },
   "valeurs": {
@@ -68,8 +68,8 @@
       ]
     },
     "Sanofi": {
-      "sentiment": 0.43,
-      "nb_news": 14,
+      "sentiment": 0.42,
+      "nb_news": 12,
       "titres_cles": [
         "Communiqué de presse : Sanofi et Cheplapharm annoncent la signature de leur accord de partenariat stratégique autour des médicaments matures",
         "EUROAPI signe un accord de six ans avec Sanofi portant sur la fourniture de principes actifs pharmaceutiques - Sanofi et EPIC Bpifrance prolongent leurs engagements de conservation de leurs actions",
@@ -296,12 +296,12 @@
       ]
     },
     "STMicroelectronics": {
-      "sentiment": 0.12,
-      "nb_news": 8,
+      "sentiment": 0.0,
+      "nb_news": 7,
       "titres_cles": [
         "La Bourse de Paris finit en hausse",
-        "La Bourse de Paris en hausse, soutenue par Sanofi",
-        "Les actions mondiales des semi-conducteurs s’envolent après l’introduction en bourse record d’Anthropic"
+        "Les actions mondiales des semi-conducteurs s’envolent après l’introduction en bourse record d’Anthropic",
+        "Les actions européennes reculent sous la pression des nouvelles restrictions américaines sur les puces"
       ]
     },
     "Dassault Systèmes": {
