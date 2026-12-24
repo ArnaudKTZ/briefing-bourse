@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "heure": "16:06",
+  "heure": "18:55",
   "marche": {
     "sentiment_global": 0.25,
     "nb_articles": 20,
@@ -68,8 +68,8 @@
       ]
     },
     "Sanofi": {
-      "sentiment": 0.42,
-      "nb_news": 12,
+      "sentiment": 0.45,
+      "nb_news": 11,
       "titres_cles": [
         "Communiqué de presse : Sanofi et Cheplapharm annoncent la signature de leur accord de partenariat stratégique autour des médicaments matures",
         "EUROAPI signe un accord de six ans avec Sanofi portant sur la fourniture de principes actifs pharmaceutiques - Sanofi et EPIC Bpifrance prolongent leurs engagements de conservation de leurs actions",
@@ -317,8 +317,8 @@
       "sentiment": 0.0,
       "nb_news": 2,
       "titres_cles": [
-        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire",
-        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique"
+        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique",
+        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire"
       ]
     },
     "Accor": {
