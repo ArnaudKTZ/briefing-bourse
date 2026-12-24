@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "heure": "19:11",
+  "date": "2026-12-24",
+  "heure": "06:45",
   "marche": {
     "sentiment_global": 0.1,
     "nb_articles": 20,
@@ -139,8 +139,8 @@
       ]
     },
     "Stellantis": {
-      "sentiment": 0.23,
-      "nb_news": 13,
+      "sentiment": 0.25,
+      "nb_news": 12,
       "titres_cles": [
         "CREDIT AGRICOLE SA : Dépréciation de la totalité de l’écart d’acquisition sur Leasys  d’un montant de 372 millions d’euros, sans impact sur la solvabilité ni le dividende",
         "La Bourse de Paris en forte hausse jeudi",
