@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "heure": "16:12",
+  "heure": "18:55",
   "marche": {
     "sentiment_global": 0.25,
     "nb_articles": 20,
@@ -260,11 +260,11 @@
       "titres_cles": []
     },
     "Teleperformance": {
-      "sentiment": 0.55,
-      "nb_news": 20,
+      "sentiment": 0.53,
+      "nb_news": 19,
       "titres_cles": [
-        "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 14 au 18 décembre 2026",
         "JACQUET METALS SA : PROGRAMME DE RACHAT DE TITRES",
+        "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 14 au 18 décembre 2026",
         "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 07 au 11 décembre 2026"
       ]
     },
