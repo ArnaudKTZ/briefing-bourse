@@ -125,6 +125,12 @@
           "phrase": "4 propositions enregistrées, 0 avec une issue documentée (il en faut 6). Aucun agent n'écrit encore ce champ 'issue' : à renseigner avec Arnaud à chaque bilan mensuel.",
           "date": "2026-12-22",
           "reteste": true
+        },
+        {
+          "verdict": "DONNÉES INSUFFISANTES",
+          "phrase": "4 propositions enregistrées, 0 avec une issue documentée (il en faut 6). Aucun agent n'écrit encore ce champ 'issue' : à renseigner avec Arnaud à chaque bilan mensuel.",
+          "date": "2026-12-26",
+          "reteste": true
         }
       ]
     },
@@ -147,6 +153,12 @@
           "verdict": "DONNÉES INSUFFISANTES",
           "phrase": "2 points mensuels enregistrés (il en faut 6). Dernier rendement cumulé : +1.01 %.",
           "date": "2026-12-22",
+          "reteste": true
+        },
+        {
+          "verdict": "DONNÉES INSUFFISANTES",
+          "phrase": "2 points mensuels enregistrés (il en faut 6). Dernier rendement cumulé : +1.01 %.",
+          "date": "2026-12-26",
           "reteste": true
         }
       ]

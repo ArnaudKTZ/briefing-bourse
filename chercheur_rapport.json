@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-26",
   "n_variantes": 7,
   "alpha_corrige": 0.00714,
   "n_jours_historique": 90,
@@ -80,36 +80,36 @@
   "contexte_horizons": {
     "rsi_survente": {
       "J+5": {
-        "n_obs": 174,
+        "n_obs": 180,
         "n_jours": 68,
-        "edge_net": -0.89
+        "edge_net": -0.971
       },
       "J+10": {
-        "n_obs": 174,
-        "n_jours": 68,
-        "edge_net": -1.978
+        "n_obs": 172,
+        "n_jours": 66,
+        "edge_net": -2.2
       },
       "J+20": {
         "n_obs": 168,
         "n_jours": 62,
-        "edge_net": -2.793
+        "edge_net": -2.782
       }
     },
     "top3_acheter": {
       "J+5": {
-        "n_obs": 253,
-        "n_jours": 85,
-        "edge_net": -1.572
+        "n_obs": 249,
+        "n_jours": 84,
+        "edge_net": -1.621
       },
       "J+10": {
-        "n_obs": 239,
-        "n_jours": 80,
-        "edge_net": -1.924
+        "n_obs": 236,
+        "n_jours": 79,
+        "edge_net": -2.045
       },
       "J+20": {
-        "n_obs": 209,
-        "n_jours": 70,
-        "edge_net": -1.95
+        "n_obs": 206,
+        "n_jours": 69,
+        "edge_net": -2.098
       }
     }
   },
