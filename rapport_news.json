@@ -1,15 +1,15 @@
 {
   "date": "2026-12-28",
-  "heure": "14:42",
+  "heure": "19:11",
   "marche": {
-    "sentiment_global": 0.25,
+    "sentiment_global": 0.35,
     "nb_articles": 20,
     "titres_cles": [
+      "La Bourse de Paris termine en légère hausse",
       "La Bourse de Paris termine en hausse avant de prendre congé pour Noël",
       "La Bourse de Paris en hausse, pour une séance écourtée",
       "La Bourse de Paris termine en nette hausse",
-      "La Bourse de Paris finit en hausse",
-      "La Bourse de Paris poursuit son rebond avant Noël"
+      "La Bourse de Paris finit en hausse"
     ]
   },
   "valeurs": {
@@ -237,8 +237,8 @@
       ]
     },
     "Orange": {
-      "sentiment": 1.06,
-      "nb_news": 17,
+      "sentiment": 1.0,
+      "nb_news": 16,
       "titres_cles": [
         "Orange : Orange annonce avoir procédé à l'acquisition d'actions propres dans le cadre de son programme de rachat d'actions",
         "Orange : Orange maintient une solide croissance de son chiffre d’affaires au troisième trimestre et relève son objectif de croissance d’EBITDAaL sur l’année",
@@ -263,8 +263,8 @@
       "sentiment": 0.53,
       "nb_news": 19,
       "titres_cles": [
-        "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 14 au 18 décembre 2026",
         "JACQUET METALS SA : PROGRAMME DE RACHAT DE TITRES",
+        "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 14 au 18 décembre 2026",
         "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 07 au 11 décembre 2026"
       ]
     },
@@ -317,8 +317,8 @@
       "sentiment": 0.0,
       "nb_news": 2,
       "titres_cles": [
-        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire",
-        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique"
+        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique",
+        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire"
       ]
     },
     "Accor": {
@@ -368,7 +368,7 @@
     ],
     [
       "Orange",
-      1.06,
+      1.0,
       [
         "Orange : Orange annonce avoir procédé à l'acquisition d'actions propres dans le cadre de son programme de rachat d'actions"
       ]
