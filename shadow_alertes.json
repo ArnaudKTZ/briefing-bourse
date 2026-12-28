@@ -7288,5 +7288,15 @@
     "signal": "ACHETER",
     "raison": "Momentum intraday fort +2.72%",
     "envoyee": false
+  },
+  {
+    "date": "2026-12-28",
+    "heure": "18:36",
+    "nom": "BNP Paribas",
+    "cours": 96.46,
+    "score": 86,
+    "signal": "ACHETER",
+    "raison": "Score exceptionnel 86/100",
+    "envoyee": false
   }
 ]
