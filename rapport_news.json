@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "heure": "18:55",
+  "date": "2026-12-28",
+  "heure": "06:45",
   "marche": {
     "sentiment_global": 0.25,
     "nb_articles": 20,
@@ -15,7 +15,7 @@
   "valeurs": {
     "LVMH": {
       "sentiment": 0.0,
-      "nb_news": 8,
+      "nb_news": 7,
       "titres_cles": [
         "La Bourse de Paris termine en légère baisse, dans une séance sans relief",
         "LVMH Acompte sur dividende 2026",
@@ -50,8 +50,8 @@
       ]
     },
     "Schneider Electric": {
-      "sentiment": 0.14,
-      "nb_news": 7,
+      "sentiment": 0.17,
+      "nb_news": 6,
       "titres_cles": [
         "Schneider Electric et Veolia annoncent un partenariat pour des solutions de refroidissement liquide pour centres de données",
         "Schneider Electric lève 6 milliards € via un placement accéléré, l’action recule",
@@ -139,12 +139,12 @@
       ]
     },
     "Stellantis": {
-      "sentiment": 0.25,
-      "nb_news": 12,
+      "sentiment": 0.1,
+      "nb_news": 10,
       "titres_cles": [
         "CREDIT AGRICOLE SA : Dépréciation de la totalité de l’écart d’acquisition sur Leasys  d’un montant de 372 millions d’euros, sans impact sur la solvabilité ni le dividende",
-        "La Bourse de Paris en forte hausse jeudi",
-        "Stellantis prévoit des hausses de prix aux États-Unis en janvier"
+        "Stellantis prévoit des hausses de prix aux États-Unis en janvier",
+        "Face à la crise, Stellantis réduit ses capacités de production"
       ]
     },
     "Saint-Gobain": {
@@ -278,8 +278,8 @@
       ]
     },
     "Worldline": {
-      "sentiment": 0.38,
-      "nb_news": 16,
+      "sentiment": 0.4,
+      "nb_news": 15,
       "titres_cles": [
         "Worldline annonce le succès de l’offre de rachat sur ses obligations d’un montant de 500.000.000 euros portant intérêt au taux fixe de 0,875% arrivant à échéance en juin 2027",
         "Worldline annonce le lancement d’une offre de rachat sur ses obligations arrivant à échéance en juin 2027",
@@ -297,7 +297,7 @@
     },
     "STMicroelectronics": {
       "sentiment": 0.0,
-      "nb_news": 7,
+      "nb_news": 6,
       "titres_cles": [
         "La Bourse de Paris finit en hausse",
         "Les actions mondiales des semi-conducteurs s’envolent après l’introduction en bourse record d’Anthropic",
