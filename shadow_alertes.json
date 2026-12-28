@@ -7268,5 +7268,25 @@
     "signal": "ACHETER",
     "raison": "Score exceptionnel 86/100",
     "envoyee": false
+  },
+  {
+    "date": "2026-12-28",
+    "heure": "16:01",
+    "nom": "Capgemini",
+    "cours": 129.75,
+    "score": 85,
+    "signal": "ACHETER",
+    "raison": "Score exceptionnel 85/100",
+    "envoyee": false
+  },
+  {
+    "date": "2026-12-28",
+    "heure": "16:01",
+    "nom": "Eurazeo",
+    "cours": 49.84,
+    "score": 79,
+    "signal": "ACHETER",
+    "raison": "Momentum intraday fort +2.72%",
+    "envoyee": false
   }
 ]
