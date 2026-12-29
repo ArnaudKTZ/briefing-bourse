@@ -1,11 +1,11 @@
 {
-  "maj": "2026-12-28",
+  "maj": "2026-12-29",
   "ticker": "CW8.PA",
   "plus_haut": 719.32,
   "date_plus_haut": "2026-10-12",
-  "cours": 717.41,
+  "cours": 719.02,
   "date_cours": "2026-12-28",
-  "drawdown_pct": -0.27,
+  "drawdown_pct": -0.04,
   "suspect": false,
   "palier": null
 }
