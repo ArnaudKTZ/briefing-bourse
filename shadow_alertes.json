@@ -7308,5 +7308,15 @@
     "signal": "ACHETER",
     "raison": "Score exceptionnel 89/100",
     "envoyee": false
+  },
+  {
+    "date": "2026-12-29",
+    "heure": "14:01",
+    "nom": "Saint-Gobain",
+    "cours": 73.58,
+    "score": 85,
+    "signal": "ACHETER",
+    "raison": "Score exceptionnel 85/100",
+    "envoyee": false
   }
 ]
