@@ -7318,5 +7318,35 @@
     "signal": "ACHETER",
     "raison": "Score exceptionnel 85/100",
     "envoyee": false
+  },
+  {
+    "date": "2026-12-30",
+    "heure": "09:01",
+    "nom": "BNP Paribas",
+    "cours": 96.46,
+    "score": 86,
+    "signal": "ACHETER",
+    "raison": "Score exceptionnel 86/100",
+    "envoyee": false
+  },
+  {
+    "date": "2026-12-30",
+    "heure": "09:01",
+    "nom": "Capgemini",
+    "cours": 130.05,
+    "score": 86,
+    "signal": "ACHETER",
+    "raison": "Score exceptionnel 86/100",
+    "envoyee": false
+  },
+  {
+    "date": "2026-12-30",
+    "heure": "09:01",
+    "nom": "Eurazeo",
+    "cours": 49.56,
+    "score": 79,
+    "signal": "ACHETER",
+    "raison": "Momentum intraday fort +2.14%",
+    "envoyee": false
   }
 ]
