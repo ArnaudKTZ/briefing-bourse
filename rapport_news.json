@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "heure": "13:18",
+  "heure": "16:33",
   "marche": {
     "sentiment_global": 0.45,
     "nb_articles": 20,
@@ -121,8 +121,8 @@
       ]
     },
     "Kering": {
-      "sentiment": 0.07,
-      "nb_news": 14,
+      "sentiment": 0.06,
+      "nb_news": 16,
       "titres_cles": [
         "Kering : Acompte sur dividende au titre de l'exercice 2026",
         "Coty dégradé à Vendre par Goldman Sachs, le ratio risque/rendement devient négatif",
@@ -193,8 +193,8 @@
       ]
     },
     "Renault": {
-      "sentiment": -0.12,
-      "nb_news": 8,
+      "sentiment": -0.11,
+      "nb_news": 9,
       "titres_cles": [
         "Renault alerte les propriétaires d’Alpine A390 sur un risque d’incendie",
         "Renault Group émet avec succès des obligations pour 750 millions d'euros",
@@ -349,8 +349,8 @@
       ]
     },
     "Forvia": {
-      "sentiment": 0.24,
-      "nb_news": 17,
+      "sentiment": 0.25,
+      "nb_news": 16,
       "titres_cles": [
         "FORVIA AJUSTE SA PRÉVISION DE MARGE OPÉRATIONNELLE POUR 2026 AUTOUR DE 6,0 % ET CONFIRME TOUS SES AUTRES OBJECTIFS",
         "FORVIA FINALISE LA CESSION D’INTERIORS À APOLLO ET RENFORCE SON POSITIONNEMENT STRATÉGIQUE ET SA STRUCTURE FINANCIÈRE -  RÉDUCTION DE LA DETTE NETTE DE 1,1 MILLIARD D’EUROS",
