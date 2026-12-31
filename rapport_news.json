@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "heure": "16:45",
+  "heure": "19:59",
   "marche": {
     "sentiment_global": 0.45,
     "nb_articles": 20,
@@ -317,8 +317,8 @@
       "sentiment": 0.0,
       "nb_news": 2,
       "titres_cles": [
-        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire",
-        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique"
+        "Edenred bondit de 16% après des rumeurs d’OPA d’un fonds britannique",
+        "Morgan Stanley préfère Edenred à Pluxee pour une reprise plus claire"
       ]
     },
     "Accor": {
