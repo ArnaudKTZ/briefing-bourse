@@ -1,21 +1,21 @@
 {
   "date": "2026-12-31",
-  "heure": "06:45",
+  "heure": "13:44",
   "marche": {
-    "sentiment_global": 0.45,
+    "sentiment_global": 0.4,
     "nb_articles": 20,
     "titres_cles": [
+      "La Bourse de Paris en baisse sur sa dernière séance de l'année",
       "La Bourse de Paris en prudente hausse",
       "La Bourse de Paris termine en légère hausse",
       "La Bourse de Paris termine en hausse avant de prendre congé pour Noël",
-      "La Bourse de Paris en hausse, pour une séance écourtée",
-      "La Bourse de Paris termine en nette hausse"
+      "La Bourse de Paris en hausse, pour une séance écourtée"
     ]
   },
   "valeurs": {
     "LVMH": {
       "sentiment": 0.0,
-      "nb_news": 7,
+      "nb_news": 6,
       "titres_cles": [
         "La Bourse de Paris termine en légère baisse, dans une séance sans relief",
         "LVMH Acompte sur dividende 2026",
