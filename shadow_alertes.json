@@ -7348,5 +7348,15 @@
     "signal": "ACHETER",
     "raison": "Momentum intraday fort +2.14%",
     "envoyee": false
+  },
+  {
+    "date": "2026-12-31",
+    "heure": "09:01",
+    "nom": "Eurazeo",
+    "cours": 50.6,
+    "score": 89,
+    "signal": "ACHETER",
+    "raison": "Score exceptionnel 89/100 | Momentum intraday fort +2.1%",
+    "envoyee": false
   }
 ]
