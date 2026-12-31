@@ -1,15 +1,15 @@
 {
   "date": "2026-12-31",
-  "heure": "13:44",
+  "heure": "16:45",
   "marche": {
-    "sentiment_global": 0.4,
+    "sentiment_global": 0.45,
     "nb_articles": 20,
     "titres_cles": [
+      "La Bourse de Paris termine l'année 2026 en modeste hausse et à la traine à l'échelle mondiale",
       "La Bourse de Paris en baisse sur sa dernière séance de l'année",
       "La Bourse de Paris en prudente hausse",
       "La Bourse de Paris termine en légère hausse",
-      "La Bourse de Paris termine en hausse avant de prendre congé pour Noël",
-      "La Bourse de Paris en hausse, pour une séance écourtée"
+      "La Bourse de Paris termine en hausse avant de prendre congé pour Noël"
     ]
   },
   "valeurs": {
