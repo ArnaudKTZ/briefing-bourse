@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "heure": "19:41",
+  "date": "2026-12-31",
+  "heure": "06:45",
   "marche": {
     "sentiment_global": 0.45,
     "nb_articles": 20,
@@ -45,8 +45,8 @@
       "nb_news": 11,
       "titres_cles": [
         "Carmila poursuit sa croissance en Espagne avec l’acquisition d’Albacenter",
-        "Cerberus Capital s’accorde pour racheter l’unité spatiale d’Airbus en Floride",
-        "Airbus livre 74 appareils en octobre et vise un record de livraisons en 2026"
+        "Airbus en passe d’atteindre la fourchette basse de son objectif de livraisons 2026",
+        "Cerberus Capital s’accorde pour racheter l’unité spatiale d’Airbus en Floride"
       ]
     },
     "Schneider Electric": {
@@ -122,7 +122,7 @@
     },
     "Kering": {
       "sentiment": 0.07,
-      "nb_news": 15,
+      "nb_news": 14,
       "titres_cles": [
         "Kering : Acompte sur dividende au titre de l'exercice 2026",
         "Coty dégradé à Vendre par Goldman Sachs, le ratio risque/rendement devient négatif",
