@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "heure": "19:59",
+  "date": "2027-01-01",
+  "heure": "06:45",
   "marche": {
     "sentiment_global": 0.45,
     "nb_articles": 20,
@@ -264,8 +264,8 @@
       "nb_news": 19,
       "titres_cles": [
         "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 21 au 24 décembre 2026",
-        "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 14 au 18 décembre 2026",
-        "JACQUET METALS SA : PROGRAMME DE RACHAT DE TITRES"
+        "JACQUET METALS SA : PROGRAMME DE RACHAT DE TITRES",
+        "FLEURY MICHON : Déclaration des opérations de rachat d'actions du 14 au 18 décembre 2026"
       ]
     },
     "Alstom": {
