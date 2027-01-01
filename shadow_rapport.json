@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-25",
-  "n_alertes": 727,
-  "n_achats": 659,
-  "en_attente": 0,
+  "date": "2027-01-01",
+  "n_alertes": 737,
+  "n_achats": 669,
+  "en_attente": 2,
   "stats": {
     "J+1": {
-      "n": 659,
-      "gagnants_pct": 29.1,
-      "moyenne_nette": -3.02,
-      "cac_moyen": 0.13,
-      "edge": -3.15
+      "n": 667,
+      "gagnants_pct": 25.0,
+      "moyenne_nette": -3.84,
+      "cac_moyen": 0.16,
+      "edge": -4.0
     },
     "J+3": {
-      "n": 648,
-      "gagnants_pct": 32.4,
-      "moyenne_nette": -3.18,
-      "cac_moyen": 0.28,
-      "edge": -3.46
+      "n": 662,
+      "gagnants_pct": 31.1,
+      "moyenne_nette": -4.36,
+      "cac_moyen": 0.44,
+      "edge": -4.8
     },
     "J+5": {
-      "n": 632,
-      "gagnants_pct": 29.3,
-      "moyenne_nette": -4.06,
-      "cac_moyen": 0.15,
-      "edge": -4.21
+      "n": 659,
+      "gagnants_pct": 32.5,
+      "moyenne_nette": -4.19,
+      "cac_moyen": 0.55,
+      "edge": -4.74
     }
   },
   "verdict": "NUISIBLES",
-  "verdict_txt": "Les alertes font -4.21 pts SOUS le CAC net de frais sur 632 cas. Les suivre aurait détruit de la valeur."
+  "verdict_txt": "Les alertes font -4.74 pts SOUS le CAC net de frais sur 659 cas. Les suivre aurait détruit de la valeur."
 }
