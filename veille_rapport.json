@@ -1,26 +1,29 @@
 {
-  "date": "2026-12-26",
+  "date": "2027-01-02",
   "nb_articles": 40,
   "top": [
     {
-      "titre": "Thermodynamics of Asset Allocation",
-      "lien": "https://arxiv.org/abs/2612.41262v1",
-      "date": "2026-12-24",
-      "score": 9,
+      "titre": "Minimising Portfolio Tail Risk via Extreme-Value Distributionally Robust Optimisation",
+      "lien": "https://arxiv.org/abs/2612.42477v1",
+      "date": "2026-12-26",
+      "score": 12,
       "hits": [
-        "asset allocation",
-        "portfolio allocation"
+        "regime",
+        "portfolio allocation",
+        "robust",
+        "tail risk"
       ],
       "deja_tranche": [],
-      "extrait": "Going beyond conventional mean variance optimization, we develop a thermodynamically motivated framework for portfolio allocation. Portfolio free energy incorporates two distinct temperatures: an allocation temperature, linked to economic policy uncertainty, controls diversification; a return temperature, linked to financial stress, governs the penalty on higher moments of returns."
+      "extrait": "We study the interplay between the nominal distribution and the Wasserstein radius in distributionally robust portfolio optimisation at extreme risk levels. Assuming that asset losses have heavy tails, we characterise how optimal portfolio allocations depend on the relative rates at which the tail probability and Wasserstein radius vanish."
     }
   ],
   "ecartes_hors_portee": {
+    "options": 1,
+    "carnet d'ordres": 1,
+    "tenue de marché": 4,
+    "déjà montré": 1,
     "contrats à terme": 1,
-    "couverture par dérivés": 1,
-    "tenue de marché": 1,
-    "options": 5,
-    "carnet d'ordres": 3
+    "couverture par dérivés": 1
   },
   "depots_13f": []
 }
